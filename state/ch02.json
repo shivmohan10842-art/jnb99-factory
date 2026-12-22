@@ -1,0 +1,37 @@
+{
+ "title": "Class 12 Physics Ch2 Electrostatic Potential and Capacitance",
+ "videos": {
+  "V1": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C2V1.py (English) and C2V1H.py (Hinglish) built, stills checked, not rendered; render after Ch1 queue; merge engine.py first (figs2.js, tbox/trem)"
+  },
+  "V2": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C2V2.py (English) and C2V2H.py (Hinglish) built, stills checked, not rendered; render after Ch1 queue; merge engine.py first (figs2.js, tbox/trem)"
+  },
+  "V3": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C2V3.py (English) and C2V3H.py (Hinglish) built, stills checked, not rendered; render after Ch1 queue; merge engine.py first (figs2.js, tbox/trem)"
+  },
+  "V4": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C2V4.py (English) and C2V4H.py (Hinglish) built, stills checked, not rendered; render after Ch1 queue; merge engine.py first (figs2.js, tbox/trem)"
+  },
+  "V5": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C2V5.py (English) and C2V5H.py (Hinglish) built, stills checked, not rendered; render after Ch1 queue; merge engine.py first (figs2.js, tbox/trem)"
+  },
+  "V6": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C2V6.py (English) and C2V6H.py (Hinglish) built, stills checked, not rendered; render after Ch1 queue; merge engine.py first (figs2.js, tbox/trem)"
+  },
+  "V7": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C2V7.py (English) and C2V7H.py (Hinglish) built, stills checked, not rendered; render after Ch1 queue; merge engine.py first (figs2.js, tbox/trem)"
+  },
+  "V8": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C2V8.py (English) and C2V8H.py (Hinglish) built, stills checked, not rendered; render after Ch1 queue; merge engine.py first (figs2.js, tbox/trem)"
+  }
+ }
+}
