@@ -73,7 +73,7 @@ F.c9slab=(s,p,k)=>{const x0=330,x1=700,y0=600,y1=800,i=45*Math.PI/180,r=Math.asi
  return S9(s,k,p,[`<rect x="${x0}" y="${y0}" width="${x1-x0}" height="${y1-y0}" fill="rgba(110,150,230,.16)" stroke="${BLU}" stroke-width="6"/>`+lb(x1-14,y0+34,'glass',BLU,28,'end')+lb(x0-16,y0-8,'air',MUT,26,'end')+dsh9(Q[0],y0-110,Q[0],y0+110,MUT,3)+dsh9(R[0],y1-110,R[0],y1+110,MUT,3),
   ra9(Q[0]-t*Math.sin(i)*1.15,y0-t*Math.cos(i)*1.15,Q[0],Q[1],AMB,6)+arc4(Q[0],y0,70,-Math.PI/2-i,-Math.PI/2,GRN2,5)+lb(Q[0]-62,y0-84,'i₁',GRN2,30),
   ra9(Q[0],Q[1],R[0],R[1],AMB,6)+arc4(Q[0],y0,70,Math.PI/2-r,Math.PI/2,GRN2,5)+lb(Q[0]+20,y0+100,'r₁',GRN2,30),
-  ra9(R[0],R[1],R[0]+t*Math.sin(i),R[1]+t*Math.cos(i),AMB,6)+arc4(R[0],y1,70,Math.PI/2-i,Math.PI/2,GRN2,5)+lb(R[0]+90,y1+84,'e',GRN2,30),
+  ra9(R[0],R[1],R[0]+t*Math.sin(i),R[1]+t*Math.cos(i),AMB,6)+arc4(R[0],y1,70,Math.PI/2-i,Math.PI/2,GRN2,5)+lb(R[0]+90,y1+84,'r₂',GRN2,30),
   dsh9(Q[0],Q[1],Q[0]+(y1-y0)*Math.tan(i)+60,y1+60,RED,3)+arrow(R[0]+70,R[1]+70,R[0]+70+46,R[1]+70-46,RED,1,6)+arrow(R[0]+70+46,R[1]+70-46,R[0]+70,R[1]+70,RED,1,6)+lb(R[0]+140,R[1]+16,'lateral shift',RED,26,'start')])};
 // Fig 9.10 apparent depth
 F.c9appd=(s,p,k)=>{const x0=200,x1=740,ys=690,yb=900,cx=480,cy=878,h2=cy-ys,h1=h2/1.33,Ap=[cx,ys+h1],sx=55,S1=[cx+sx,ys],S2=[cx-sx,ys],dir=(S)=>[S[0]-Ap[0],S[1]-Ap[1]],d1=dir(S1),d2=dir(S2);
