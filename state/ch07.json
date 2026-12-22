@@ -1,0 +1,33 @@
+{
+ "title": "Class 12 Physics Ch7 Alternating Current",
+ "videos": {
+  "V1": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C7V1.py (English) and C7V1H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader needs figs7.js (see c7/README.md); merge with render thread engine.py first"
+  },
+  "V2": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C7V2.py (English) and C7V2H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader needs figs7.js (see c7/README.md); merge with render thread engine.py first"
+  },
+  "V3": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C7V3.py (English) and C7V3H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader needs figs7.js (see c7/README.md); merge with render thread engine.py first"
+  },
+  "V4": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C7V4.py (English) and C7V4H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader needs figs7.js (see c7/README.md); merge with render thread engine.py first"
+  },
+  "V5": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C7V5.py (English) and C7V5H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader needs figs7.js (see c7/README.md); merge with render thread engine.py first"
+  },
+  "V6": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C7V6.py (English) and C7V6H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader needs figs7.js (see c7/README.md); merge with render thread engine.py first"
+  },
+  "V7": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C7V7.py (English) and C7V7H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader needs figs7.js (see c7/README.md); merge with render thread engine.py first"
+  }
+ }
+}
