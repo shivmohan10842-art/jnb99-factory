@@ -36,7 +36,7 @@ F.c3f33=(s,p,k)=>{const P=[[150,860],[230,790],[300,850],[400,760],[470,820],[56
 return S3(s,k,p,[
  `<path d="M${P.map(a=>a.join(' ')).join('L')}" stroke="${BLU}" stroke-width="5" fill="none"/>`+P.slice(1,-1).map(a=>dot(a[0],a[1],INK,8)).join('')+dot(150,860,AMB,13)+lb(130,915,'A',AMB,38)+dot(800,720,AMB,13)+lb(850,715,'B',AMB,38)+lb(480,945,'full line: no field (random collisions)',BLU,30),
  `<path d="M${P2.map(a=>a.join(' ')).join('L')}" stroke="${AMB}" stroke-width="5" fill="none" stroke-dasharray="12 9"/>`+dot(P2[8][0],P2[8][1],RED,13)+lb(P2[8][0]-10,P2[8][1]-26,'B′',RED,38)+arrow(300,580,640,580,AMB,1,8)+lb(470,550,'E',AMB,40)+lb(500,990,'dotted line: field applied',AMB,30),
- arrow(792,760,P2[8][0]+6,760,RED,1,8)+lb(760,820,'drift, opposite to E',RED,30)])};
+ arrow(792,760,P2[8][0]+6,760,RED,1,8)+lb(745,820,'drift displacement, opposite to E',RED,28)])};
 F.c3f34=(s,p,k)=>S3(s,k,p,[
  `<rect x="130" y="600" width="780" height="260" rx="24" fill="rgba(169,182,200,.10)" stroke="${MUT}" stroke-width="5"/>`+ln(640,580,640,880,BLU,6)+lb(660,570,'area A',BLU,36,'start'),
  `<rect x="400" y="620" width="240" height="220" fill="rgba(255,176,32,.20)" stroke="${AMB}" stroke-width="4" stroke-dasharray="12 8"/>`+arrow(400,905,640,905,AMB,1,7)+lb(520,950,'|v_d| Δt  (cylinder of electrons)',AMB,30),
@@ -70,7 +70,7 @@ F.c3f312=(s,p,k)=>S3(s,k,p,[beaker()+lb(335,480,'P (+)',RED,34)+lb(655,480,'N (�
  dot(400,720,AMB,13)+lb(400,770,'A',AMB,38)+dot(580,720,AMB,13)+lb(580,770,'B',AMB,38),
  cellH(850,640)+lb(850,740,'cell symbol',MUT,26)]);
 F.c3f312r=(s,p,k)=>S3(s,k,p,[
- beaker()+lb(300,650,'P (+)',RED,30,'end')+lb(695,650,'N (−)',NEG,30,'start')+wr('M335 500L335 470L655 470L655 500')+zg(440,470,550,470,INK,5,16,5)+lb(495,425,'R',AMB,40)+arrow(360,455,420,455,AMB,1,6)+lb(450,420,'I (P to N outside)',AMB,28,'end'),
+ beaker()+lb(305,650,'P+',RED,32,'end')+lb(690,650,'N−',NEG,32,'start')+wr('M335 500L335 470L655 470L655 500')+zg(440,470,550,470,INK,5,16,5)+lb(495,425,'R',AMB,40)+arrow(360,455,420,455,AMB,1,6)+lb(450,420,'I (P to N outside)',AMB,28,'end')+dot(335,470,AMB,10)+lb(305,462,'C',AMB,34)+dot(655,470,AMB,10)+lb(690,462,'D',AMB,34),
  dot(400,720,AMB,11)+lb(400,770,'A',AMB,34)+dot(580,720,AMB,11)+lb(580,770,'B',AMB,34)+zg(420,720,560,720,INK,5,14,5)+lb(490,682,'r',RED,36)+arrow(540,820,420,820,AMB,1,7)+lb(490,865,'I (N to P inside)',AMB,28)]);
 // ---- V5
 F.c3f313=(s,p,k)=>S3(s,k,p,[
