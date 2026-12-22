@@ -1,0 +1,4 @@
+# Ch9 Ray Optics and Optical Instruments builders (theory, 9 videos, not rendered)
+Scripts: /mnt/project-files/ncert/ch09/ch09_v1..v9_script_english.md; Hinglish: ncert/hinglish/ch09_vN_*; plan: ncert/ch09_plan.md; review: ncert/ch09/ch09_review.md.
+Generate: `python3 c9/c9gen.py [n]` -> parts/C9V{n}.py, C9V{n}H.py. Layout spec: c9/c9spec.py (tblfs = table font size, tbly/rh = table position). Checks: `sh c9/check.sh N`, `python3 c9/sheet.py C9VN [still numbers]` (still = script scene number + 1), packets `python3 c9/packet9.py`.
+Figures: figs9.js (c9refl, c9terms, c9sign, c9focus, c9fr, c9ray, c9virt, c9snell, c9slab, c9appd, c9tir, c9prismtir, c9fibre, c9sph, c9lens2, c9lensray, c9power, c9comb, c9prism, c9dev, c9simple, c9comp, c9tele, c9cass; own drawings, no figure numbers printed on screen). engine.py change (additive): the figs loader also loads figs9.js.

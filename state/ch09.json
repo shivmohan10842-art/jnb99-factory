@@ -1,0 +1,41 @@
+{
+ "title": "Class 12 Physics Ch9 Ray Optics and Optical Instruments",
+ "videos": {
+  "V1": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C9V1.py (English) and C9V1H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader needs figs9.js (see c9/README.md); merge with render thread engine.py first"
+  },
+  "V2": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C9V2.py (English) and C9V2H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader needs figs9.js (see c9/README.md); merge with render thread engine.py first"
+  },
+  "V3": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C9V3.py (English) and C9V3H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader needs figs9.js (see c9/README.md); merge with render thread engine.py first"
+  },
+  "V4": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C9V4.py (English) and C9V4H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader needs figs9.js (see c9/README.md); merge with render thread engine.py first"
+  },
+  "V5": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C9V5.py (English) and C9V5H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader needs figs9.js (see c9/README.md); merge with render thread engine.py first"
+  },
+  "V6": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C9V6.py (English) and C9V6H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader needs figs9.js (see c9/README.md); merge with render thread engine.py first"
+  },
+  "V7": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C9V7.py (English) and C9V7H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader needs figs9.js (see c9/README.md); merge with render thread engine.py first"
+  },
+  "V8": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C9V8.py (English) and C9V8H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader needs figs9.js (see c9/README.md); merge with render thread engine.py first"
+  },
+  "V9": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C9V9.py (English) and C9V9H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader needs figs9.js (see c9/README.md); merge with render thread engine.py first"
+  }
+ }
+}
