@@ -54,3 +54,8 @@ F.c6sine=(s,p,k)=>{const X=t=>160+720*t/360;let pts=[];for(let t=0;t<=360;t+=6)p
  return S6(s,k,p,[ln(120,730,910,730,MUT,4)+ln(160,570,160,890,MUT,4)+lb(140,580,'ε',INK,32,'end')+lb(910,700,'θ',INK,32)+['0','90°','180°','270°','360°'].map((t,i)=>lb(X(i*90),815,t,MUT,24)).join(''),
  `<path d="M${pts.join('L')}" stroke="${BLU}" stroke-width="6" fill="none"/>`,
  cc(X(90),590,10,RED)+lb(X(90)+16,575,'ε₀',RED,32,'start')+cc(X(270),870,10,RED)+lb(X(270)-18,885,'−ε₀',RED,32,'end')+ic])};
+F.c6sector=(s,p,k)=>{const ox=250,oy=900,R=360,th=0.95,px=ox+R,py=oy,qx=ox+R*Math.cos(th),qy=oy-R*Math.sin(th);let xs='';for(const [x,y] of [[380,830],[460,780],[540,830],[470,870],[560,740],[400,760]])xs+=lb(x,y+9,'×',BLU,34);
+ const zz=(x1,x2,y)=>{const n=6,d=(x2-x1)/n;let q=`${x1} ${y}`;for(let i=0;i<n;i++)q+=`L${x1+d*(i+.5)} ${y+(i%2?-18:18)}`;q+=`L${x2} ${y}`;return `<path d="M${q}" stroke="${AMB}" stroke-width="6" fill="none"/>`};
+ return S6(s,k,p,[wire6([[ox,oy],[ox+R/2-60,oy]],MUT,5)+zz(ox+R/2-60,ox+R/2+60,oy)+wire6([[ox+R/2+60,oy],[px,py]],MUT,5)+arc4(ox,oy,R,0,-th,MUT,5)+wire6([[qx,qy],[ox,oy]],GRN2,7)+xs+cc(ox,oy,9,INK)+lb(ox-28,oy+10,'O',INK,34,'end')+lb(px+18,py+10,'P',INK,34,'start')+lb(qx+12,qy-14,'Q',INK,34,'start')+lb(ox+R/2,oy+54,'resistor',AMB,26),
+  lb(ox+R*0.5*Math.cos(th)-30,oy-R*0.5*Math.sin(th)-12,'R',GRN2,32,'end')+arc4(ox,oy,90,0,-th,RED,6)+lb(ox+118,oy-52,'θ',RED,38),
+  lb(800,700,'rod OQ rotates',AMB,28)+lb(800,770,'B into the page',BLU,28)])};
