@@ -22,4 +22,4 @@ F.c12lev2=(s,p,k)=>{const Y={1:900,2:720,3:600},L=(n)=>ln(250,Y[n],650,Y[n],INK,
  let w=[];for(let i=0;i<=20;i++)w.push([450+i*12,690+14*Math.sin(i*1.2)]);
  return S12(s,k,p,[L(1)+L(2)+L(3),arrow(400,Y[3]+6,400,Y[2]-6,RED,1,8)+lb(380,660,'3 → 2',RED,28,'end'),pl9(w,BLU,5)+lb(690,668,'photon  hν = E₃ − E₂',BLU,26,'start')])};
 F.c12stand=(s,p,k)=>{const pts=[];for(let i=0;i<=400;i++){const a=i/400*2*Math.PI,r=170+26*Math.sin(4*a);pts.push([460+r*Math.cos(a),740+r*Math.sin(a)])}
- return S12(s,k,p,[nuc12(460,740)+circ4(460,740,170,MUT,4,'10 8')+lb(460,985,'orbit of radius r',MUT,24),pl9(pts,BLU,6),lb(460,520,'2πr = 4λ  (n = 4)',INK,30)])};
+ return S12(s,k,p,[nuc12(460,740)+circ4(460,740,170,MUT,4,'10 8')+lb(460,985,'orbit of radius r',MUT,24),pl9(pts,BLU,6),lb(460,520,'2πrₙ = 4λ  (n = 4)',INK,30)])};
