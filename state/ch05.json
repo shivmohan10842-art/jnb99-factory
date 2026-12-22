@@ -1,0 +1,21 @@
+{
+ "title": "Class 12 Physics Ch5 Magnetism and Matter",
+ "videos": {
+  "V1": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C5V1.py (English) and C5V1H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader needs figs5.js (see c5/README.md); merge with render thread engine.py first"
+  },
+  "V2": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C5V2.py (English) and C5V2H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader needs figs5.js (see c5/README.md); merge with render thread engine.py first"
+  },
+  "V3": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C5V3.py (English) and C5V3H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader needs figs5.js (see c5/README.md); merge with render thread engine.py first"
+  },
+  "V4": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C5V4.py (English) and C5V4H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader needs figs5.js (see c5/README.md); merge with render thread engine.py first"
+  }
+ }
+}
