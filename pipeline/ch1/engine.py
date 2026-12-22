@@ -42,6 +42,10 @@ def layout(sc):
                     L=wrap(it[2],44);h_=108+44*len(L);yb=out_bot[0]-h_;out.append({'at':at_,'k':'def','L':L,'lab':(it[3] if len(it)>3 else 'DEFINITION'),'y':yb,'h':h_,'f':1,'x':80,'w':880});out_bot[0]=yb-14
                 else:
                     L=wrap(it[2],41);h_=(108+44*len(L))*f;out.append({'at':at_,'k':'def','L':L,'lab':(it[3] if len(it)>3 else 'DEFINITION'),'y':cur,'h':h_,'f':f});cur+=h_+16*f
+            elif kind=='tbox':
+                L=wrap(it[2],32);bh_=(56+58*len(L))*f;out.append({'at':at_,'k':'tbox','L':L,'y':cur,'bh':bh_,'f':f});cur+=bh_+22*f
+            elif kind=='trem':
+                L=wrap(it[2],34);bh_=(100+52*len(L))*f;out.append({'at':at_,'k':'trem','L':L,'y':cur,'bh':bh_,'f':f});cur+=bh_+22*f
             elif kind=='rec':out.append({'at':at_,'k':'rec','t':it[2],'y':cur});cur+=125*f
             elif kind=='rem':
                 bh_=(195 if sc.get('stack') else 250)*f;out.append({'at':at_,'k':'rem','tex':'$'+it[2],'y':cur,'sz':(48 if sc.get('stack') else 52)*f,'bh':bh_});cur+=bh_+25*f
@@ -58,6 +62,8 @@ const item0=(s,it)=>{const a=s[Math.min(it.at,s.length-1)];
  if(it.k=='eq')return g(a,tx(RX,it.y,it.tex,{a:'start',s:it.sz||54,c:1,max:800}));
  if(it.k=='box')return g(a,`<rect x="${RX}" y="${it.y}" width="830" height="${it.bh||180}" rx="28" fill="${AMB}"/>`+tx(RX+415,it.y+(it.bh||180)*.51,it.tex,{s:it.sz||60,f:'#0F1B2D',w:700,c:1,max:740}));
  if(it.k=='rem')return g(a,`<rect x="${RX}" y="${it.y}" width="830" height="${it.bh}" rx="28" fill="rgba(255,176,32,.10)" stroke="${AMB}" stroke-width="6"/>`+tx(RX+34,it.y+52,'⭐ REMEMBER THIS',{a:'start',s:32,f:AMB,w:800})+tx(RX+415,it.y+it.bh*.64,it.tex,{s:it.sz,w:700,c:1,max:760}));
+ if(it.k=='tbox')return g(a,`<rect x="${RX}" y="${it.y}" width="830" height="${it.bh}" rx="28" fill="${AMB}"/>`+it.L.map((l,i)=>tx(RX+415,it.y+(it.bh-it.L.length*58*it.f)/2+46*it.f+i*58*it.f,l,{s:44*it.f,f:'#0F1B2D',w:700})).join(''));
+ if(it.k=='trem')return g(a,`<rect x="${RX}" y="${it.y}" width="830" height="${it.bh}" rx="28" fill="rgba(255,176,32,.10)" stroke="${AMB}" stroke-width="6"/>`+tx(RX+34,it.y+52*it.f,'⭐ REMEMBER THIS',{a:'start',s:32,f:AMB,w:800})+it.L.map((l,i)=>tx(RX+415,it.y+(100*it.f)+i*52*it.f,l,{s:42*it.f,f:INK,w:700})).join(''));
  if(it.k=='bul')return g(a,it.L.map((l,i)=>tx(RX,it.y+40+i*52*(it.f||1),(i?'   ':'•  ')+l,{a:'start',s:38})).join(''));
  if(it.k=='def')return g(a,`<rect x="${it.x||RX}" y="${it.y}" width="${it.w||830}" height="${it.h}" rx="24" fill="rgba(124,196,255,.09)" stroke="${BLU}" stroke-width="4"/>`+tx((it.x||RX)+28,it.y+50*(it.f||1),'📖 '+it.lab,{a:'start',s:30,f:BLU,w:800})+it.L.map((l,i)=>tx((it.x||RX)+28,it.y+(100+i*44)*(it.f||1),l,{a:'start',s:36*(it.f||1)+(it.f>.8?0:3)})).join(''));
  if(it.k=='rec')return g(a,tx(LX,it.y+55,'•  '+it.t,{a:'start',s:54}));
@@ -197,7 +203,7 @@ def build(P,part):
         d={k:v for k,v in sc.items() if k not in('say','items')};d.update(starts=tm['starts'],dur=tm['dur'],items=layout(sc) if sc.get('type','norm')=='norm' else [])
         SC.append(d)
     lib=open('../v2/lib.js').read().split('\n')[:16]
-    js='\n'.join(lib)+'\n'+open('figs.js').read()+f"\nconst PART={json.dumps(P.PART)};const SC={json.dumps(SC)};\n"+JS.replace('__H2__','true' if os.environ.get('HDR2','1') else 'false')
+    js='\n'.join(lib)+'\n'+open('figs.js').read()+(open('figs2.js').read() if os.path.exists('figs2.js') else '')+f"\nconst PART={json.dumps(P.PART)};const SC={json.dumps(SC)};\n"+JS.replace('__H2__','true' if os.environ.get('HDR2','1') else 'false')
     open(f'out/{part}.js','w').write(js)
     open(f'out/{part}.html','w').write('<!doctype html><meta charset="utf-8"><style>body{margin:0;background:#0F1B2D}svg{display:block;font-family:Inter,sans-serif}.h{font-family:Poppins,sans-serif;font-weight:700}mjx-container{display:none}</style><svg id="s" width="1920" height="1080" viewBox="0 0 1920 1080"></svg><script>MathJax={svg:{fontCache:"none"},startup:{typeset:false}}</script><script src="../../node_modules/mathjax/es5/tex-svg.js"></script><script src="'+part+'.js"></script>')
     if P.PART.get('vert'):
