@@ -1,0 +1,29 @@
+PART={'id':'C12V6H','n':0,'pn':6,'ch':12,'name':'Atoms','ser':['Intro and Rutherford', 'Alpha Scattering', 'Electron Orbits', 'Bohr Postulates', 'Energy Levels', 'Line Spectra', 'de Broglie and Limits', 'Summary'],'lang':'hi'}
+def N(sec,lab,title,subt,say,items,**k):
+    d={'type':'norm','sec':sec,'title':title,'subt':subt,'say':say,'items':items,'lab':lab};d.update(k);return d
+T=lambda a,b,c:[('neet',a),('jee',b),('brd',c)]
+SCENES=[
+ {'lock':2.2,'say':['Jay En Bee, ninety-nine point nine.'],'silent':2.2,'tail':-0.6,'title':'sting','type':'sting'},
+ {'chap':'Class 12 Physics · Chapter 12 · Atoms','stitle':'NCERT 99.9','tag':'Complete NCERT  ·  Class 12 Physics','chips':['Every topic','Derivations','Formulae','Diagrams','Line by line NCERT'],'say':[],'silent':3.1,'title':'series','type':'series'},
+ N('LINE SPECTRA OF HYDROGEN','12.5','Line spectra of hydrogen','Photon from a transition',
+   ['Twelve point five। Hydrogen atom के line spectra। Bohr के model की तीसरी अभिधारणा के अनुसार, जब कोई atom, quantum number n i वाली ऊँची ऊर्जा अवस्था से, quantum number n f वाली निम्न ऊर्जा अवस्था में संक्रमण करता है, जहाँ n f, n i से कम है, तो ऊर्जा का अंतर frequency nu i f वाले एक photon द्वारा ले जाया जाता है, ताकि h nu i f equals E n i minus E n f। यह equation twelve point eleven है।', 'क्योंकि n f और n i दोनों पूर्णांक हैं, यह तुरंत दिखाता है कि अलग-अलग atomic levels के बीच संक्रमणों में light विविध विविक्त frequencies पर विकीर्ण होती है।'],
+   [[1, 'eq', 'h\\nu_{if}=E_{n_i}-E_{n_f},\\quad n_f<n_i  (12.11)'], [1, 'rem', 'h\\nu_{if}=E_{n_i}-E_{n_f}\\quad(12.11)'], [1, 'bul', 'Integer levels give discrete frequencies: a line spectrum']],tags=T('NEET ★★★','JEE ★★★','Boards: formula important'),tagAt=-1),
+ N('LINE SPECTRA OF HYDROGEN','12.5','Line spectra of hydrogen','Emission lines',
+   ['Atomic spectra की अलग-अलग रेखाएँ तब बनती हैं जब electrons ऊँची ऊर्जा अवस्था से निम्न ऊर्जा अवस्था में कूदते हैं और photons उत्सर्जित होते हैं। इन spectral रेखाओं को emission lines कहते हैं।'],
+   [[0, 'fig', 'c12lev2', {'o': [0, 0, 0], 'n': 3}], [0, 'def', 'produced when an electron jumps from a higher to a lower energy state and a photon is emitted.', 'EMISSION LINES'], [0, 'bul', 'Emission: down a level, photon out']],tags=T('NEET ★★★','JEE ★★★','Boards: concept important'),tagAt=-1),
+ N('LINE SPECTRA OF HYDROGEN','12.5','Line spectra of hydrogen','Absorption lines',
+   ['जब कोई atom ऐसा photon सोखता है जिसकी ऊर्जा ठीक उतनी हो जितनी निम्न ऊर्जा अवस्था के electron को उच्च ऊर्जा अवस्था में संक्रमण के लिए चाहिए, तो इस प्रक्रिया को absorption कहते हैं।', 'इसलिए अगर frequencies की सतत range वाले photons किसी विरल gas से गुज़रें और फिर spectrometer से विश्लेषित हों, तो सतत spectrum में absorption की काली spectral रेखाओं की एक श्रृंखला दिखती है। काली रेखाएँ उन frequencies को दिखाती हैं जो gas के atoms ने सोख लीं।'],
+   [[1, 'fig', 'c2tbl', {'rows': [['Process', 'What happens'], ['Emission', 'Electron falls to a lower level; a photon leaves'], ['Absorption', 'Electron rises to a higher level; a photon of exactly the energy difference is absorbed']], 'cw': [0.167, 0.833], 'rh': 110, 'y0': 558}], [1, 'bul', 'Dark lines in the continuous spectrum: frequencies absorbed by the gas']],tags=T('NEET ★★★','JEE ★★★','Boards: concept important'),tagAt=-1),
+ N('LINE SPECTRA OF HYDROGEN','12.5','Line spectra of hydrogen','A worked transition',
+   ['इसका उपयोग करके n equals three से n equals two में संक्रमण में निकला photon निकालते हैं। Photon की ऊर्जा है E three minus E two, यानी minus one point five one minus minus three point four zero electron volt। यह है one point eight nine electron volt।', 'Frequency, ऊर्जा को h से भाग देने पर मिलती है, यानी one point eight nine times one point six times ten to the power minus nineteen, divided by six point six three times ten to the power minus thirty four। यह लगभग four point six times ten to the power fourteen hertz है। Wavelength है c over nu, जो लगभग छह सौ अट्ठावन nanometre है, यानी visible क्षेत्र की लाल रेखा।'],
+   [[1, 'eq', 'h\\nu=E_3-E_2=-1.51-(-3.40)=1.89\\ \\text{eV}'], [1, 'eq', '\\nu=\\dfrac{1.89\\times1.6\\times10^{-19}}{6.63\\times10^{-34}}\\approx4.6\\times10^{14}\\ \\text{Hz},\\quad \\lambda=\\dfrac{c}{\\nu}\\approx658\\ \\text{nm}'], [1, 'rem', 'h\\nu=E_3-E_2']],tags=T('NEET ★★★','JEE ★★★','Boards: numerical important'),tagAt=-1,stack=True),
+ N('LINE SPECTRA OF HYDROGEN','12.5','Line spectra of hydrogen',"Bohr's achievement",
+   ['Bohr के model द्वारा hydrogen atom के spectrum की व्याख्या एक शानदार उपलब्धि थी, जिसने आधुनिक quantum सिद्धांत की ओर प्रगति को बहुत बल दिया। Nineteen twenty two में Bohr को Physics का Nobel Prize मिला।'],
+   [[0, 'bul', "Bohr's explanation of the hydrogen spectrum: a brilliant achievement"], [0, 'bul', '1922: Nobel Prize in Physics']],tags=T('NEET ★★','JEE ★★','Boards: concept'),tagAt=-1),
+ N('PAUSE AND TRY','12.5','Pause and try','Think…',
+   ['सोच लो। Ground state में एक hydrogen atom एक photon सोखकर n equals two अवस्था में जाता है। Photon की frequency क्या है? ऊर्जा अंतर ten point two electron volt लो।', '~5.0', 'Photon की ऊर्जा, ऊर्जा अंतर ten point two electron volt के बराबर है, यानी ten point two times one point six times ten to the power minus nineteen joule। इसलिए frequency इसे h से भाग देने पर मिलती है, जो लगभग two point five times ten to the power fifteen hertz है।'],
+   [[0, 'fig', 'c2pz', {'cds': [1]}], [2, 'box', '\\nu=\\dfrac{10.2\\times1.6\\times10^{-19}}{6.63\\times10^{-34}}\\approx2.5\\times10^{15}\\ \\text{Hz}']]),
+ {'type': 'fun', 'say': ['मुझे भूल तो नहीं जाओगे?', 'मैं हूँ h nu equals E i minus E f। मुझे भूलना मत!', '~0.9'], 'big': 'मुझे भूल तो नहीं जाओगे?', 'hl': 'hν = Eᵢ − E_f', 'sub': 'मैं हूँ संक्रमण से निकला photon ❤', 'silent': 0.3, 'tail': 0.8, 'title': 'fun67', 'lab': 'F'},
+ {'say':[],'silent':1.1,'title':'end','type':'end'}]
+for _s in SCENES:
+    if _s.get('type')=='norm':_s['silent']=0.8;_s['tail']=1.2

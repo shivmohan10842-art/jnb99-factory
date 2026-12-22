@@ -1,0 +1,37 @@
+{
+ "title": "Class 12 Physics Ch12 Atoms",
+ "videos": {
+  "V1": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C12V1.py (English) and C12V1H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader lists figs12.js (see c12/README.md)"
+  },
+  "V2": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C12V2.py (English) and C12V2H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader lists figs12.js (see c12/README.md)"
+  },
+  "V3": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C12V3.py (English) and C12V3H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader lists figs12.js (see c12/README.md)"
+  },
+  "V4": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C12V4.py (English) and C12V4H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader lists figs12.js (see c12/README.md)"
+  },
+  "V5": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C12V5.py (English) and C12V5H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader lists figs12.js (see c12/README.md)"
+  },
+  "V6": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C12V6.py (English) and C12V6H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader lists figs12.js (see c12/README.md)"
+  },
+  "V7": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C12V7.py (English) and C12V7H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader lists figs12.js (see c12/README.md)"
+  },
+  "V8": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C12V8.py (English) and C12V8H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader lists figs12.js (see c12/README.md)"
+  }
+ }
+}
