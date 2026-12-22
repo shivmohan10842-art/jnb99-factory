@@ -1,0 +1,4960 @@
+{
+ "1": [
+  {
+   "i": 1,
+   "col": 0,
+   "rect": [
+    24.0,
+    30.0,
+    30.0,
+    84.0
+   ],
+   "drop": false,
+   "txt": ""
+  },
+  {
+   "i": 2,
+   "col": 0,
+   "rect": [
+    24.0,
+    94.0,
+    278.0,
+    114.5
+   ],
+   "drop": false,
+   "txt": "1. Potential Energy"
+  },
+  {
+   "i": 3,
+   "col": 0,
+   "rect": [
+    24.0,
+    123.6,
+    265.5,
+    174.8
+   ],
+   "drop": false,
+   "txt": "Introduction \u2022 Energy is conserved, so many problems are solved from energy even"
+  },
+  {
+   "i": 4,
+   "col": 0,
+   "rect": [
+    24.0,
+    185.9,
+    275.4,
+    271.5
+   ],
+   "drop": false,
+   "txt": "Electrostatic potential energy Gravity: U(h) = mgh (zero at the surface). Every "
+  },
+  {
+   "i": 5,
+   "col": 0,
+   "rect": [
+    24.0,
+    282.9,
+    179.3,
+    291.6
+   ],
+   "drop": false,
+   "txt": "Expression for potential energy"
+  },
+  {
+   "i": 6,
+   "col": 0,
+   "rect": [
+    27.0,
+    299.7,
+    276.3,
+    364.2
+   ],
+   "drop": false,
+   "txt": "q moved from R to P Charge Q at origin; bring test charge q from R to P against "
+  },
+  {
+   "i": 7,
+   "col": 0,
+   "rect": [
+    24.0,
+    372.8,
+    267.8,
+    456.3
+   ],
+   "drop": false,
+   "txt": "External force just balances the electric force: \ue001ext = \u2212\ue001E, so q moves infinite"
+  },
+  {
+   "i": 8,
+   "col": 0,
+   "rect": [
+    24.0,
+    466.8,
+    259.3,
+    517.2
+   ],
+   "drop": false,
+   "txt": "Definition Electric potential energy difference between two points: work done by"
+  },
+  {
+   "i": 9,
+   "col": 1,
+   "rect": [
+    294.0,
+    96.5,
+    547.9,
+    151.9
+   ],
+   "drop": true,
+   "txt": "Ex 1 Charge moved slowly A \u2192 B in the field of fixed charges; external agent doe"
+  },
+  {
+   "i": 10,
+   "col": 1,
+   "rect": [
+    294.0,
+    161.9,
+    547.9,
+    207.1
+   ],
+   "drop": true,
+   "txt": "Try Yourself 1 Now the charge is released from rest at B. KE when it crosses A? "
+  },
+  {
+   "i": 11,
+   "col": 1,
+   "rect": [
+    294.0,
+    219.7,
+    538.0,
+    294.8
+   ],
+   "drop": false,
+   "txt": "Reference for potential energy PE is fixed only up to an additive constant; only"
+  },
+  {
+   "i": 12,
+   "col": 1,
+   "rect": [
+    294.0,
+    307.9,
+    534.6,
+    358.4
+   ],
+   "drop": false,
+   "txt": "PE of a point charge PE of charge q at a point: work done by the external force "
+  },
+  {
+   "i": 13,
+   "col": 1,
+   "rect": [
+    294.0,
+    369.8,
+    534.5,
+    452.2
+   ],
+   "drop": false,
+   "txt": "Sign of the work (i)  |  (ii) \u2022 (i) Proton fixed, electron brought from \u221e: force"
+  },
+  {
+   "i": 14,
+   "col": 2,
+   "rect": [
+    563.9,
+    96.5,
+    817.9,
+    220.5
+   ],
+   "drop": true,
+   "txt": "Try Yourself 2 Particles move as shown in a uniform field. Does PE increase or d"
+  },
+  {
+   "i": 15,
+   "col": 2,
+   "rect": [
+    563.9,
+    233.1,
+    815.2,
+    312.3
+   ],
+   "drop": false,
+   "txt": "PE of two point charges q1, q2 at separation r1 (PE U1); separation increased to"
+  },
+  {
+   "i": 16,
+   "col": 2,
+   "rect": [
+    594.5,
+    320.3,
+    787.3,
+    366.3
+   ],
+   "drop": false,
+   "txt": "Initial, final  |  element dWE = \ue001\u00b7d\ue002 = F dr cos 0 = (q1q2/4\u03c0\u03b50) dr/r\u00b2"
+  },
+  {
+   "i": 17,
+   "col": 2,
+   "rect": [
+    563.9,
+    374.8,
+    807.7,
+    463.5
+   ],
+   "drop": false,
+   "txt": "WE = \u222br1 r2 (q1q2/4\u03c0\u03b50) dr/r\u00b2 WE = \u2212(q1q2/4\u03c0\u03b50) (1/r2 \u2212 1/r1) U2 \u2212 U1 = \u2212WE, so "
+  },
+  {
+   "i": 18,
+   "col": 2,
+   "rect": [
+    563.9,
+    474.0,
+    817.9,
+    509.8
+   ],
+   "drop": true,
+   "txt": "Try Yourself 3 If PE is taken zero at separation r0, what is U(r)? Difference fo"
+  },
+  {
+   "i": 19,
+   "col": 2,
+   "rect": [
+    563.9,
+    522.4,
+    812.7,
+    554.4
+   ],
+   "drop": false,
+   "txt": "PE of many charges Add the interaction energies of all possible pairs (two at a "
+  }
+ ],
+ "2": [
+  {
+   "i": 1,
+   "col": 0,
+   "rect": [
+    24.0,
+    34.1,
+    221.5,
+    102.0
+   ],
+   "drop": true,
+   "txt": "Ex 2 Charges q at x = \u2212a, 0, a. PE of the system? System"
+  },
+  {
+   "i": 2,
+   "col": 0,
+   "rect": [
+    56.3,
+    113.0,
+    245.7,
+    132.9
+   ],
+   "drop": true,
+   "txt": ""
+  },
+  {
+   "i": 3,
+   "col": 0,
+   "rect": [
+    137.8,
+    140.5,
+    164.2,
+    147.1
+   ],
+   "drop": true,
+   "txt": "(i)  |  (ii)"
+  },
+  {
+   "i": 4,
+   "col": 0,
+   "rect": [
+    24.0,
+    155.1,
+    267.8,
+    245.7
+   ],
+   "drop": true,
+   "txt": "(iii) Three pairs: (\u2212a, 0), (0, a), (\u2212a, a): U1 = U2 = q\u00b2/4\u03c0\u03b50a ,  U3 = q\u00b2/4\u03c0\u03b50("
+  },
+  {
+   "i": 5,
+   "col": 0,
+   "rect": [
+    24.0,
+    253.7,
+    278.0,
+    274.2
+   ],
+   "drop": false,
+   "txt": "2. PE in an External Field"
+  },
+  {
+   "i": 6,
+   "col": 0,
+   "rect": [
+    24.0,
+    283.3,
+    267.8,
+    376.6
+   ],
+   "drop": false,
+   "txt": "Two charges in an external field q1, q2 at A (\ue0021), B (\ue0022) in external field \ue000; V"
+  },
+  {
+   "i": 7,
+   "col": 0,
+   "rect": [
+    24.0,
+    387.1,
+    278.0,
+    463.9
+   ],
+   "drop": true,
+   "txt": "Ex 3 Three +q at vertices of an equilateral triangle, side a. Work required to m"
+  },
+  {
+   "i": 8,
+   "col": 1,
+   "rect": [
+    294.0,
+    34.1,
+    538.7,
+    75.8
+   ],
+   "drop": true,
+   "txt": "Ex 4 Interaction energy of the three square arrangements (side a). Each has 4 si"
+  },
+  {
+   "i": 9,
+   "col": 1,
+   "rect": [
+    341.0,
+    84.2,
+    500.9,
+    136.6
+   ],
+   "drop": true,
+   "txt": ""
+  },
+  {
+   "i": 10,
+   "col": 1,
+   "rect": [
+    406.4,
+    144.2,
+    435.5,
+    150.8
+   ],
+   "drop": true,
+   "txt": "(a)  |  (b)"
+  },
+  {
+   "i": 11,
+   "col": 1,
+   "rect": [
+    384.2,
+    158.8,
+    457.7,
+    224.0
+   ],
+   "drop": true,
+   "txt": "(c)"
+  },
+  {
+   "i": 12,
+   "col": 1,
+   "rect": [
+    342.0,
+    240.0,
+    499.9,
+    324.2
+   ],
+   "drop": true,
+   "txt": ""
+  },
+  {
+   "i": 13,
+   "col": 1,
+   "rect": [
+    392.2,
+    331.8,
+    449.7,
+    338.4
+   ],
+   "drop": true,
+   "txt": "solution sketches"
+  },
+  {
+   "i": 14,
+   "col": 1,
+   "rect": [
+    385.1,
+    346.4,
+    456.8,
+    431.6
+   ],
+   "drop": true,
+   "txt": ""
+  },
+  {
+   "i": 15,
+   "col": 1,
+   "rect": [
+    304.1,
+    442.0,
+    537.8,
+    540.6
+   ],
+   "drop": true,
+   "txt": "Ua = 4kq\u00b2/a + 2kq\u00b2/\u221a2a Ub = \u22124kq\u00b2/a + 2kq\u00b2/\u221a2a Uc = 2kq\u00b2/a \u2212 2kq\u00b2/a \u2212 2kq\u00b2/\u221a2a U"
+  },
+  {
+   "i": 16,
+   "col": 2,
+   "rect": [
+    563.9,
+    34.5,
+    817.9,
+    171.1
+   ],
+   "drop": true,
+   "txt": "Ex 5 +q and \u2212q (mass m each) revolve in a circle of radius R under mutual attrac"
+  },
+  {
+   "i": 17,
+   "col": 2,
+   "rect": [
+    563.9,
+    181.1,
+    817.9,
+    310.4
+   ],
+   "drop": true,
+   "txt": "Ex 6 Proton fixed at origin; another released from rest at distance r. Speed (i)"
+  },
+  {
+   "i": 18,
+   "col": 2,
+   "rect": [
+    563.9,
+    320.4,
+    817.9,
+    375.0
+   ],
+   "drop": true,
+   "txt": "Try Yourself 4 Is conservation of linear momentum applicable here? The proton at"
+  },
+  {
+   "i": 19,
+   "col": 2,
+   "rect": [
+    563.9,
+    385.0,
+    817.9,
+    545.9
+   ],
+   "drop": true,
+   "txt": "Ex 7 Particles (m1, q), (m2, q) released from rest at separation r. Final speeds"
+  }
+ ],
+ "3": [
+  {
+   "i": 1,
+   "col": 0,
+   "rect": [
+    24.0,
+    34.5,
+    278.0,
+    173.0
+   ],
+   "drop": true,
+   "txt": "Ex 8 Electron (m, \u2212e) from far away with speed v0, impact parameter b, near a fi"
+  },
+  {
+   "i": 2,
+   "col": 0,
+   "rect": [
+    24.0,
+    182.2,
+    277.4,
+    199.2
+   ],
+   "drop": true,
+   "txt": "Key points: U = sum over pairs; slow motion Wext = \u0394U; external field U = qV; di"
+  },
+  {
+   "i": 3,
+   "col": 0,
+   "rect": [
+    24.0,
+    209.6,
+    278.0,
+    293.8
+   ],
+   "drop": true,
+   "txt": "Practice 1 Q1 Negative charge moved from A to B. PE of system increases, decreas"
+  },
+  {
+   "i": 4,
+   "col": 0,
+   "rect": [
+    24.0,
+    303.3,
+    278.0,
+    360.3
+   ],
+   "drop": true,
+   "txt": "No. Question Key step Answer Q2 \ue000 = 20 \ue100 V/m; negative charge moves along \u2212x. PE"
+  },
+  {
+   "i": 5,
+   "col": 0,
+   "rect": [
+    24.0,
+    373.0,
+    278.0,
+    439.0
+   ],
+   "drop": true,
+   "txt": "Q3 VA = 10 V, VB = 20 V, d = 1 m. Work by field carrying a proton from B to A? W"
+  },
+  {
+   "i": 6,
+   "col": 0,
+   "rect": [
+    24.0,
+    448.5,
+    278.0,
+    488.3
+   ],
+   "drop": true,
+   "txt": "No. Question Key step Answer Q4 \u2212q (m) circles fixed q at radius r. Total energy"
+  },
+  {
+   "i": 7,
+   "col": 1,
+   "rect": [
+    294.0,
+    34.5,
+    547.9,
+    112.3
+   ],
+   "drop": true,
+   "txt": "Q5 Charges \u00b1Q alternate at the cube vertices. PE of system is +, \u2212, zero? 12 edg"
+  },
+  {
+   "i": 8,
+   "col": 1,
+   "rect": [
+    294.0,
+    121.8,
+    547.9,
+    184.8
+   ],
+   "drop": true,
+   "txt": "No. Question Key step Answer Q6 Three +1 \u03bcC, equilateral triangle side 40 cm. U?"
+  },
+  {
+   "i": 9,
+   "col": 1,
+   "rect": [
+    294.0,
+    195.3,
+    547.9,
+    282.5
+   ],
+   "drop": true,
+   "txt": "Q8 Q at four corners (side a). O centre, O\u2032 mid-side. Work to take an electron f"
+  },
+  {
+   "i": 10,
+   "col": 1,
+   "rect": [
+    294.0,
+    292.5,
+    547.9,
+    398.5
+   ],
+   "drop": true,
+   "txt": "Q9 \u2212q (m) at midpoint M of fixed +Q, +Q (each a from M) is given v \u22a5 AB, v\u00b2 = 2K"
+  },
+  {
+   "i": 11,
+   "col": 1,
+   "rect": [
+    294.0,
+    408.0,
+    547.9,
+    456.5
+   ],
+   "drop": true,
+   "txt": "No. Question Key step Answer Q10 Eight q on a cube (side a): U = 12 (kq\u00b2/a) x. x"
+  },
+  {
+   "i": 12,
+   "col": 2,
+   "rect": [
+    563.9,
+    32.0,
+    817.9,
+    52.5
+   ],
+   "drop": false,
+   "txt": "3. Electric Potential"
+  },
+  {
+   "i": 13,
+   "col": 2,
+   "rect": [
+    563.9,
+    61.6,
+    815.8,
+    178.3
+   ],
+   "drop": false,
+   "txt": "Idea and definition Work against the field Pushing a small +ve charge towards a "
+  },
+  {
+   "i": 14,
+   "col": 2,
+   "rect": [
+    563.9,
+    190.5,
+    807.7,
+    233.4
+   ],
+   "drop": false,
+   "txt": "Unit 1 volt (V) = 1 joule/coulomb Potential is often called voltage."
+  },
+  {
+   "i": 15,
+   "col": 2,
+   "rect": [
+    563.9,
+    244.8,
+    810.2,
+    308.3
+   ],
+   "drop": false,
+   "txt": "Potential difference VP \u2212 VR: work by external force bringing unit +ve charge sl"
+  },
+  {
+   "i": 16,
+   "col": 2,
+   "rect": [
+    563.9,
+    317.1,
+    817.9,
+    382.7
+   ],
+   "drop": true,
+   "txt": "Ex 9 \u0394V = VB \u2212 VA = 24.0 V. \u0394U for a charge of (a) 2.20\u00d710\u22126 C (b) \u22121.10\u00d710\u22126 C "
+  },
+  {
+   "i": 17,
+   "col": 2,
+   "rect": [
+    563.9,
+    392.7,
+    817.9,
+    459.3
+   ],
+   "drop": true,
+   "txt": "Ex 10 Particle (m, +q) released at A passes B with speed v. Which point is at hi"
+  },
+  {
+   "i": 18,
+   "col": 2,
+   "rect": [
+    563.9,
+    469.3,
+    817.9,
+    515.3
+   ],
+   "drop": true,
+   "txt": "Ex 11 10 C moved slowly A \u2192 B; external work 100 J. VA \u2212 VB? VA \u2212 VB = (UA \u2212 UB)"
+  }
+ ],
+ "4": [
+  {
+   "i": 1,
+   "col": 0,
+   "rect": [
+    24.0,
+    34.1,
+    278.0,
+    121.7
+   ],
+   "drop": false,
+   "txt": "Potential due to a point charge Unit charge at P q at O; P at distance r (\ue01d = \ue002)"
+  },
+  {
+   "i": 2,
+   "col": 0,
+   "rect": [
+    34.2,
+    132.2,
+    267.8,
+    187.8
+   ],
+   "drop": false,
+   "txt": "dW = \ue001ext\u00b7d\ue002 = \u2212\ue000\u00b7d\ue002 = \u2212(q/4\u03c0\u03b50r\u00b2) dr V = \u2212\u222b\u221e r (q/4\u03c0\u03b50r\u00b2) dr V = \u2212(q/4\u03c0\u03b50) [\u22121/"
+  },
+  {
+   "i": 3,
+   "col": 0,
+   "rect": [
+    24.0,
+    200.9,
+    276.5,
+    294.9
+   ],
+   "drop": false,
+   "txt": "Concept notes V \u221d 1/r, E \u221d 1/r\u00b2 \u2022 Graph: V vs r (solid), E vs r (dotted) for cha"
+  },
+  {
+   "i": 4,
+   "col": 0,
+   "rect": [
+    24.0,
+    304.2,
+    278.0,
+    360.4
+   ],
+   "drop": true,
+   "txt": "Ex 12 Potential 0.50 m from (a) +20 \u03bcC (b) \u221220 \u03bcC? V = kQ/r (a) (9.0\u00d710\u2079)(20\u00d710\u2212"
+  },
+  {
+   "i": 5,
+   "col": 0,
+   "rect": [
+    24.0,
+    370.4,
+    278.0,
+    503.8
+   ],
+   "drop": true,
+   "txt": "Ex 13 Field lines of (a) a +ve and (b) a \u2212ve point charge. (a) signs of VP \u2212 VQ,"
+  },
+  {
+   "i": 6,
+   "col": 1,
+   "rect": [
+    295.0,
+    28.9,
+    534.5,
+    113.8
+   ],
+   "drop": true,
+   "txt": "\u2022 (a) V \u221d 1/r \u21d2 VP > VQ: positive. VB is less negative than VA: VB \u2212 VA positive"
+  },
+  {
+   "i": 7,
+   "col": 1,
+   "rect": [
+    294.0,
+    121.1,
+    547.9,
+    197.9
+   ],
+   "drop": true,
+   "txt": "Ex 14 Minimum work by external force to bring q = 3.00 \u03bcC from \u221e to 0.500 m from"
+  },
+  {
+   "i": 8,
+   "col": 1,
+   "rect": [
+    294.0,
+    205.4,
+    547.9,
+    225.9
+   ],
+   "drop": false,
+   "txt": "4. Potential of a Dipole"
+  },
+  {
+   "i": 9,
+   "col": 1,
+   "rect": [
+    294.0,
+    235.0,
+    345.2,
+    243.7
+   ],
+   "drop": false,
+   "txt": "Derivation"
+  },
+  {
+   "i": 10,
+   "col": 1,
+   "rect": [
+    297.0,
+    251.8,
+    547.1,
+    401.4
+   ],
+   "drop": false,
+   "txt": "Dipole AB, point P Field of a short dipole \u221d 1/r\u00b3. Dipole AB (AO = OB = a), poin"
+  },
+  {
+   "i": 11,
+   "col": 1,
+   "rect": [
+    294.0,
+    410.1,
+    545.1,
+    525.2
+   ],
+   "drop": false,
+   "txt": "In \u25b3OAC: cos \u03b8 = OC/OA, so OC = a cos \u03b8; also OD = a cos \u03b8. For r \u226b a: PA \u2248 PC ="
+  },
+  {
+   "i": 12,
+   "col": 2,
+   "rect": [
+    563.9,
+    34.1,
+    807.7,
+    106.4
+   ],
+   "drop": false,
+   "txt": "Special cases \u2022 Axis, +q side (\u03b8 = 0): V = p/4\u03c0\u03b50(r\u00b2 \u2212 a\u00b2). \u2022 Axis, \u2212q side (\u03b8 ="
+  },
+  {
+   "i": 13,
+   "col": 2,
+   "rect": [
+    563.9,
+    119.5,
+    814.6,
+    162.2
+   ],
+   "drop": false,
+   "txt": "Concept note \u2022 V depends on \u03b8, not only r: rotating \ue002 about \ue003 at fixed \u03b8 traces "
+  },
+  {
+   "i": 14,
+   "col": 2,
+   "rect": [
+    563.9,
+    169.5,
+    817.9,
+    275.5
+   ],
+   "drop": true,
+   "txt": "Ex 15 Dipole along x-axis, charges separated by 2a, centred at origin. (A) V at "
+  },
+  {
+   "i": 15,
+   "col": 2,
+   "rect": [
+    563.9,
+    285.5,
+    817.9,
+    351.1
+   ],
+   "drop": true,
+   "txt": "Try Yourself 5 If P is to the left of the \u2212ve charge, is part (A) the same? x < "
+  },
+  {
+   "i": 16,
+   "col": 2,
+   "rect": [
+    563.9,
+    361.1,
+    817.9,
+    467.1
+   ],
+   "drop": true,
+   "txt": "Try Yourself 6 q moved from A to B (both at distance r) near a fixed ideal dipol"
+  }
+ ],
+ "5": [
+  {
+   "i": 1,
+   "col": 0,
+   "rect": [
+    24.0,
+    32.0,
+    278.0,
+    52.5
+   ],
+   "drop": false,
+   "txt": "5. System of Charges"
+  },
+  {
+   "i": 2,
+   "col": 0,
+   "rect": [
+    24.0,
+    61.6,
+    270.3,
+    172.8
+   ],
+   "drop": false,
+   "txt": "Superposition of potential System of charges Charges q1 \u2026 qn with position vecto"
+  },
+  {
+   "i": 3,
+   "col": 0,
+   "rect": [
+    24.0,
+    183.9,
+    278.0,
+    255.5
+   ],
+   "drop": false,
+   "txt": "Concept note \u2022 Continuous distribution of density \u03c1(\ue002): divide into elements \u0394V "
+  },
+  {
+   "i": 4,
+   "col": 0,
+   "rect": [
+    24.0,
+    263.0,
+    278.0,
+    360.3
+   ],
+   "drop": true,
+   "txt": "Ex 16 q1 = 2.00 \u03bcC at origin, q2 = \u22126.00 \u03bcC at (0, 3.00) m. (a) V at P(4.00, 0) "
+  },
+  {
+   "i": 5,
+   "col": 1,
+   "rect": [
+    294.0,
+    34.5,
+    547.9,
+    234.1
+   ],
+   "drop": true,
+   "txt": "Ex 17 Charges 3\u00d710\u22128 C and \u22122\u00d710\u22128 C are 15 cm apart. Where on the joining line "
+  },
+  {
+   "i": 6,
+   "col": 1,
+   "rect": [
+    294.0,
+    243.3,
+    541.9,
+    259.3
+   ],
+   "drop": true,
+   "txt": "Concept note: field is zero at only one point, potential is zero at two points."
+  },
+  {
+   "i": 7,
+   "col": 1,
+   "rect": [
+    294.0,
+    268.1,
+    547.9,
+    333.7
+   ],
+   "drop": true,
+   "txt": "Ex 18 q = 4.11\u00d710\u22129 C at origin, \u22122q at x = 1.00 m. (a) V midway (b) point betwe"
+  },
+  {
+   "i": 8,
+   "col": 1,
+   "rect": [
+    294.0,
+    343.7,
+    547.9,
+    497.5
+   ],
+   "drop": true,
+   "txt": "Ex 19 +q each at x = \u22121 m and x = +1 m. Moving along x, is the potential near th"
+  },
+  {
+   "i": 9,
+   "col": 1,
+   "rect": [
+    294.0,
+    507.5,
+    547.9,
+    552.7
+   ],
+   "drop": true,
+   "txt": "Try Yourself 7 Electric field at the origin in the above case? Fields of the equ"
+  },
+  {
+   "i": 10,
+   "col": 2,
+   "rect": [
+    563.9,
+    34.1,
+    754.1,
+    127.0
+   ],
+   "drop": true,
+   "txt": "Try Yourself 8 Which potential graph describes the field shown? Uniform \ue000 along "
+  },
+  {
+   "i": 11,
+   "col": 2,
+   "rect": [
+    625.3,
+    138.0,
+    756.5,
+    190.0
+   ],
+   "drop": true,
+   "txt": ""
+  },
+  {
+   "i": 12,
+   "col": 2,
+   "rect": [
+    676.3,
+    197.6,
+    705.6,
+    204.2
+   ],
+   "drop": true,
+   "txt": "(1)  |  (2)"
+  },
+  {
+   "i": 13,
+   "col": 2,
+   "rect": [
+    635.3,
+    215.2,
+    746.5,
+    274.9
+   ],
+   "drop": true,
+   "txt": ""
+  },
+  {
+   "i": 14,
+   "col": 2,
+   "rect": [
+    563.9,
+    282.5,
+    797.5,
+    311.4
+   ],
+   "drop": true,
+   "txt": "(3)  |  (4) Uniform \ue000 along +y \u21d2 V = \u2212Ey + const, falls linearly with y.  Ans. ("
+  },
+  {
+   "i": 15,
+   "col": 2,
+   "rect": [
+    563.9,
+    320.2,
+    817.9,
+    395.6
+   ],
+   "drop": true,
+   "txt": "Try Yourself 9 V along the line of two fixed charges. At which point is E zero: "
+  },
+  {
+   "i": 16,
+   "col": 2,
+   "rect": [
+    563.9,
+    405.6,
+    817.9,
+    513.4
+   ],
+   "drop": true,
+   "txt": "Ex 20 +q, +2q on x-axis at x = \u2212d, +d. +3q released from rest at y = d. (a) V th"
+  }
+ ],
+ "6": [
+  {
+   "i": 1,
+   "col": 0,
+   "rect": [
+    24.0,
+    32.0,
+    278.0,
+    52.5
+   ],
+   "drop": false,
+   "txt": "6. Continuous Distributions"
+  },
+  {
+   "i": 2,
+   "col": 0,
+   "rect": [
+    24.0,
+    61.6,
+    267.8,
+    116.1
+   ],
+   "drop": false,
+   "txt": "Method Split Q into elements dQ; element at distance r: dV = (1/4\u03c0\u03b50) dQ/r V = \u222b"
+  },
+  {
+   "i": 3,
+   "col": 0,
+   "rect": [
+    24.0,
+    129.2,
+    195.7,
+    137.9
+   ],
+   "drop": false,
+   "txt": "Uniformly charged rod (derivation)"
+  },
+  {
+   "i": 4,
+   "col": 0,
+   "rect": [
+    27.0,
+    146.0,
+    277.2,
+    228.6
+   ],
+   "drop": false,
+   "txt": "Charged rod Non-conducting rod, length \u2113, density \u03bb; P at height y above the mid"
+  },
+  {
+   "i": 5,
+   "col": 0,
+   "rect": [
+    24.0,
+    236.1,
+    267.8,
+    303.5
+   ],
+   "drop": false,
+   "txt": "dV = (1/4\u03c0\u03b50) \u03bbdx/(x\u00b2 + y\u00b2)1/2 Use \u222b dx/\u221a(x\u00b2 + y\u00b2) = ln(x + \u221a(x\u00b2 + y\u00b2)): V = (\u03bb/"
+  },
+  {
+   "i": 6,
+   "col": 0,
+   "rect": [
+    24.0,
+    316.5,
+    270.2,
+    457.2
+   ],
+   "drop": false,
+   "txt": "V against y Limit \u2113 \u226b y: V = (\u03bb/4\u03c0\u03b50) ln{[1 + \u221a(1 + (2y/\u2113)\u00b2)]/[\u22121 + \u221a(1 + (2y/\u2113)"
+  },
+  {
+   "i": 7,
+   "col": 1,
+   "rect": [
+    294.0,
+    34.1,
+    468.8,
+    42.8
+   ],
+   "drop": false,
+   "txt": "Uniformly charged ring (derivation)"
+  },
+  {
+   "i": 8,
+   "col": 1,
+   "rect": [
+    297.0,
+    50.9,
+    546.2,
+    127.7
+   ],
+   "drop": false,
+   "txt": "Ring Radius R, density \u03bb; P on axis at distance z. Element d\u2113 = Rd\u03c6, dq = \u03bbRd\u03c6:"
+  },
+  {
+   "i": 9,
+   "col": 1,
+   "rect": [
+    294.0,
+    138.0,
+    537.8,
+    207.1
+   ],
+   "drop": false,
+   "txt": "dV = (1/4\u03c0\u03b50) \u03bbRd\u03c6/\u221a(R\u00b2 + z\u00b2) V = \u222bdV = (\u03bbR/4\u03c0\u03b50\u221a(R\u00b2 + z\u00b2)) \u222ed\u03c6 V = (1/4\u03c0\u03b50) 2\u03c0\u03bb"
+  },
+  {
+   "i": 10,
+   "col": 1,
+   "rect": [
+    294.0,
+    217.5,
+    537.8,
+    297.6
+   ],
+   "drop": false,
+   "txt": "Concept note: field of the ring Ez = \u2212\u2202V/\u2202z Ez = \u2212(\u2202/\u2202z) [Q/4\u03c0\u03b50\u221a(R\u00b2 + z\u00b2)] Ez ="
+  },
+  {
+   "i": 11,
+   "col": 1,
+   "rect": [
+    294.0,
+    306.5,
+    547.9,
+    423.5
+   ],
+   "drop": true,
+   "txt": "Ex 21 q0 moved slowly from the centre of a ring (radius R, charge q) to distance"
+  },
+  {
+   "i": 12,
+   "col": 1,
+   "rect": [
+    294.0,
+    436.0,
+    468.7,
+    444.7
+   ],
+   "drop": false,
+   "txt": "Uniformly charged disc (derivation)"
+  },
+  {
+   "i": 13,
+   "col": 1,
+   "rect": [
+    297.0,
+    452.9,
+    535.3,
+    547.9
+   ],
+   "drop": false,
+   "txt": "Disc Radius R, density \u03c3; P on axis at z. Ring of radius r\u2032, width dr\u2032: dq = \u03c3(2"
+  },
+  {
+   "i": 14,
+   "col": 2,
+   "rect": [
+    574.1,
+    33.9,
+    807.7,
+    89.5
+   ],
+   "drop": false,
+   "txt": "dV = (1/4\u03c0\u03b50) \u03c3(2\u03c0r\u2032dr\u2032)/\u221a(r\u2032\u00b2 + z\u00b2) V = (\u03c3/4\u03c0\u03b50) \u222b0 R 2\u03c0r\u2032dr\u2032/\u221a(r\u2032\u00b2 + z\u00b2) V = ("
+  },
+  {
+   "i": 15,
+   "col": 2,
+   "rect": [
+    563.9,
+    99.4,
+    807.7,
+    212.4
+   ],
+   "drop": false,
+   "txt": "Limit |z| \u226b R (binomial): \u221a(R\u00b2 + z\u00b2) = |z|(1 + R\u00b2/z\u00b2)1/2 \u2248 |z|(1 + R\u00b2/2z\u00b2) V \u2248 ("
+  },
+  {
+   "i": 16,
+   "col": 2,
+   "rect": [
+    563.9,
+    222.9,
+    807.7,
+    290.0
+   ],
+   "drop": false,
+   "txt": "Concept note: field of the disc Ez = \u2212\u2202V/\u2202z Ez = (\u03c3/2\u03b50) [z/|z| \u2212 z/\u221a(R\u00b2 + z\u00b2)] "
+  },
+  {
+   "i": 17,
+   "col": 2,
+   "rect": [
+    563.9,
+    301.4,
+    807.7,
+    438.5
+   ],
+   "drop": false,
+   "txt": "Summary \u2022 Conservative force: \u222e\ue001\u00b7d\ue002 = 0. \u2022 \u0394U = UB \u2212 UA = \u2212\u222bA B \ue001\u00b7d\ue002. \u2022 \u0394V = VB "
+  },
+  {
+   "i": 18,
+   "col": 2,
+   "rect": [
+    563.9,
+    449.0,
+    803.2,
+    554.0
+   ],
+   "drop": false,
+   "txt": "Strategy for calculating V V is a scalar. Discrete: V = k \u03a3 qi/ri. Continuous: \u2022"
+  }
+ ],
+ "7": [
+  {
+   "i": 1,
+   "col": 0,
+   "rect": [
+    24.0,
+    33.7,
+    271.7,
+    58.6
+   ],
+   "drop": false,
+   "txt": "Key points: V = kq/r (scalar sum); dipole kp cos \u03b8/r\u00b2, zero on equatorial plane;"
+  },
+  {
+   "i": 2,
+   "col": 0,
+   "rect": [
+    24.0,
+    70.0,
+    278.0,
+    132.3
+   ],
+   "drop": true,
+   "txt": "Practice 2 No. Question Key step Answer Q11 \u221210 \u03bcC and +10 \u03bcC, 10 cm apart. V at"
+  },
+  {
+   "i": 3,
+   "col": 0,
+   "rect": [
+    24.0,
+    144.9,
+    278.0,
+    323.8
+   ],
+   "drop": true,
+   "txt": "Q12 V at P: (i) equilateral triangle side a with q, \u2212q, 2q; P midpoint of side j"
+  },
+  {
+   "i": 4,
+   "col": 0,
+   "rect": [
+    24.0,
+    336.3,
+    278.0,
+    390.0
+   ],
+   "drop": true,
+   "txt": "Practice 2 (contd.) No. Question Key step Answer Q13 Electron accelerated from r"
+  },
+  {
+   "i": 5,
+   "col": 0,
+   "rect": [
+    24.0,
+    405.2,
+    278.0,
+    518.1
+   ],
+   "drop": true,
+   "txt": "Practice 2 (contd.) No. Question Key step Answer Q14 \ue000 = 5x\u00b2 \ue100. VA \u2212 VB for A (x"
+  },
+  {
+   "i": 6,
+   "col": 1,
+   "rect": [
+    294.0,
+    34.1,
+    532.8,
+    55.4
+   ],
+   "drop": true,
+   "txt": "Q17 Charges q at A and \u22124q at B. Correct variation of V along AB?"
+  },
+  {
+   "i": 7,
+   "col": 1,
+   "rect": [
+    309.6,
+    64.8,
+    532.3,
+    109.2
+   ],
+   "drop": true,
+   "txt": ""
+  },
+  {
+   "i": 8,
+   "col": 1,
+   "rect": [
+    397.3,
+    116.8,
+    444.5,
+    123.4
+   ],
+   "drop": true,
+   "txt": "Charges  |  (1)"
+  },
+  {
+   "i": 9,
+   "col": 1,
+   "rect": [
+    319.5,
+    134.4,
+    522.4,
+    179.5
+   ],
+   "drop": true,
+   "txt": ""
+  },
+  {
+   "i": 10,
+   "col": 1,
+   "rect": [
+    294.0,
+    187.0,
+    547.9,
+    236.5
+   ],
+   "drop": true,
+   "txt": "(2)  |  (3) V \u2192 +\u221e at A, \u2212\u221e at B. Between them V = 0 at AB/5 from A; left of A i"
+  },
+  {
+   "i": 11,
+   "col": 1,
+   "rect": [
+    294.0,
+    248.0,
+    547.9,
+    342.3
+   ],
+   "drop": true,
+   "txt": "Practice 2 (contd.) Q18 Four quadrants of a ring (radius R) with 2\u03bb, \u03bb, k\u03bb, 3\u03bb. "
+  },
+  {
+   "i": 12,
+   "col": 1,
+   "rect": [
+    294.0,
+    352.3,
+    547.9,
+    461.2
+   ],
+   "drop": true,
+   "txt": "Q19 q (mass m) at the centre of a fixed ring (Q, R). Minimum speed along axis to"
+  },
+  {
+   "i": 13,
+   "col": 2,
+   "rect": [
+    563.9,
+    34.5,
+    817.9,
+    237.7
+   ],
+   "drop": true,
+   "txt": "Q20 Right isosceles triangle (side a): q, 2q (right angle), \u2212q; P at mid-hypoten"
+  },
+  {
+   "i": 14,
+   "col": 2,
+   "rect": [
+    563.9,
+    245.2,
+    817.9,
+    265.7
+   ],
+   "drop": false,
+   "txt": "7. Field and Potential"
+  },
+  {
+   "i": 15,
+   "col": 2,
+   "rect": [
+    563.9,
+    274.8,
+    814.8,
+    395.6
+   ],
+   "drop": false,
+   "txt": "Relation (derivation) \u0394V = \u2212WE/q0, WE = \u222b \ue001\u00b7d\ue002 (field force), so Vf \u2212 Vi = \u2212\u222bri "
+  },
+  {
+   "i": 16,
+   "col": 2,
+   "rect": [
+    563.9,
+    406.1,
+    817.9,
+    521.5
+   ],
+   "drop": true,
+   "txt": "Ex 22 Parallel plate capacitor: V at B is 4.50 V less than at A; AB = 0.120 cm; "
+  }
+ ],
+ "8": [
+  {
+   "i": 1,
+   "col": 0,
+   "rect": [
+    24.0,
+    34.5,
+    278.0,
+    140.5
+   ],
+   "drop": true,
+   "txt": "Ex 23 Capacitor across 12 V. +6.24\u00d710\u22126 C from rest at +ve plate reaches \u2212ve pla"
+  },
+  {
+   "i": 2,
+   "col": 0,
+   "rect": [
+    24.0,
+    153.1,
+    278.0,
+    223.6
+   ],
+   "drop": false,
+   "txt": "Field from potential Ex 2 (field) V(x, y, z) = Ax\u00b2y\u00b2 + Bxyz. Find \ue000. Ex = \u2212\u2202V/\u2202x"
+  },
+  {
+   "i": 3,
+   "col": 0,
+   "rect": [
+    24.0,
+    233.6,
+    278.0,
+    300.0
+   ],
+   "drop": true,
+   "txt": "Ex 24 \ue000 = (3\ue100 + 4y\ue101) V/m, V = 0 at origin. V at (1 m, 1 m)? \ue0021 = 0, \ue0022 = \ue100 + \ue101, "
+  },
+  {
+   "i": 4,
+   "col": 0,
+   "rect": [
+    24.0,
+    310.0,
+    278.0,
+    345.8
+   ],
+   "drop": true,
+   "txt": "Try Yourself 10 V = 3(x\u00b2 + y\u00b2) + 5z\u00b2. Find \ue000. \ue000 = \u2212\ue017V Ans. \ue000 = \u22126x\ue100 \u2212 6y\ue101 \u2212 10z\ue102"
+  },
+  {
+   "i": 5,
+   "col": 0,
+   "rect": [
+    24.0,
+    358.4,
+    169.0,
+    367.1
+   ],
+   "drop": false,
+   "txt": "Potential of an annulus (axis)"
+  },
+  {
+   "i": 6,
+   "col": 0,
+   "rect": [
+    27.0,
+    375.2,
+    268.8,
+    517.1
+   ],
+   "drop": false,
+   "txt": "Annulus Inner radius a, outer b, density \u03c3; P on axis at z. Superpose: disc (b, "
+  },
+  {
+   "i": 7,
+   "col": 0,
+   "rect": [
+    31.4,
+    527.3,
+    270.5,
+    556.9
+   ],
+   "drop": false,
+   "txt": "V = (\u03c3/2\u03b50)[\u221a(b\u00b2 + z\u00b2) \u2212 |z|] \u2212 (\u03c3/2\u03b50)[\u221a(a\u00b2 + z\u00b2) \u2212 |z|] V = (\u03c3/2\u03b50) [\u221a(b\u00b2 + z\u00b2"
+  },
+  {
+   "i": 8,
+   "col": 1,
+   "rect": [
+    294.0,
+    34.1,
+    546.1,
+    131.9
+   ],
+   "drop": true,
+   "txt": "Ex 25 Thin rod on z-axis from z = \u2212d to d, charge Q (\u03bb = Q/2d). (a) V at z > d o"
+  },
+  {
+   "i": 9,
+   "col": 1,
+   "rect": [
+    294.0,
+    141.8,
+    537.8,
+    215.0
+   ],
+   "drop": true,
+   "txt": "(b) V(4d) = (\u03bb/4\u03c0\u03b50) ln(5/3), V(3d) = (\u03bb/4\u03c0\u03b50) ln 2. \u0394V = V(3d) \u2212 V(4d) = (\u03bb/4\u03c0\u03b5"
+  },
+  {
+   "i": 10,
+   "col": 1,
+   "rect": [
+    294.0,
+    223.0,
+    547.9,
+    243.5
+   ],
+   "drop": false,
+   "txt": "8. Shells, Spheres, Line, Sheet"
+  },
+  {
+   "i": 11,
+   "col": 1,
+   "rect": [
+    294.0,
+    252.6,
+    495.6,
+    261.3
+   ],
+   "drop": false,
+   "txt": "Potential of a spherical shell (derivation)"
+  },
+  {
+   "i": 12,
+   "col": 1,
+   "rect": [
+    297.0,
+    269.4,
+    537.8,
+    365.4
+   ],
+   "drop": false,
+   "txt": "Charged shell (1) Outside (r > R): E = Q/4\u03c0\u03b50r\u00b2. V = \u2212\u222b\u221e r E dr = \u2212\u222b\u221e r (Q/4\u03c0\u03b50r"
+  },
+  {
+   "i": 13,
+   "col": 1,
+   "rect": [
+    297.0,
+    376.4,
+    537.1,
+    496.4
+   ],
+   "drop": false,
+   "txt": "V against r: Vc = Vs (2) At the surface: VS = \u2212\u222b\u221e R (Q/4\u03c0\u03b50r\u00b2) dr = Q/4\u03c0\u03b50R. (3)"
+  },
+  {
+   "i": 14,
+   "col": 2,
+   "rect": [
+    563.9,
+    34.1,
+    752.8,
+    42.8
+   ],
+   "drop": false,
+   "txt": "Uniformly charged sphere (derivation)"
+  },
+  {
+   "i": 15,
+   "col": 2,
+   "rect": [
+    566.9,
+    50.9,
+    810.9,
+    116.1
+   ],
+   "drop": false,
+   "txt": "Solid sphere Eout = Q/4\u03c0\u03b50r\u00b2 (r > R); Ein = Qr/4\u03c0\u03b50R\u00b3 (r < R). (1) r > R: V = \u2212\u222b"
+  },
+  {
+   "i": 16,
+   "col": 2,
+   "rect": [
+    566.9,
+    127.9,
+    807.7,
+    260.4
+   ],
+   "drop": false,
+   "txt": "Parabola inside, hyperbola outside (3) Inside: V = \u2212\u222b\u221e R (Q/4\u03c0\u03b50r\u00b2) dr \u2212 \u222bR r (Q"
+  },
+  {
+   "i": 17,
+   "col": 2,
+   "rect": [
+    563.9,
+    271.5,
+    682.4,
+    280.2
+   ],
+   "drop": false,
+   "txt": "p.d.: infinite line charge"
+  },
+  {
+   "i": 18,
+   "col": 2,
+   "rect": [
+    566.9,
+    288.3,
+    808.3,
+    384.3
+   ],
+   "drop": false,
+   "txt": "Line charge E = \u03bb/2\u03c0\u03b50r. V at \u221e cannot be taken as zero here. V2 \u2212 V1 = \u2212\u222br1 r2 "
+  },
+  {
+   "i": 19,
+   "col": 2,
+   "rect": [
+    563.9,
+    395.4,
+    655.0,
+    404.1
+   ],
+   "drop": false,
+   "txt": "p.d.: infinite sheet"
+  },
+  {
+   "i": 20,
+   "col": 2,
+   "rect": [
+    566.9,
+    412.2,
+    807.7,
+    507.1
+   ],
+   "drop": false,
+   "txt": "Sheet E = \u03c3/2\u03b50, V2 \u2212 V1 = \u2212\u222b E dr: V2 \u2212 V1 = \u2212(\u03c3/2\u03b50)(r2 \u2212 r1) ,  \u0394V = \u2212E\u0394r"
+  }
+ ],
+ "9": [
+  {
+   "i": 1,
+   "col": 0,
+   "rect": [
+    24.0,
+    34.5,
+    278.0,
+    109.5
+   ],
+   "drop": true,
+   "txt": "Ex 26 Electrostatic PE of a shell of radius R with charge Q on its surface. Brin"
+  },
+  {
+   "i": 2,
+   "col": 0,
+   "rect": [
+    24.0,
+    119.5,
+    278.0,
+    254.0
+   ],
+   "drop": true,
+   "txt": "Ex 27: PE of a uniform sphere Total charge Q, radius R, \u03c1 = 3Q/4\u03c0R\u00b3. Build it up"
+  },
+  {
+   "i": 3,
+   "col": 0,
+   "rect": [
+    34.2,
+    264.9,
+    267.8,
+    320.5
+   ],
+   "drop": true,
+   "txt": "dW = (\u03c1(4/3)\u03c0r\u00b3)(\u03c14\u03c0r\u00b2dr)/4\u03c0\u03b50r W = (4\u03c0\u03c1\u00b2/3\u03b50) \u222b0 R r\u2074 dr W = (4\u03c0\u03c1\u00b2/3\u03b50) (R\u2075/5) "
+  },
+  {
+   "i": 4,
+   "col": 0,
+   "rect": [
+    24.0,
+    328.5,
+    278.0,
+    349.0
+   ],
+   "drop": false,
+   "txt": "9. Equipotential Surfaces"
+  },
+  {
+   "i": 5,
+   "col": 0,
+   "rect": [
+    24.0,
+    358.1,
+    272.2,
+    516.9
+   ],
+   "drop": false,
+   "txt": "Equipotential surface Equipotential surface: surface with the same potential at "
+  },
+  {
+   "i": 6,
+   "col": 1,
+   "rect": [
+    294.0,
+    34.1,
+    370.3,
+    42.8
+   ],
+   "drop": false,
+   "txt": "(i) Point charge"
+  },
+  {
+   "i": 7,
+   "col": 1,
+   "rect": [
+    297.0,
+    50.9,
+    537.8,
+    152.2
+   ],
+   "drop": false,
+   "txt": "Point charge Concentric spheres: V1 \u2212 V2 = (q/4\u03c0\u03b50) (R2 \u2212 R1)/R1R2"
+  },
+  {
+   "i": 8,
+   "col": 1,
+   "rect": [
+    294.0,
+    163.3,
+    342.2,
+    172.0
+   ],
+   "drop": false,
+   "txt": "(ii) Dipole"
+  },
+  {
+   "i": 9,
+   "col": 1,
+   "rect": [
+    297.0,
+    180.1,
+    533.8,
+    247.1
+   ],
+   "drop": false,
+   "txt": "Dipole The equatorial plane (y\u2013z plane) is an equipotential surface with V = 0 e"
+  },
+  {
+   "i": 10,
+   "col": 1,
+   "rect": [
+    294.0,
+    259.0,
+    395.6,
+    267.7
+   ],
+   "drop": false,
+   "txt": "(iii) Long line charge"
+  },
+  {
+   "i": 11,
+   "col": 1,
+   "rect": [
+    297.0,
+    275.8,
+    535.3,
+    347.1
+   ],
+   "drop": false,
+   "txt": "Line charge Cylindrical surfaces: V1 \u2212 V2 = (\u03bb/2\u03c0\u03b50) ln(b/a)"
+  },
+  {
+   "i": 12,
+   "col": 1,
+   "rect": [
+    294.0,
+    359.0,
+    371.3,
+    367.7
+   ],
+   "drop": false,
+   "txt": "(iv) Plane sheet"
+  },
+  {
+   "i": 13,
+   "col": 1,
+   "rect": [
+    297.0,
+    375.8,
+    534.7,
+    444.6
+   ],
+   "drop": false,
+   "txt": "Sheet Parallel planes; V1 \u2212 V2 = E d with E = \u03c3/2\u03b50, equally spaced."
+  },
+  {
+   "i": 14,
+   "col": 2,
+   "rect": [
+    563.9,
+    34.5,
+    817.9,
+    171.1
+   ],
+   "drop": true,
+   "txt": "Ex 28 Short dipole p in uniform field E0, axis \u2225 \ue0000. One equipotential surface e"
+  },
+  {
+   "i": 15,
+   "col": 2,
+   "rect": [
+    563.9,
+    183.7,
+    803.1,
+    253.5
+   ],
+   "drop": true,
+   "txt": "Try Yourself (paragraph): thick plate Long thick plate, thickness d, volume dens"
+  },
+  {
+   "i": 16,
+   "col": 2,
+   "rect": [
+    563.9,
+    265.5,
+    787.9,
+    332.1
+   ],
+   "drop": true,
+   "txt": "Q11 Potential V(x) relative to V(0): V(x) \u2212 V(0) = \u2212\u222b0 x E da \u2022 |x| < d/2:  V = "
+  },
+  {
+   "i": 17,
+   "col": 2,
+   "rect": [
+    563.9,
+    343.5,
+    724.4,
+    365.8
+   ],
+   "drop": true,
+   "txt": "Q12 With V(0) = V0, which plot of V against x?"
+  },
+  {
+   "i": 18,
+   "col": 2,
+   "rect": [
+    620.9,
+    374.2,
+    760.9,
+    426.2
+   ],
+   "drop": true,
+   "txt": ""
+  },
+  {
+   "i": 19,
+   "col": 2,
+   "rect": [
+    676.3,
+    433.8,
+    705.6,
+    440.4
+   ],
+   "drop": true,
+   "txt": "(1)  |  (2)"
+  },
+  {
+   "i": 20,
+   "col": 2,
+   "rect": [
+    622.7,
+    451.4,
+    759.1,
+    503.4
+   ],
+   "drop": true,
+   "txt": ""
+  },
+  {
+   "i": 21,
+   "col": 2,
+   "rect": [
+    563.9,
+    511.0,
+    786.7,
+    550.8
+   ],
+   "drop": true,
+   "txt": "(3)  |  (4) Inside: inverted parabola from V0; outside: straight line of constan"
+  }
+ ],
+ "10": [
+  {
+   "i": 1,
+   "col": 0,
+   "rect": [
+    24.0,
+    34.5,
+    278.0,
+    111.3
+   ],
+   "drop": true,
+   "txt": "Ex 29 Oil drop of radius 10\u22124 cm has 40 extra electrons. Energy needed to add on"
+  },
+  {
+   "i": 2,
+   "col": 0,
+   "rect": [
+    24.0,
+    121.3,
+    278.0,
+    197.1
+   ],
+   "drop": true,
+   "txt": "Try Yourself 13 Earth\u2019s surface density: 1 electron/m\u00b2 (R = 6400 km). Potential "
+  },
+  {
+   "i": 3,
+   "col": 0,
+   "rect": [
+    24.0,
+    207.1,
+    278.0,
+    293.1
+   ],
+   "drop": true,
+   "txt": "Ex 30 Water drop with 3\u00d710\u221210 C is at 500 V. Radius? Two such drops merge: new s"
+  },
+  {
+   "i": 4,
+   "col": 0,
+   "rect": [
+    24.0,
+    303.1,
+    278.0,
+    376.5
+   ],
+   "drop": true,
+   "txt": "Try Yourself 14 Hollow spherical conductor at 300 V on its surface. Potential in"
+  },
+  {
+   "i": 5,
+   "col": 0,
+   "rect": [
+    24.0,
+    386.5,
+    278.0,
+    472.5
+   ],
+   "drop": true,
+   "txt": "Ex 31 Charge Q on two concentric hollow spheres r and R (> r) with equal surface"
+  },
+  {
+   "i": 6,
+   "col": 1,
+   "rect": [
+    294.0,
+    34.5,
+    547.9,
+    120.5
+   ],
+   "drop": true,
+   "txt": "Try Yourself 15 Concentric shells A, B, C (a < b < c) with densities \u03c3, \u2212\u03c3, \u03c3. ("
+  },
+  {
+   "i": 7,
+   "col": 1,
+   "rect": [
+    294.0,
+    130.5,
+    547.9,
+    185.1
+   ],
+   "drop": true,
+   "txt": "Try Yourself 16 Solid sphere (Q) inside an uncharged shell, p.d. V. Shell now gi"
+  },
+  {
+   "i": 8,
+   "col": 1,
+   "rect": [
+    294.0,
+    194.3,
+    542.4,
+    219.2
+   ],
+   "drop": true,
+   "txt": "Key points: E = \u2212dV/dr, \ue000 = \u2212\ue017V (high \u2192 low V); shell Vin = kQ/R, Vout = kQ/r; s"
+  },
+  {
+   "i": 9,
+   "col": 1,
+   "rect": [
+    294.0,
+    230.6,
+    547.9,
+    376.9
+   ],
+   "drop": true,
+   "txt": "Practice 3 No. Question Key step Answer Q21 V = 2xy + y\u00b2z + x\u00b2yz volt. y-compone"
+  },
+  {
+   "i": 10,
+   "col": 1,
+   "rect": [
+    294.0,
+    389.5,
+    547.9,
+    449.5
+   ],
+   "drop": true,
+   "txt": "Q26 Rod bent into a semicircle (radius R, density \u03bb). V at centre? \u21d2 V = k(\u03bb\u03c0R)/"
+  },
+  {
+   "i": 11,
+   "col": 1,
+   "rect": [
+    294.0,
+    459.0,
+    547.9,
+    499.8
+   ],
+   "drop": true,
+   "txt": "No. Question Key step Answer Q27 Large plate \u03c3 = 1.0 \u03bcC/m\u00b2. VA \u2212 VB, rA = 2 m, r"
+  },
+  {
+   "i": 12,
+   "col": 2,
+   "rect": [
+    563.9,
+    34.5,
+    817.9,
+    98.8
+   ],
+   "drop": true,
+   "txt": "Q28 Concentric shells R (q) and 2R (\u22122q). For r < R? E = 0 inside both shells. \u21d2"
+  },
+  {
+   "i": 13,
+   "col": 2,
+   "rect": [
+    563.9,
+    108.3,
+    817.9,
+    222.9
+   ],
+   "drop": true,
+   "txt": "No. Question Key step Answer Q29 p.d. between two concentric charged spheres is "
+  },
+  {
+   "i": 14,
+   "col": 2,
+   "rect": [
+    563.9,
+    230.9,
+    817.9,
+    251.4
+   ],
+   "drop": false,
+   "txt": "10. Conductors"
+  },
+  {
+   "i": 15,
+   "col": 2,
+   "rect": [
+    563.9,
+    260.5,
+    817.9,
+    331.9
+   ],
+   "drop": false,
+   "txt": "Electrostatics of conductors \u2022 Conductors contain mobile charge carriers. Metals"
+  },
+  {
+   "i": 16,
+   "col": 2,
+   "rect": [
+    563.9,
+    343.0,
+    814.1,
+    443.9
+   ],
+   "drop": false,
+   "txt": "Conductor in a field Metal sphere in a field Metal sphere between charged sheets"
+  },
+  {
+   "i": 17,
+   "col": 2,
+   "rect": [
+    563.9,
+    456.2,
+    809.9,
+    528.4
+   ],
+   "drop": false,
+   "txt": "In electrostatic equilibrium \u2022 (1) Field inside the conductor is zero. \u2022 (2) Jus"
+  }
+ ],
+ "11": [
+  {
+   "i": 1,
+   "col": 0,
+   "rect": [
+    24.0,
+    34.5,
+    278.0,
+    155.2
+   ],
+   "drop": true,
+   "txt": "Ex 32 Charge q at distance d from the centre of a neutral metal sphere (radius R"
+  },
+  {
+   "i": 2,
+   "col": 0,
+   "rect": [
+    24.0,
+    165.2,
+    278.0,
+    338.6
+   ],
+   "drop": true,
+   "txt": "Ex 33 +q at distance R from centre of an uncharged spherical conductor (radius a"
+  },
+  {
+   "i": 3,
+   "col": 0,
+   "rect": [
+    24.0,
+    351.2,
+    276.4,
+    469.0
+   ],
+   "drop": false,
+   "txt": "Charged isolated conductor Conductor on stand Metal lump on an insulating stand "
+  },
+  {
+   "i": 4,
+   "col": 1,
+   "rect": [
+    294.0,
+    34.5,
+    547.9,
+    119.4
+   ],
+   "drop": true,
+   "txt": "Try Yourself 17 1 \u03bcC on the shell x\u00b2 + y\u00b2 + z\u00b2 = 25. Field at (1, 1, 2): 5, 45, "
+  },
+  {
+   "i": 5,
+   "col": 1,
+   "rect": [
+    294.0,
+    131.9,
+    505.2,
+    140.6
+   ],
+   "drop": false,
+   "txt": "Field near a conductor surface (derivation)"
+  },
+  {
+   "i": 6,
+   "col": 1,
+   "rect": [
+    297.0,
+    148.8,
+    534.2,
+    244.5
+   ],
+   "drop": false,
+   "txt": "Pill box Gaussian pill box: \u03c6 = \u222e \ue000\u00b7d\ue004, no flux inside: qenc/\u03b50 = EnA + (0)A \u03c3A/"
+  },
+  {
+   "i": 7,
+   "col": 1,
+   "rect": [
+    294.0,
+    256.4,
+    538.2,
+    306.8
+   ],
+   "drop": false,
+   "txt": "Sharp points on conductors (derivation) Shape affects the nearby field. Take an "
+  },
+  {
+   "i": 8,
+   "col": 1,
+   "rect": [
+    340.3,
+    316.2,
+    501.6,
+    358.4
+   ],
+   "drop": false,
+   "txt": ""
+  },
+  {
+   "i": 9,
+   "col": 1,
+   "rect": [
+    403.1,
+    366.0,
+    438.8,
+    372.6
+   ],
+   "drop": false,
+   "txt": "(a), (b), (c)"
+  },
+  {
+   "i": 10,
+   "col": 1,
+   "rect": [
+    377.2,
+    380.6,
+    464.7,
+    431.6
+   ],
+   "drop": false,
+   "txt": "(d) joined"
+  },
+  {
+   "i": 11,
+   "col": 1,
+   "rect": [
+    294.0,
+    443.1,
+    537.8,
+    551.5
+   ],
+   "drop": false,
+   "txt": "V = q1/4\u03c0\u03b50r1 = q2/4\u03c0\u03b50r2 \u21d2 q1/r1 = q2/r2 With q = \u03c3(4\u03c0r\u00b2): 4\u03c31\u03c0r1\u00b2/r1 = 4\u03c32\u03c0r2\u00b2"
+  },
+  {
+   "i": 12,
+   "col": 2,
+   "rect": [
+    563.9,
+    34.1,
+    671.4,
+    42.8
+   ],
+   "drop": false,
+   "txt": "Conductor with cavity"
+  },
+  {
+   "i": 13,
+   "col": 2,
+   "rect": [
+    566.9,
+    50.9,
+    817.9,
+    130.9
+   ],
+   "drop": false,
+   "txt": "Cavity Hollow conductor with net charge +Q and charge q in the cavity. E = 0 in "
+  },
+  {
+   "i": 14,
+   "col": 2,
+   "rect": [
+    563.9,
+    140.3,
+    817.9,
+    277.2
+   ],
+   "drop": true,
+   "txt": "Ex 34 Thin metal shell (radius a) with Q; Q1 at its centre, q outside at distanc"
+  },
+  {
+   "i": 15,
+   "col": 2,
+   "rect": [
+    563.9,
+    289.7,
+    733.3,
+    298.4
+   ],
+   "drop": false,
+   "txt": "Electrostatic pressure (derivation)"
+  },
+  {
+   "i": 16,
+   "col": 2,
+   "rect": [
+    566.9,
+    306.6,
+    816.5,
+    379.9
+   ],
+   "drop": false,
+   "txt": "Patch At a charged conductor surface the tangential field is zero; the normal co"
+  },
+  {
+   "i": 17,
+   "col": 2,
+   "rect": [
+    563.9,
+    390.2,
+    807.7,
+    456.6
+   ],
+   "drop": false,
+   "txt": "\ue000patch = +(\u03c3/2\u03b50)\ue102 (z > 0) ,  \u2212(\u03c3/2\u03b50)\ue102 (z < 0) \ue000above = (\u03c3/2\u03b50)\ue102 + \ue000\u2032 \ue000below = "
+  },
+  {
+   "i": 18,
+   "col": 2,
+   "rect": [
+    563.9,
+    466.5,
+    817.9,
+    547.5
+   ],
+   "drop": false,
+   "txt": "For a conductor \ue000above = (\u03c3/\u03b50)\ue102, \ue000below = 0, so \ue000\u2032 = (\u03c3/2\u03b50)\ue102. Force on patch o"
+  }
+ ],
+ "12": [
+  {
+   "i": 1,
+   "col": 0,
+   "rect": [
+    24.0,
+    34.5,
+    278.0,
+    271.4
+   ],
+   "drop": true,
+   "txt": "Ex 35 Earth is a conductor; field near surface 150 V/m downward. (i) surface cha"
+  },
+  {
+   "i": 2,
+   "col": 0,
+   "rect": [
+    24.0,
+    281.4,
+    278.0,
+    367.8
+   ],
+   "drop": true,
+   "txt": "Ex 36 +q at the centre of a neutral conducting shell (radii a, b). Charges on th"
+  },
+  {
+   "i": 3,
+   "col": 0,
+   "rect": [
+    24.0,
+    377.8,
+    278.0,
+    472.8
+   ],
+   "drop": true,
+   "txt": "Ex 37 Two thin concentric shells a < b, each given Q. Charge distribution? Inner"
+  },
+  {
+   "i": 4,
+   "col": 1,
+   "rect": [
+    294.0,
+    34.5,
+    547.9,
+    164.4
+   ],
+   "drop": true,
+   "txt": "Ex 38 Shell (inner a, outer b) with \u22122q inside a shell (inner c, outer d) with +"
+  },
+  {
+   "i": 5,
+   "col": 1,
+   "rect": [
+    294.0,
+    173.8,
+    541.3,
+    284.9
+   ],
+   "drop": true,
+   "txt": "Field is radial; use concentric Gaussian spheres. \u2022 r < a: no charge enclosed, E"
+  },
+  {
+   "i": 6,
+   "col": 1,
+   "rect": [
+    294.0,
+    293.7,
+    547.9,
+    410.7
+   ],
+   "drop": true,
+   "txt": "Try Yourself 18 Charge Q in the inner cavity; inner and outer shells given 2Q an"
+  },
+  {
+   "i": 7,
+   "col": 1,
+   "rect": [
+    294.0,
+    420.7,
+    547.9,
+    516.5
+   ],
+   "drop": true,
+   "txt": "Ex 39 Two far-apart metal spheres (radii a, b) joined by a thin wire; charge Q g"
+  },
+  {
+   "i": 8,
+   "col": 2,
+   "rect": [
+    563.9,
+    34.5,
+    817.9,
+    140.1
+   ],
+   "drop": true,
+   "txt": "Ex 40 Charged metal spheres r1, r2 are touched and separated. Ratios of (i) char"
+  },
+  {
+   "i": 9,
+   "col": 2,
+   "rect": [
+    563.9,
+    152.7,
+    807.5,
+    203.1
+   ],
+   "drop": false,
+   "txt": "Grounding Earth is taken at zero potential; taking charge from it or giving char"
+  },
+  {
+   "i": 10,
+   "col": 2,
+   "rect": [
+    563.9,
+    212.0,
+    817.9,
+    327.4
+   ],
+   "drop": true,
+   "txt": "Ex 41 Shells a < b < c; charge Q on innermost and outermost; middle shell ground"
+  }
+ ],
+ "13": [
+  {
+   "i": 1,
+   "col": 0,
+   "rect": [
+    24.0,
+    34.1,
+    264.6,
+    195.1
+   ],
+   "drop": true,
+   "txt": "Ex 42 Two large conducting sheets given Q1, Q2. Charge on surfaces when (i) far "
+  },
+  {
+   "i": 2,
+   "col": 0,
+   "rect": [
+    24.0,
+    207.1,
+    269.7,
+    368.8
+   ],
+   "drop": true,
+   "txt": "(i): charge splits equally (i) E = 0 inside only if both faces have equal densit"
+  },
+  {
+   "i": 3,
+   "col": 0,
+   "rect": [
+    90.9,
+    377.1,
+    211.0,
+    456.6
+   ],
+   "drop": true,
+   "txt": ""
+  },
+  {
+   "i": 4,
+   "col": 0,
+   "rect": [
+    109.0,
+    464.2,
+    193.0,
+    471.7
+   ],
+   "drop": true,
+   "txt": "Q1 \u2212 q1, q1  |  q2, Q2 \u2212 q2"
+  },
+  {
+   "i": 5,
+   "col": 1,
+   "rect": [
+    368.4,
+    35.0,
+    473.4,
+    139.0
+   ],
+   "drop": true,
+   "txt": ""
+  },
+  {
+   "i": 6,
+   "col": 1,
+   "rect": [
+    303.4,
+    147.0,
+    538.4,
+    235.8
+   ],
+   "drop": true,
+   "txt": "E = 0 inside  |  result"
+  },
+  {
+   "i": 7,
+   "col": 1,
+   "rect": [
+    294.0,
+    245.6,
+    537.8,
+    329.8
+   ],
+   "drop": true,
+   "txt": "(ii) Densities: \u03c31 = (Q1 \u2212 q1)/A, \u03c32 = q1/A, \u03c33 = q2/A, \u03c34 = (Q2 \u2212 q2)/A. E = 0 "
+  },
+  {
+   "i": 8,
+   "col": 1,
+   "rect": [
+    294.0,
+    339.5,
+    544.0,
+    356.4
+   ],
+   "drop": true,
+   "txt": "Concept note: facing surfaces carry equal and opposite charges; the two outermos"
+  },
+  {
+   "i": 9,
+   "col": 1,
+   "rect": [
+    294.0,
+    364.3,
+    547.9,
+    478.1
+   ],
+   "drop": true,
+   "txt": "Try Yourself 19 Four large parallel sheets \u22123, \u22121, 2, \u22121 \u03bcC. Charge on the eight"
+  },
+  {
+   "i": 10,
+   "col": 1,
+   "rect": [
+    294.0,
+    487.3,
+    543.8,
+    512.2
+   ],
+   "drop": true,
+   "txt": "Key points: E = 0 inside, V constant, charge on surface, surface field \u03c3/\u03b50, pre"
+  },
+  {
+   "i": 11,
+   "col": 2,
+   "rect": [
+    563.9,
+    34.1,
+    817.9,
+    223.4
+   ],
+   "drop": true,
+   "txt": "Practice 4 No. Question Key step Answer Q31 E and V inside a hollow charged cond"
+  },
+  {
+   "i": 12,
+   "col": 2,
+   "rect": [
+    563.9,
+    235.2,
+    817.9,
+    286.9
+   ],
+   "drop": true,
+   "txt": "Electrostatic shielding: a cavity inside a conductor is shielded from outside fi"
+  },
+  {
+   "i": 13,
+   "col": 2,
+   "rect": [
+    563.9,
+    296.0,
+    817.9,
+    397.9
+   ],
+   "drop": false,
+   "txt": "Dielectrics and polarisation In a conductor free carriers move till the induced "
+  },
+  {
+   "i": 14,
+   "col": 2,
+   "rect": [
+    563.9,
+    408.0,
+    816.2,
+    499.2
+   ],
+   "drop": false,
+   "txt": "Non-polar dielectric E = 0  |  E \u2260 0 Field pulls the + and \u2212 charges apart till "
+  }
+ ],
+ "14": [
+  {
+   "i": 1,
+   "col": 0,
+   "rect": [
+    24.0,
+    34.1,
+    268.3,
+    125.3
+   ],
+   "drop": false,
+   "txt": "Polar dielectric E = 0  |  E \u2260 0 No field: dipoles random, net moment zero. Fiel"
+  },
+  {
+   "i": 2,
+   "col": 0,
+   "rect": [
+    24.0,
+    137.6,
+    278.0,
+    227.9
+   ],
+   "drop": false,
+   "txt": "Electric susceptibility Polarisation \ue00f: dipole moment per unit volume. For a lin"
+  },
+  {
+   "i": 3,
+   "col": 0,
+   "rect": [
+    24.0,
+    237.0,
+    278.0,
+    329.6
+   ],
+   "drop": false,
+   "txt": "Capacitor and capacitance A charged conductor has constant potential on and with"
+  },
+  {
+   "i": 4,
+   "col": 0,
+   "rect": [
+    24.0,
+    341.0,
+    277.5,
+    434.6
+   ],
+   "drop": false,
+   "txt": "Concept note \u2022 Q = CV: large C \u21d2 small V for a given Q. \u2022 High V \u21d2 strong field "
+  },
+  {
+   "i": 5,
+   "col": 0,
+   "rect": [
+    24.0,
+    444.5,
+    163.7,
+    453.2
+   ],
+   "drop": false,
+   "txt": "Isolated spherical conductor"
+  },
+  {
+   "i": 6,
+   "col": 0,
+   "rect": [
+    27.0,
+    461.3,
+    263.5,
+    546.5
+   ],
+   "drop": false,
+   "txt": "Sphere Charge +q uniform on sphere radius r: V = q/4\u03c0\u03b50r, so C = q/V = 4\u03c0\u03b50r Ear"
+  },
+  {
+   "i": 7,
+   "col": 1,
+   "rect": [
+    294.0,
+    34.1,
+    537.2,
+    103.9
+   ],
+   "drop": false,
+   "txt": "Principle of a capacitor Insulated plate A is charged to the maximum. Bring unch"
+  },
+  {
+   "i": 8,
+   "col": 1,
+   "rect": [
+    294.0,
+    115.4,
+    463.8,
+    124.1
+   ],
+   "drop": false,
+   "txt": "(i) Spherical capacitor (derivation)"
+  },
+  {
+   "i": 9,
+   "col": 1,
+   "rect": [
+    297.0,
+    132.2,
+    540.3,
+    199.5
+   ],
+   "drop": false,
+   "txt": "Outer earthed Concentric shells a < b; Q on inner, \u2212Q on outer."
+  },
+  {
+   "i": 10,
+   "col": 1,
+   "rect": [
+    294.0,
+    206.9,
+    537.8,
+    303.0
+   ],
+   "drop": false,
+   "txt": "Vi \u2212 Vo = \u2212\u222bb a E dr V = \u2212\u222bb a (Q/4\u03c0\u03b50r\u00b2) dr V = Q(b \u2212 a)/4\u03c0\u03b50ab C = Q/V = 4\u03c0\u03b50a"
+  },
+  {
+   "i": 11,
+   "col": 1,
+   "rect": [
+    294.0,
+    310.9,
+    547.9,
+    396.9
+   ],
+   "drop": true,
+   "txt": "Try Yourself 20 Capacitance if the inner shell is grounded instead. Charge Q on "
+  },
+  {
+   "i": 12,
+   "col": 1,
+   "rect": [
+    294.0,
+    409.5,
+    472.6,
+    418.2
+   ],
+   "drop": false,
+   "txt": "(ii) Cylindrical capacitor (derivation)"
+  },
+  {
+   "i": 13,
+   "col": 1,
+   "rect": [
+    297.0,
+    426.3,
+    547.7,
+    491.5
+   ],
+   "drop": false,
+   "txt": "Coaxial cylinders Inner cylinder radius a (+Q), outer b (\u2212Q), length L, \u03bb = Q/L."
+  },
+  {
+   "i": 14,
+   "col": 1,
+   "rect": [
+    304.1,
+    498.9,
+    537.8,
+    544.3
+   ],
+   "drop": false,
+   "txt": "Vi \u2212 Vo = \u2212\u222bb a E dr = \u2212(\u03bb/2\u03c0\u03b50) \u222bb a dr/r V = (\u03bb/2\u03c0\u03b50) ln(b/a) = (Q/2\u03c0\u03b50L) ln(b"
+  },
+  {
+   "i": 15,
+   "col": 2,
+   "rect": [
+    563.9,
+    34.5,
+    817.9,
+    163.1
+   ],
+   "drop": true,
+   "txt": "Ex 43 Two parallel wires of radius a, axes b apart (b \u226b a). Mutual capacitance p"
+  },
+  {
+   "i": 16,
+   "col": 2,
+   "rect": [
+    563.9,
+    175.7,
+    739.3,
+    184.4
+   ],
+   "drop": false,
+   "txt": "Parallel plate capacitor (derivation)"
+  },
+  {
+   "i": 17,
+   "col": 2,
+   "rect": [
+    566.9,
+    192.5,
+    794.1,
+    302.0
+   ],
+   "drop": false,
+   "txt": "Plates Two sheets of area A, separation d, charges \u00b1Q: \u03c3 = Q/A."
+  },
+  {
+   "i": 18,
+   "col": 2,
+   "rect": [
+    563.9,
+    310.7,
+    807.7,
+    364.5
+   ],
+   "drop": false,
+   "txt": "Uniform field between them: E = \u03c3/\u03b50 V = V1 \u2212 V2 = Ed = \u03c3d/\u03b50 = Qd/A\u03b50 C = Q/V ="
+  },
+  {
+   "i": 19,
+   "col": 2,
+   "rect": [
+    563.9,
+    375.0,
+    817.9,
+    410.8
+   ],
+   "drop": true,
+   "txt": "Ex 44 0.75 \u03bcF charged to 16 V. Charge on each plate? q = CV = (0.75\u00d710\u22126)(16) An"
+  },
+  {
+   "i": 20,
+   "col": 2,
+   "rect": [
+    563.9,
+    420.8,
+    817.9,
+    537.0
+   ],
+   "drop": true,
+   "txt": "Ex 45 A = 0.0280 m\u00b2, d = 0.550 mm. Charge on each plate at 20.1 V? C = \u03b50A/d \u21d2 C"
+  }
+ ],
+ "15": [
+  {
+   "i": 1,
+   "col": 0,
+   "rect": [
+    24.0,
+    34.5,
+    278.0,
+    70.3
+   ],
+   "drop": true,
+   "txt": "Try Yourself 21 Electric field between the plates? E = V/d = 20.1/0.550\u00d710\u22123 Ans"
+  },
+  {
+   "i": 2,
+   "col": 0,
+   "rect": [
+    24.0,
+    80.3,
+    278.0,
+    125.5
+   ],
+   "drop": true,
+   "txt": "Ex 46 Capacitor on a battery (constant p.d.); plates pulled apart. Charge: incre"
+  },
+  {
+   "i": 3,
+   "col": 0,
+   "rect": [
+    24.0,
+    135.5,
+    278.0,
+    180.7
+   ],
+   "drop": true,
+   "txt": "Try Yourself 22 Does charge change if pulled apart without battery? Isolated: ch"
+  },
+  {
+   "i": 4,
+   "col": 0,
+   "rect": [
+    24.0,
+    193.3,
+    138.8,
+    202.0
+   ],
+   "drop": false,
+   "txt": "Charging of a capacitor"
+  },
+  {
+   "i": 5,
+   "col": 0,
+   "rect": [
+    27.0,
+    209.0,
+    275.0,
+    275.3
+   ],
+   "drop": false,
+   "txt": "Pump analogy A battery acts as a charge pump: moves charge from lower to higher "
+  },
+  {
+   "i": 6,
+   "col": 0,
+   "rect": [
+    24.0,
+    287.2,
+    274.4,
+    351.4
+   ],
+   "drop": false,
+   "txt": "Energy stored (derivation) Work done in charging against its own field. At charg"
+  },
+  {
+   "i": 7,
+   "col": 0,
+   "rect": [
+    24.0,
+    364.5,
+    267.8,
+    444.6
+   ],
+   "drop": false,
+   "txt": "Work by battery and heat Wbattery = QV = CV\u00b2 = Q\u00b2/C Heat = Wbattery \u2212 \u0394U = Q\u00b2/C "
+  },
+  {
+   "i": 8,
+   "col": 1,
+   "rect": [
+    294.0,
+    34.5,
+    547.9,
+    194.6
+   ],
+   "drop": true,
+   "txt": "Ex 47 C charged to V, disconnected, then joined to a battery V/2 (+ to +). Heat "
+  },
+  {
+   "i": 9,
+   "col": 1,
+   "rect": [
+    294.0,
+    207.2,
+    537.8,
+    287.2
+   ],
+   "drop": true,
+   "txt": "Ex 48: energy density (derivation) Show that energy density in a parallel plate "
+  },
+  {
+   "i": 10,
+   "col": 1,
+   "rect": [
+    294.0,
+    296.1,
+    547.9,
+    394.3
+   ],
+   "drop": true,
+   "txt": "Ex 49 Using energy density, show that the energy of a shell (R, Q) is Q\u00b2/8\u03c0\u03b50R. "
+  },
+  {
+   "i": 11,
+   "col": 1,
+   "rect": [
+    294.0,
+    404.3,
+    547.9,
+    515.0
+   ],
+   "drop": true,
+   "txt": "Ex 50 Charge Q fills a sphere of radius R. Energy stored inside? x < R: E = Qx/4"
+  },
+  {
+   "i": 12,
+   "col": 2,
+   "rect": [
+    563.9,
+    34.5,
+    817.9,
+    111.1
+   ],
+   "drop": true,
+   "txt": "Ex 51 Energy outside the sphere of Ex 50 and total energy. x > R: E = Q/4\u03c0\u03b50x\u00b2 \u21d2"
+  },
+  {
+   "i": 13,
+   "col": 2,
+   "rect": [
+    563.9,
+    121.1,
+    817.9,
+    175.7
+   ],
+   "drop": true,
+   "txt": "Try Yourself 23 Work by external agent to assemble mass m into a sphere of radiu"
+  },
+  {
+   "i": 14,
+   "col": 2,
+   "rect": [
+    563.9,
+    188.3,
+    779.9,
+    197.0
+   ],
+   "drop": false,
+   "txt": "Force between capacitor plates (derivation)"
+  },
+  {
+   "i": 15,
+   "col": 2,
+   "rect": [
+    566.9,
+    205.1,
+    805.4,
+    273.7
+   ],
+   "drop": false,
+   "txt": "Plate force Each plate sits in the field \u03c3/2\u03b50 of the other:"
+  },
+  {
+   "i": 16,
+   "col": 2,
+   "rect": [
+    563.9,
+    283.9,
+    807.7,
+    357.1
+   ],
+   "drop": false,
+   "txt": "F = (\u2212Q)(\u03c3/2\u03b50) = (\u2212Q/2\u03b50)(Q/A) F = \u2212Q\u00b2/2A\u03b50 = \u2212\u03c3\u00b2A/2\u03b50 \u2212ve sign: attractive. \u2022 "
+  },
+  {
+   "i": 17,
+   "col": 2,
+   "rect": [
+    563.9,
+    368.2,
+    807.7,
+    436.4
+   ],
+   "drop": false,
+   "txt": "Pressure on each plate P = F/A = \u03c3\u00b2/2\u03b50 With E = \u03c3/\u03b50: P = \u00bd\u03b50E\u00b2 Electrostatic p"
+  },
+  {
+   "i": 18,
+   "col": 2,
+   "rect": [
+    563.9,
+    447.9,
+    817.9,
+    525.6
+   ],
+   "drop": true,
+   "txt": "Ex 52(a): constant charge Air capacitor, plate area S. Work to slowly increase s"
+  }
+ ],
+ "16": [
+  {
+   "i": 1,
+   "col": 0,
+   "rect": [
+    24.0,
+    34.1,
+    267.8,
+    101.6
+   ],
+   "drop": true,
+   "txt": "Ex 52(b): constant voltage Force now depends on separation: \u03c3(x) = \u03b50V/x. Fx = \u2212"
+  },
+  {
+   "i": 2,
+   "col": 0,
+   "rect": [
+    24.0,
+    111.5,
+    270.9,
+    153.5
+   ],
+   "drop": true,
+   "txt": "Alternate (energy): Uf \u2212 Ui = Wcell + Wagent, with Wcell = (qf \u2212 qi)V = (Cf \u2212 Ci"
+  },
+  {
+   "i": 3,
+   "col": 0,
+   "rect": [
+    24.0,
+    160.5,
+    275.0,
+    186.4
+   ],
+   "drop": true,
+   "txt": "Key points: C = Q/V; sphere 4\u03c0\u03b50R; plates \u03b50A/d (\u00d7K with dielectric); spherical "
+  },
+  {
+   "i": 4,
+   "col": 0,
+   "rect": [
+    24.0,
+    196.8,
+    278.0,
+    366.2
+   ],
+   "drop": true,
+   "txt": "Practice 5 No. Question Key step Answer Q36 Plates with Q1, Q2, capacitance C. p"
+  },
+  {
+   "i": 5,
+   "col": 0,
+   "rect": [
+    24.0,
+    376.7,
+    278.0,
+    460.0
+   ],
+   "drop": true,
+   "txt": "Q42 C charged to V, + plate towards battery\u2019s \u2212 terminal. Heat after closing swi"
+  },
+  {
+   "i": 6,
+   "col": 0,
+   "rect": [
+    24.0,
+    469.5,
+    278.0,
+    549.7
+   ],
+   "drop": true,
+   "txt": "No. Question Key step Answer Q43 C at V, disconnected; +Q added to + plate. p.d."
+  },
+  {
+   "i": 7,
+   "col": 1,
+   "rect": [
+    294.0,
+    34.5,
+    547.9,
+    94.5
+   ],
+   "drop": true,
+   "txt": "Q45 Plate A on spring (constant K), plate B fixed; +q, \u2212q given slowly. Spring e"
+  },
+  {
+   "i": 8,
+   "col": 1,
+   "rect": [
+    294.0,
+    103.7,
+    547.9,
+    155.4
+   ],
+   "drop": true,
+   "txt": "The potential energy of a charged capacitor is stored in the electric field betw"
+  },
+  {
+   "i": 9,
+   "col": 1,
+   "rect": [
+    294.0,
+    164.5,
+    527.2,
+    247.9
+   ],
+   "drop": false,
+   "txt": "Series and parallel grouping \u2022 Series: capacitors in a row, same charge through "
+  },
+  {
+   "i": 10,
+   "col": 1,
+   "rect": [
+    328.7,
+    258.9,
+    513.2,
+    310.9
+   ],
+   "drop": false,
+   "txt": ""
+  },
+  {
+   "i": 11,
+   "col": 1,
+   "rect": [
+    407.7,
+    318.5,
+    434.2,
+    325.1
+   ],
+   "drop": false,
+   "txt": "(i)  |  (ii)"
+  },
+  {
+   "i": 12,
+   "col": 1,
+   "rect": [
+    325.0,
+    336.1,
+    516.9,
+    388.1
+   ],
+   "drop": false,
+   "txt": ""
+  },
+  {
+   "i": 13,
+   "col": 1,
+   "rect": [
+    295.0,
+    395.7,
+    537.2,
+    446.5
+   ],
+   "drop": false,
+   "txt": "(iii)  |  (iv) \u2022 (i) left plates to A, right plates to B. \u2022 (ii) C1, C2; (iii) C"
+  },
+  {
+   "i": 14,
+   "col": 2,
+   "rect": [
+    563.9,
+    34.1,
+    733.5,
+    56.4
+   ],
+   "drop": false,
+   "txt": "(i) Series combination (derivation) Same Q on each:"
+  },
+  {
+   "i": 15,
+   "col": 2,
+   "rect": [
+    618.7,
+    63.8,
+    763.1,
+    118.1
+   ],
+   "drop": false,
+   "txt": ""
+  },
+  {
+   "i": 16,
+   "col": 2,
+   "rect": [
+    563.9,
+    125.7,
+    807.7,
+    195.9
+   ],
+   "drop": false,
+   "txt": "Series  |  equivalent U = Q\u00b2/2C1 + Q\u00b2/2C2 + Q\u00b2/2C3 Equivalent capacitor has the "
+  },
+  {
+   "i": 17,
+   "col": 2,
+   "rect": [
+    563.9,
+    208.3,
+    815.1,
+    328.1
+   ],
+   "drop": false,
+   "txt": "(ii) Parallel combination (derivation) Same V; charges differ as capacitances di"
+  },
+  {
+   "i": 18,
+   "col": 2,
+   "rect": [
+    574.1,
+    335.7,
+    807.7,
+    372.1
+   ],
+   "drop": false,
+   "txt": "Parallel  |  equivalent \u00bdCV\u00b2 = \u00bdC1V\u00b2 + \u00bdC2V\u00b2 + \u00bdC3V\u00b2 C = C1 + C2 + C3"
+  },
+  {
+   "i": 19,
+   "col": 2,
+   "rect": [
+    563.9,
+    383.2,
+    778.6,
+    405.5
+   ],
+   "drop": true,
+   "txt": "Ex 53 Ceq between A and B. Strategy: mark junctions (nodes)."
+  },
+  {
+   "i": 20,
+   "col": 2,
+   "rect": [
+    570.5,
+    413.9,
+    811.3,
+    462.2
+   ],
+   "drop": true,
+   "txt": ""
+  },
+  {
+   "i": 21,
+   "col": 2,
+   "rect": [
+    663.3,
+    469.8,
+    718.5,
+    476.4
+   ],
+   "drop": true,
+   "txt": "Circuit  |  node C"
+  },
+  {
+   "i": 22,
+   "col": 2,
+   "rect": [
+    563.9,
+    484.4,
+    756.9,
+    554.3
+   ],
+   "drop": true,
+   "txt": "Reduced \u2022 10 \u03bcF, 20 \u03bcF between C and B (parallel): 30 \u03bcF. \u2022 15 \u03bcF, 30 \u03bcF in seri"
+  }
+ ],
+ "17": [
+  {
+   "i": 1,
+   "col": 0,
+   "rect": [
+    24.0,
+    34.5,
+    278.0,
+    128.2
+   ],
+   "drop": true,
+   "txt": "Ex 54 Part of a circuit with potentials V1, V2 at A, B. Potential V at P? Series"
+  },
+  {
+   "i": 2,
+   "col": 1,
+   "rect": [
+    294.0,
+    34.1,
+    469.0,
+    127.0
+   ],
+   "drop": true,
+   "txt": "Ex 55 200 V across AB. p.d. between P and Q? Ladder"
+  },
+  {
+   "i": 3,
+   "col": 1,
+   "rect": [
+    318.4,
+    135.0,
+    523.4,
+    237.8
+   ],
+   "drop": true,
+   "txt": ""
+  },
+  {
+   "i": 4,
+   "col": 1,
+   "rect": [
+    315.9,
+    249.8,
+    525.9,
+    365.4
+   ],
+   "drop": true,
+   "txt": "Reduction steps (mark junctions)"
+  },
+  {
+   "i": 5,
+   "col": 1,
+   "rect": [
+    329.1,
+    376.4,
+    512.8,
+    432.7
+   ],
+   "drop": true,
+   "txt": ""
+  },
+  {
+   "i": 6,
+   "col": 1,
+   "rect": [
+    294.0,
+    440.3,
+    510.8,
+    558.3
+   ],
+   "drop": true,
+   "txt": "Reduced  |  split \u2022 CAB = 2 \u03bcF, Q = CV = 400 \u03bcC. \u2022 VCD = V2 = Q/C = 400/4 = 100 "
+  },
+  {
+   "i": 7,
+   "col": 2,
+   "rect": [
+    563.9,
+    39.5,
+    817.9,
+    124.7
+   ],
+   "drop": true,
+   "txt": "Ex 56 C1 = 1.0 \u03bcF (max 6.0 kV), C2 = 2.0 \u03bcF (max 4.0 kV) in series. Voltage they"
+  },
+  {
+   "i": 8,
+   "col": 2,
+   "rect": [
+    563.9,
+    134.7,
+    817.9,
+    240.8
+   ],
+   "drop": true,
+   "txt": "Ex 57: infinite ladder Link of two identical C repeated. One more link changes n"
+  },
+  {
+   "i": 9,
+   "col": 2,
+   "rect": [
+    563.9,
+    250.8,
+    817.9,
+    324.8
+   ],
+   "drop": true,
+   "txt": "Ex 58 Ceq between A and B. 3, 4, 5 \u03bcF in series: (1/3 + 1/4 + 1/5)\u22121 = 60/47 \u03bcF "
+  }
+ ],
+ "18": [
+  {
+   "i": 1,
+   "col": 0,
+   "rect": [
+    24.0,
+    34.1,
+    248.4,
+    169.5
+   ],
+   "drop": true,
+   "txt": "Ex 59 Charge on each plate (area A, gap d between consecutive plates). Plates"
+  },
+  {
+   "i": 2,
+   "col": 0,
+   "rect": [
+    88.5,
+    177.5,
+    213.5,
+    278.6
+   ],
+   "drop": true,
+   "txt": "Gaps as capacitors"
+  },
+  {
+   "i": 3,
+   "col": 0,
+   "rect": [
+    24.0,
+    286.6,
+    268.2,
+    431.2
+   ],
+   "drop": true,
+   "txt": "Equivalent Faces 1\u20132 form one capacitor, faces 3\u20134 another; each has one face at"
+  },
+  {
+   "i": 4,
+   "col": 0,
+   "rect": [
+    24.0,
+    439.3,
+    278.0,
+    464.2
+   ],
+   "drop": true,
+   "txt": "Key points: series same Q, V \u221d 1/C; parallel same V, Q \u221d C; n identical plates a"
+  },
+  {
+   "i": 5,
+   "col": 1,
+   "rect": [
+    294.0,
+    34.1,
+    395.6,
+    56.4
+   ],
+   "drop": true,
+   "txt": "Practice 6 \u2014 Q46 Find Ceq between A and B."
+  },
+  {
+   "i": 6,
+   "col": 1,
+   "rect": [
+    333.9,
+    64.8,
+    508.0,
+    122.5
+   ],
+   "drop": true,
+   "txt": ""
+  },
+  {
+   "i": 7,
+   "col": 1,
+   "rect": [
+    407.7,
+    130.1,
+    434.2,
+    136.7
+   ],
+   "drop": true,
+   "txt": "(i)  |  (ii)"
+  },
+  {
+   "i": 8,
+   "col": 1,
+   "rect": [
+    309.9,
+    147.7,
+    532.0,
+    199.7
+   ],
+   "drop": true,
+   "txt": ""
+  },
+  {
+   "i": 9,
+   "col": 1,
+   "rect": [
+    295.0,
+    207.3,
+    547.6,
+    287.0
+   ],
+   "drop": true,
+   "txt": "(iii)  |  (iv) \u2022 (i) C, C in series (C/2) \u2225 2C: 5C/2. \u2022 (ii) middle C directly A"
+  },
+  {
+   "i": 10,
+   "col": 1,
+   "rect": [
+    294.0,
+    298.1,
+    547.9,
+    408.2
+   ],
+   "drop": true,
+   "txt": "Practice 6 (contd.) Q47 Five plates, gap d; 3 and 5 to A, 2 to B; 1 and 4 joined"
+  },
+  {
+   "i": 11,
+   "col": 1,
+   "rect": [
+    294.0,
+    418.2,
+    547.9,
+    504.6
+   ],
+   "drop": true,
+   "txt": "Q48 Ceq between A and B (six C with shorting wires). First three in parallel bet"
+  },
+  {
+   "i": 12,
+   "col": 2,
+   "rect": [
+    563.9,
+    34.5,
+    817.9,
+    120.9
+   ],
+   "drop": true,
+   "txt": "Q49 Infinite grouping across AB: C, C(\u221a2\u22121), C(\u221a3\u22121), 2C? C across AB, then seri"
+  },
+  {
+   "i": 13,
+   "col": 2,
+   "rect": [
+    563.9,
+    130.9,
+    817.9,
+    246.3
+   ],
+   "drop": true,
+   "txt": "Q50 Infinite ladder: 6C in series arms, C shunts, cell V. (i) CAB (ii) p.d. acro"
+  },
+  {
+   "i": 14,
+   "col": 2,
+   "rect": [
+    563.9,
+    256.3,
+    817.9,
+    321.2
+   ],
+   "drop": true,
+   "txt": "Q51 Work done by battery after closing the switch (capacitors initially uncharge"
+  },
+  {
+   "i": 15,
+   "col": 2,
+   "rect": [
+    563.9,
+    331.2,
+    817.9,
+    427.0
+   ],
+   "drop": true,
+   "txt": "Q52 1 \u03bcF\u20131.5 \u03bcF and 2.5 \u03bcF\u20130.5 \u03bcF branches across 30 V. Va \u2212 Vb: \u22125, \u22129, \u221210, \u22121"
+  },
+  {
+   "i": 16,
+   "col": 2,
+   "rect": [
+    563.9,
+    437.0,
+    817.9,
+    524.4
+   ],
+   "drop": true,
+   "txt": "Q53 Charges on the three capacitors (2, 4, 6 \u03bcF; 10 V and 20 V cells). Junction "
+  }
+ ],
+ "19": [
+  {
+   "i": 1,
+   "col": 0,
+   "rect": [
+    24.0,
+    34.5,
+    278.0,
+    101.3
+   ],
+   "drop": true,
+   "txt": "Q54 Three 2C and one C in series across 10 V; junction of third 2C and C earthed"
+  },
+  {
+   "i": 2,
+   "col": 0,
+   "rect": [
+    24.0,
+    110.8,
+    278.0,
+    150.7
+   ],
+   "drop": true,
+   "txt": "No. Question Key step Answer Q55 Far-apart metal spheres (a, b) joined by thin w"
+  },
+  {
+   "i": 3,
+   "col": 0,
+   "rect": [
+    24.0,
+    160.8,
+    278.0,
+    181.3
+   ],
+   "drop": false,
+   "txt": "14. Capacitors with Dielectrics"
+  },
+  {
+   "i": 4,
+   "col": 0,
+   "rect": [
+    24.0,
+    190.4,
+    229.6,
+    199.1
+   ],
+   "drop": false,
+   "txt": "Metallic slab (thickness t) between plates"
+  },
+  {
+   "i": 5,
+   "col": 0,
+   "rect": [
+    27.0,
+    207.2,
+    276.8,
+    325.0
+   ],
+   "drop": false,
+   "txt": "Metal slab Plate separation d, area A. Free space: E0 = \u03c3/\u03b50. Inside slab E = 0:"
+  },
+  {
+   "i": 6,
+   "col": 0,
+   "rect": [
+    24.0,
+    335.2,
+    267.8,
+    377.4
+   ],
+   "drop": false,
+   "txt": "V = E0(d \u2212 t) = (Q/A\u03b50)(d \u2212 t) C = Q/V = \u03b50A/(d \u2212 t) Capacitance increases."
+  },
+  {
+   "i": 7,
+   "col": 0,
+   "rect": [
+    24.0,
+    388.8,
+    155.3,
+    397.5
+   ],
+   "drop": false,
+   "txt": "Dielectric slab (derivation)"
+  },
+  {
+   "i": 8,
+   "col": 0,
+   "rect": [
+    27.0,
+    405.6,
+    273.9,
+    492.7
+   ],
+   "drop": false,
+   "txt": "Polarised slab Slab polarises: \u2212Qi on left face, +Qi on right \u21d2 field decreases."
+  },
+  {
+   "i": 9,
+   "col": 1,
+   "rect": [
+    294.0,
+    33.9,
+    537.8,
+    139.0
+   ],
+   "drop": false,
+   "txt": "E0/K = E0 \u2212 Ep \u03c3i/\u03b50 = \u03c3/\u03b50 \u2212 \u03c3/K\u03b50 Qi = Q (1 \u2212 1/K) V = E0(d \u2212 t) + Et = E0(d \u2212"
+  },
+  {
+   "i": 10,
+   "col": 1,
+   "rect": [
+    294.0,
+    149.5,
+    545.8,
+    190.3
+   ],
+   "drop": true,
+   "txt": "Ex 60 Air capacitor (A, d, capacity C). Two slabs inserted (i) one after another"
+  },
+  {
+   "i": 11,
+   "col": 1,
+   "rect": [
+    317.7,
+    199.6,
+    524.2,
+    264.8
+   ],
+   "drop": true,
+   "txt": ""
+  },
+  {
+   "i": 12,
+   "col": 1,
+   "rect": [
+    407.7,
+    272.4,
+    434.2,
+    279.0
+   ],
+   "drop": true,
+   "txt": "(i)  |  (ii)"
+  },
+  {
+   "i": 13,
+   "col": 1,
+   "rect": [
+    376.1,
+    287.0,
+    465.7,
+    352.2
+   ],
+   "drop": true,
+   "txt": "(ii) as two capacitors"
+  },
+  {
+   "i": 14,
+   "col": 1,
+   "rect": [
+    294.0,
+    362.0,
+    537.8,
+    448.3
+   ],
+   "drop": true,
+   "txt": "(i) E0 = Q/A\u03b50, E1 = E0/K1, E2 = E0/K2. V = E0(d \u2212 t1 \u2212 t2) + E1t1 + E2t2 V = E0"
+  },
+  {
+   "i": 15,
+   "col": 2,
+   "rect": [
+    563.9,
+    34.1,
+    817.9,
+    65.1
+   ],
+   "drop": true,
+   "txt": "Ex 3 (dielectrics) Capacitance of the parallel plate capacitor shown, between X "
+  },
+  {
+   "i": 16,
+   "col": 2,
+   "rect": [
+    606.8,
+    74.5,
+    775.0,
+    150.0
+   ],
+   "drop": true,
+   "txt": ""
+  },
+  {
+   "i": 17,
+   "col": 2,
+   "rect": [
+    652.3,
+    157.6,
+    729.5,
+    164.2
+   ],
+   "drop": true,
+   "txt": "Capacitor  |  equivalent"
+  },
+  {
+   "i": 18,
+   "col": 2,
+   "rect": [
+    640.7,
+    172.2,
+    741.1,
+    233.0
+   ],
+   "drop": true,
+   "txt": "Reduction"
+  },
+  {
+   "i": 19,
+   "col": 2,
+   "rect": [
+    563.9,
+    242.9,
+    816.4,
+    294.7
+   ],
+   "drop": true,
+   "txt": "(i) C2, C3 in series: C2 = \u03b50k2A/d, C3 = \u03b50k3A/d, 1/C\u2032 = 1/C2 + 1/C3. (ii) C1 \u2225 "
+  },
+  {
+   "i": 20,
+   "col": 2,
+   "rect": [
+    563.9,
+    305.2,
+    817.9,
+    391.2
+   ],
+   "drop": true,
+   "txt": "Ex 61 Air capacitor C charged, disconnected, then filled with dielectric K. Comp"
+  },
+  {
+   "i": 21,
+   "col": 2,
+   "rect": [
+    563.9,
+    401.2,
+    817.9,
+    517.0
+   ],
+   "drop": true,
+   "txt": "Ex 62 Two air capacitors C in series on emf \u03b5; one is filled with dielectric K. "
+  }
+ ],
+ "20": [
+  {
+   "i": 1,
+   "col": 0,
+   "rect": [
+    24.0,
+    34.1,
+    245.5,
+    42.8
+   ],
+   "drop": false,
+   "txt": "Force on slab: isolated capacitor (derivation)"
+  },
+  {
+   "i": 2,
+   "col": 0,
+   "rect": [
+    27.0,
+    50.9,
+    254.1,
+    116.1
+   ],
+   "drop": false,
+   "txt": "Case 1 Square plates L \u00d7 L (A = L\u00b2); slab inserted a distance x."
+  },
+  {
+   "i": 3,
+   "col": 0,
+   "rect": [
+    24.0,
+    126.3,
+    276.2,
+    224.3
+   ],
+   "drop": false,
+   "txt": "C = (\u03b50/d){KLx + L(L \u2212 x)} C = (\u03b50L/d){L + (K \u2212 1)x} As x increases, C increases"
+  },
+  {
+   "i": 4,
+   "col": 0,
+   "rect": [
+    24.0,
+    237.4,
+    222.5,
+    246.1
+   ],
+   "drop": false,
+   "txt": "Force on slab: constant p.d. (derivation)"
+  },
+  {
+   "i": 5,
+   "col": 0,
+   "rect": [
+    27.0,
+    254.2,
+    268.4,
+    319.4
+   ],
+   "drop": false,
+   "txt": "Case 2 Slab moves in by dx: C rises, battery supplies charge, U rises. An extern"
+  },
+  {
+   "i": 6,
+   "col": 0,
+   "rect": [
+    24.0,
+    329.7,
+    278.0,
+    471.5
+   ],
+   "drop": false,
+   "txt": "dQ = V dC \u21d2 dWbattery = V dQ = V\u00b2 dC dWext = \u2212F dx dU = V\u00b2 dC \u2212 F dx F = V\u00b2 dC/d"
+  },
+  {
+   "i": 7,
+   "col": 0,
+   "rect": [
+    24.0,
+    480.6,
+    268.4,
+    521.4
+   ],
+   "drop": false,
+   "txt": "Common potential Common potential: final equal potential of connected capacitors"
+  },
+  {
+   "i": 8,
+   "col": 1,
+   "rect": [
+    294.0,
+    34.1,
+    432.9,
+    42.8
+   ],
+   "drop": false,
+   "txt": "Case 1: similar plates joined"
+  },
+  {
+   "i": 9,
+   "col": 1,
+   "rect": [
+    297.0,
+    50.9,
+    504.2,
+    116.1
+   ],
+   "drop": false,
+   "txt": "Like plates joined C1, C2 charged to V1, V2:"
+  },
+  {
+   "i": 10,
+   "col": 1,
+   "rect": [
+    294.0,
+    126.3,
+    537.8,
+    201.6
+   ],
+   "drop": false,
+   "txt": "C1V1 + C2V2 = C1V + C2V V = (C1V1 + C2V2)/(C1 + C2) Energy lost (heat, EM radiat"
+  },
+  {
+   "i": 11,
+   "col": 1,
+   "rect": [
+    294.0,
+    214.7,
+    447.3,
+    223.4
+   ],
+   "drop": false,
+   "txt": "Case 2: dissimilar plates joined"
+  },
+  {
+   "i": 12,
+   "col": 1,
+   "rect": [
+    297.0,
+    231.5,
+    537.8,
+    328.5
+   ],
+   "drop": false,
+   "txt": "Unlike plates C1V1 \u2212 C2V2 = C1V + C2V V = (C1V1 \u2212 C2V2)/(C1 + C2) \u0394U = C1C2(V1 +"
+  },
+  {
+   "i": 13,
+   "col": 1,
+   "rect": [
+    294.0,
+    337.0,
+    547.9,
+    402.6
+   ],
+   "drop": true,
+   "txt": "Ex 63 C charged to V, then joined to uncharged 2C. Common potential and energy l"
+  },
+  {
+   "i": 14,
+   "col": 1,
+   "rect": [
+    294.0,
+    412.6,
+    547.9,
+    490.3
+   ],
+   "drop": true,
+   "txt": "Ex 4 (sharing) C1 = 8.0 \u03bcF, C2 = 4.0 \u03bcF, V0 = 120 V. S closed: charged C1 joins "
+  },
+  {
+   "i": 15,
+   "col": 2,
+   "rect": [
+    563.9,
+    33.8,
+    785.9,
+    116.0
+   ],
+   "drop": true,
+   "txt": "Before: Q0 = C1V0 = 960 \u03bcC. U = \u00bdQ0V0 = \u00bd(960\u00d710\u22126)(120) = 0.058 J After: Q0 = Q"
+  },
+  {
+   "i": 16,
+   "col": 2,
+   "rect": [
+    563.9,
+    127.4,
+    764.2,
+    215.2
+   ],
+   "drop": true,
+   "txt": "Ex 64 Charge on each capacitor after the switch is closed. Circuit"
+  },
+  {
+   "i": 17,
+   "col": 2,
+   "rect": [
+    598.4,
+    223.2,
+    783.4,
+    369.4
+   ],
+   "drop": true,
+   "txt": "Marking"
+  },
+  {
+   "i": 18,
+   "col": 2,
+   "rect": [
+    635.0,
+    377.4,
+    746.8,
+    442.6
+   ],
+   "drop": true,
+   "txt": "Result"
+  },
+  {
+   "i": 19,
+   "col": 2,
+   "rect": [
+    563.9,
+    452.4,
+    798.9,
+    521.5
+   ],
+   "drop": true,
+   "txt": "Charges after closing x, y, z (\u03bcC). Isolated parts: x + y = 100   \u2026(i) \u2212x + z = "
+  },
+  {
+   "i": 20,
+   "col": 2,
+   "rect": [
+    563.9,
+    529.6,
+    813.6,
+    545.6
+   ],
+   "drop": true,
+   "txt": "Key points: metal slab \u03b50A/(d \u2212 t); battery connected: V fixed, Q and U \u00d7K; isol"
+  }
+ ],
+ "21": [
+  {
+   "i": 1,
+   "col": 0,
+   "rect": [
+    24.0,
+    34.1,
+    278.0,
+    132.6
+   ],
+   "drop": true,
+   "txt": "Practice 7 Q56 Half the space filled with K (slab of half thickness, full area)."
+  },
+  {
+   "i": 2,
+   "col": 0,
+   "rect": [
+    24.0,
+    142.6,
+    278.0,
+    214.4
+   ],
+   "drop": true,
+   "txt": "Q57 Half the space filled with K (half area, full thickness). C\u2032? Two half-area "
+  },
+  {
+   "i": 3,
+   "col": 0,
+   "rect": [
+    24.0,
+    223.9,
+    278.0,
+    312.7
+   ],
+   "drop": true,
+   "txt": "No. Question Key step Answer Q58 Plates 10 cm \u00d7 20 cm, insulator 2.0 mm, K = 4.1"
+  },
+  {
+   "i": 4,
+   "col": 0,
+   "rect": [
+    24.0,
+    323.2,
+    278.0,
+    390.0
+   ],
+   "drop": true,
+   "txt": "Q60 Two identical capacitors in series, 2 has slab K; battery V0; slab removed. "
+  },
+  {
+   "i": 5,
+   "col": 0,
+   "rect": [
+    24.0,
+    399.5,
+    278.0,
+    507.2
+   ],
+   "drop": true,
+   "txt": "No. Question Key step Answer Q61 1.0 \u03bcF and 2.0 \u03bcF charged at 5.0 V, joined with"
+  },
+  {
+   "i": 6,
+   "col": 1,
+   "rect": [
+    294.0,
+    34.5,
+    547.9,
+    94.5
+   ],
+   "drop": true,
+   "txt": "Q64 S closed, shorting the 2C in series with C across V. Charge through battery?"
+  },
+  {
+   "i": 7,
+   "col": 1,
+   "rect": [
+    294.0,
+    104.0,
+    547.9,
+    143.9
+   ],
+   "drop": true,
+   "txt": "No. Question Key step Answer Q65 3 \u03bcF and 6 \u03bcF each at 12 V joined + to \u2212. p.d. "
+  },
+  {
+   "i": 8,
+   "col": 1,
+   "rect": [
+    294.0,
+    154.0,
+    547.9,
+    312.8
+   ],
+   "drop": false,
+   "txt": "16. Kirchhoff's Laws for Capacitors Circuits not reducible by series/parallel ar"
+  },
+  {
+   "i": 9,
+   "col": 1,
+   "rect": [
+    310.9,
+    320.8,
+    530.9,
+    440.8
+   ],
+   "drop": false,
+   "txt": "Isolated system"
+  },
+  {
+   "i": 10,
+   "col": 2,
+   "rect": [
+    563.9,
+    34.1,
+    802.5,
+    136.7
+   ],
+   "drop": false,
+   "txt": "Second law (energy conservation) Algebraic sum of potential differences around a"
+  },
+  {
+   "i": 11,
+   "col": 2,
+   "rect": [
+    647.5,
+    144.7,
+    734.4,
+    209.9
+   ],
+   "drop": false,
+   "txt": "Loop right to left"
+  },
+  {
+   "i": 12,
+   "col": 2,
+   "rect": [
+    563.9,
+    220.4,
+    817.9,
+    307.4
+   ],
+   "drop": true,
+   "txt": "Ex 65 Charges on the three capacitors."
+  },
+  {
+   "i": 13,
+   "col": 2,
+   "rect": [
+    563.9,
+    316.7,
+    746.6,
+    423.7
+   ],
+   "drop": true,
+   "txt": "At B, first law: q3 = q1 + q2   \u2026(i) Loop ABEFA: \u2212q1/C \u2212 q3/3C + V = 0 3q1 + q3 "
+  },
+  {
+   "i": 14,
+   "col": 2,
+   "rect": [
+    563.9,
+    431.6,
+    817.9,
+    526.8
+   ],
+   "drop": true,
+   "txt": "Ex 66 Find VA \u2212 VB."
+  }
+ ],
+ "22": [
+  {
+   "i": 1,
+   "col": 0,
+   "rect": [
+    34.2,
+    33.9,
+    267.8,
+    102.5
+   ],
+   "drop": true,
+   "txt": "Loop 12341:  \u2212q1/C1 + \u03b51 \u2212 (q1 \u2212 q2)/C3 = 0 Loop 61456:  \u2212q2/C2 \u2212 (q2 \u2212 q1)/C3 +"
+  },
+  {
+   "i": 2,
+   "col": 0,
+   "rect": [
+    24.0,
+    113.0,
+    278.0,
+    223.7
+   ],
+   "drop": true,
+   "txt": "Try Yourself 24 Uncharged 60, 20, 30 \u03bcF joined at O; other ends at +6, +2, +3 V."
+  },
+  {
+   "i": 3,
+   "col": 0,
+   "rect": [
+    24.0,
+    233.7,
+    278.0,
+    324.4
+   ],
+   "drop": true,
+   "txt": "Ex 67 Find VA \u2212 VB. When is it zero?"
+  },
+  {
+   "i": 4,
+   "col": 0,
+   "rect": [
+    24.0,
+    335.3,
+    267.8,
+    430.4
+   ],
+   "drop": true,
+   "txt": "Loop 12561:  q1/C4 + q1/C3 \u2212 \u03b5 = 0 q1 = \u03b5C3C4/(C3 + C4) Loop 13461:  q2/C2 + q2/"
+  },
+  {
+   "i": 5,
+   "col": 1,
+   "rect": [
+    294.0,
+    34.1,
+    459.7,
+    42.8
+   ],
+   "drop": false,
+   "txt": "Concept note: Wheatstone bridge"
+  },
+  {
+   "i": 6,
+   "col": 1,
+   "rect": [
+    294.0,
+    50.9,
+    547.9,
+    191.2
+   ],
+   "drop": false,
+   "txt": "Bridge Balanced if C1/C2 = C3/C4: then VE = VD, no charge on C5, so it can be re"
+  },
+  {
+   "i": 7,
+   "col": 1,
+   "rect": [
+    294.0,
+    200.3,
+    548.0,
+    390.6
+   ],
+   "drop": false,
+   "txt": "Lightning rods \u2022 Earth\u2019s potential rises with height: field \u2248 100 V/m downward n"
+  },
+  {
+   "i": 8,
+   "col": 1,
+   "rect": [
+    294.0,
+    401.6,
+    545.5,
+    492.9
+   ],
+   "drop": false,
+   "txt": "Photocopiers and computer printers 1 charging rod, 2 lens, 3 toner, 4 paper, 5 h"
+  },
+  {
+   "i": 9,
+   "col": 2,
+   "rect": [
+    564.9,
+    28.9,
+    810.2,
+    124.3
+   ],
+   "drop": false,
+   "txt": "\u2022 Step 1: selenium charged uniformly +ve in the dark. \u2022 Step 2: image projected;"
+  },
+  {
+   "i": 10,
+   "col": 2,
+   "rect": [
+    563.9,
+    134.2,
+    718.7,
+    142.9
+   ],
+   "drop": false,
+   "txt": "Van de Graaff generator (1929)"
+  },
+  {
+   "i": 11,
+   "col": 2,
+   "rect": [
+    564.9,
+    151.0,
+    816.6,
+    332.8
+   ],
+   "drop": false,
+   "txt": "Generator Robert J. Van de Graaff; voltages of a few million volt; principle: co"
+  }
+ ],
+ "23": [
+  {
+   "i": 1,
+   "col": 0,
+   "rect": [
+    24.0,
+    32.0,
+    278.0,
+    75.7
+   ],
+   "drop": false,
+   "txt": "18. Advance Source heading \u201cAssignment \u2014 Level II\u201d has no questions under it."
+  },
+  {
+   "i": 2,
+   "col": 0,
+   "rect": [
+    24.0,
+    84.6,
+    278.0,
+    189.0
+   ],
+   "drop": true,
+   "txt": "Ex 1 Balls A (m, q), B (m, 2q) on strings of length l, released at separation 2\u03b1"
+  },
+  {
+   "i": 3,
+   "col": 0,
+   "rect": [
+    24.0,
+    199.0,
+    278.0,
+    286.2
+   ],
+   "drop": true,
+   "txt": "Ex 2 Potential at the corner of a uniformly charged cube is V0. Potential at its"
+  },
+  {
+   "i": 4,
+   "col": 0,
+   "rect": [
+    24.0,
+    296.2,
+    278.0,
+    400.2
+   ],
+   "drop": true,
+   "txt": "Ex 3 Coaxial coplanar rings, radii 8 cm and 2 cm, charges 16/\u221a5 \u03bcC and \u22122/\u221a5 \u03bcC."
+  },
+  {
+   "i": 5,
+   "col": 0,
+   "rect": [
+    24.0,
+    409.5,
+    255.1,
+    518.6
+   ],
+   "drop": true,
+   "txt": "At large x the field is along +x; it vanishes at x0: kQx0/(R\u00b2 + x0\u00b2)3/2 = kqx0/("
+  },
+  {
+   "i": 6,
+   "col": 1,
+   "rect": [
+    294.0,
+    34.5,
+    547.9,
+    168.7
+   ],
+   "drop": true,
+   "txt": "Ex 4 Thin conducting shell (R, charge 4Q); point charge \u2212Q at R/2 from centre O."
+  },
+  {
+   "i": 7,
+   "col": 1,
+   "rect": [
+    294.0,
+    178.7,
+    547.9,
+    305.9
+   ],
+   "drop": true,
+   "txt": "Ex 5 Shell R = 20 cm with concentric ball r = 10 cm earthed through a small open"
+  },
+  {
+   "i": 8,
+   "col": 1,
+   "rect": [
+    294.0,
+    315.9,
+    547.9,
+    427.3
+   ],
+   "drop": true,
+   "txt": "Ex 6 Concentric shells of radii a, 2a, 3a, 4a with Q, \u2212Q, 2Q, Q. Total electrost"
+  },
+  {
+   "i": 9,
+   "col": 1,
+   "rect": [
+    304.1,
+    438.2,
+    537.8,
+    519.8
+   ],
+   "drop": true,
+   "txt": "U = \u00bd[QVA + (\u2212Q)VB + (2Q)VC + QVD] VA = kQ/a \u2212 kQ/2a + 2kQ/3a + kQ/4a = 17kQ/12a"
+  },
+  {
+   "i": 10,
+   "col": 2,
+   "rect": [
+    563.9,
+    34.5,
+    817.9,
+    179.9
+   ],
+   "drop": true,
+   "txt": "Ex 7 Square pyramid (height H) uniformly charged: field E0, potential V0 at apex"
+  },
+  {
+   "i": 11,
+   "col": 2,
+   "rect": [
+    563.9,
+    189.2,
+    785.4,
+    228.2
+   ],
+   "drop": true,
+   "txt": "By dimensions V0 \u221d \u03c1a\u00b2H/H and E0 \u221d \u03c1a\u00b2H/H\u00b2, so E \u221d size, V \u221d size\u00b2. Top pyramid "
+  },
+  {
+   "i": 12,
+   "col": 2,
+   "rect": [
+    563.9,
+    236.1,
+    817.9,
+    409.2
+   ],
+   "drop": true,
+   "txt": "Ex 8 Disc (\u03c3, R); two discs of radius R/2 removed (symmetric about centre). V at"
+  },
+  {
+   "i": 13,
+   "col": 2,
+   "rect": [
+    563.9,
+    419.2,
+    817.9,
+    536.3
+   ],
+   "drop": true,
+   "txt": "Ex 9 Three non-conducting discs (r, \u03c3) in x\u2013y plane, centres \u2113 apart (\u2113 \u226b r). El"
+  }
+ ],
+ "24": [
+  {
+   "i": 1,
+   "col": 0,
+   "rect": [
+    24.0,
+    33.8,
+    267.8,
+    124.9
+   ],
+   "drop": true,
+   "txt": "Self energy (build by rings, edge V = \u03c3r/\u03c0\u03b50): dU = V dq = (\u03c3r/\u03c0\u03b50)(2\u03c0r dr \u03c3) Ud"
+  },
+  {
+   "i": 2,
+   "col": 0,
+   "rect": [
+    24.0,
+    135.4,
+    278.0,
+    220.0
+   ],
+   "drop": true,
+   "txt": "Ex 10 Plate gap 10 cm filled by two 5 cm slabs K1 = 2, K2 = 4; 100 V. Net bound "
+  },
+  {
+   "i": 3,
+   "col": 0,
+   "rect": [
+    24.0,
+    229.4,
+    273.8,
+    325.4
+   ],
+   "drop": true,
+   "txt": "Let each slab be d = 0.05 m: C1 = 2\u03b50A/d, C2 = 4\u03b50A/d, in series. V2 = C1\u00d7100/(C"
+  },
+  {
+   "i": 4,
+   "col": 0,
+   "rect": [
+    24.0,
+    333.3,
+    278.0,
+    448.7
+   ],
+   "drop": true,
+   "txt": "Ex 11 Infinite square grid of capacitors C0. Ceq between adjacent points A, B? S"
+  },
+  {
+   "i": 5,
+   "col": 1,
+   "rect": [
+    294.0,
+    34.5,
+    547.9,
+    155.3
+   ],
+   "drop": true,
+   "txt": "Ex 12 Parallel plate capacitor (C, d) with plate charges 2Q and \u2212Q. (a) p.d. (b)"
+  },
+  {
+   "i": 6,
+   "col": 1,
+   "rect": [
+    294.0,
+    166.3,
+    537.8,
+    258.7
+   ],
+   "drop": true,
+   "txt": "(a) E = 2Q/2A\u03b50 + Q/2A\u03b50 = 3Q/2A\u03b50 V = Ed = 3Q/2C (b) U = \u00bd\u03b50E\u00b2(Ad) = 9Q\u00b2/8C (c)"
+  },
+  {
+   "i": 7,
+   "col": 1,
+   "rect": [
+    294.0,
+    266.6,
+    547.9,
+    402.4
+   ],
+   "drop": true,
+   "txt": "Ex 13 Sphere a charged through K1 to charge Q; then K1 opened, K2 closed (to sph"
+  },
+  {
+   "i": 8,
+   "col": 1,
+   "rect": [
+    294.0,
+    412.4,
+    547.9,
+    545.0
+   ],
+   "drop": true,
+   "txt": "Ex 14 Solid metal sphere (R) cut by a plane so the smaller part has outer area \u03c0"
+  },
+  {
+   "i": 9,
+   "col": 2,
+   "rect": [
+    563.9,
+    33.8,
+    807.7,
+    123.1
+   ],
+   "drop": true,
+   "txt": "(a) Outer surface carries (Q \u2212 q) + q = Q uniformly: (Q \u2212 q)/\u03c0R\u00b2 = q/3\u03c0R\u00b2  \u21d2  q "
+  },
+  {
+   "i": 10,
+   "col": 2,
+   "rect": [
+    563.9,
+    131.1,
+    817.9,
+    215.9
+   ],
+   "drop": true,
+   "txt": "Common Exam Traps \u26a0 Watch out \u2022 Potential needs the sign of charge; field magnit"
+  },
+  {
+   "i": 11,
+   "col": 2,
+   "rect": [
+    563.9,
+    224.9,
+    817.9,
+    273.5
+   ],
+   "drop": true,
+   "txt": "\u26a0 Watch out \u2022 Battery connected: V constant. Disconnected: Q constant. \u2022 Earthed"
+  },
+  {
+   "i": 12,
+   "col": 2,
+   "rect": [
+    563.9,
+    282.5,
+    817.9,
+    350.5
+   ],
+   "drop": true,
+   "txt": "\u26a0 Watch out \u2022 Heat on connecting is not always 50 %; use battery work \u2212 \u0394U. \u2022 Ch"
+  }
+ ],
+ "25": [
+  {
+   "i": 1,
+   "col": 0,
+   "rect": [
+    24.0,
+    32.0,
+    278.0,
+    52.5
+   ],
+   "drop": true,
+   "txt": "Formulae & Definitions \u2014 Key Formulae"
+  },
+  {
+   "i": 2,
+   "col": 0,
+   "rect": [
+    24.0,
+    61.6,
+    278.0,
+    211.8
+   ],
+   "drop": true,
+   "txt": "Energy and potential Quantity Formula Condition / note Pair energy q0q/4\u03c0\u03b50r U(\u221e"
+  },
+  {
+   "i": 3,
+   "col": 0,
+   "rect": [
+    24.0,
+    224.9,
+    278.0,
+    351.3
+   ],
+   "drop": true,
+   "txt": "Bodies Quantity Formula Condition / note Conducting sphere q/4\u03c0\u03b50r r > R Conduct"
+  },
+  {
+   "i": 4,
+   "col": 0,
+   "rect": [
+    24.0,
+    364.4,
+    278.0,
+    489.8
+   ],
+   "drop": true,
+   "txt": "Capacitance Quantity Formula Condition / note Definition C = Q/V Parallel plate "
+  },
+  {
+   "i": 5,
+   "col": 1,
+   "rect": [
+    294.0,
+    34.1,
+    547.9,
+    145.0
+   ],
+   "drop": true,
+   "txt": "Energy and dielectrics Quantity Formula Condition / note Stored \u00bdQV = Q\u00b2/2C = \u00bdC"
+  },
+  {
+   "i": 6,
+   "col": 1,
+   "rect": [
+    294.0,
+    160.2,
+    547.9,
+    280.6
+   ],
+   "drop": true,
+   "txt": "Distributions and p.d. Quantity Formula Condition / note Rod, bisector (\u03bb/4\u03c0\u03b50) "
+  },
+  {
+   "i": 7,
+   "col": 1,
+   "rect": [
+    294.0,
+    294.9,
+    547.9,
+    449.7
+   ],
+   "drop": true,
+   "txt": "Slabs, force and sharing Quantity Formula Condition / note Metal slab \u03b50A/(d \u2212 t"
+  },
+  {
+   "i": 8,
+   "col": 1,
+   "rect": [
+    333.8,
+    466.9,
+    508.1,
+    532.8
+   ],
+   "drop": true,
+   "txt": ""
+  },
+  {
+   "i": 9,
+   "col": 1,
+   "rect": [
+    348.3,
+    540.4,
+    493.6,
+    547.0
+   ],
+   "drop": true,
+   "txt": "E = |\u2202V/\u2202\u2113| between equipotentials  |  dipole"
+  },
+  {
+   "i": 10,
+   "col": 2,
+   "rect": [
+    563.9,
+    32.0,
+    817.9,
+    52.5
+   ],
+   "drop": true,
+   "txt": "Formulae & Definitions \u2014 Definitions"
+  },
+  {
+   "i": 11,
+   "col": 2,
+   "rect": [
+    563.9,
+    61.6,
+    817.7,
+    416.6
+   ],
+   "drop": true,
+   "txt": "Terms \u2022 Electrostatic potential energy: work by an external force (equal, opposi"
+  }
+ ]
+}
