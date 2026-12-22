@@ -124,8 +124,9 @@ def build(n,hin=False):
                 items.append([M(1 if at is None else at),'tbox',txt.strip()])
             else:raise SystemExit(f'unknown note {kind} in V{n} scene {i}')
         if any(y.startswith('pause') for y in s['n']):
-            for it in items:
-                if it[1]=='box':it[0]=M(nb-1)
+            bx=[it for it in items if it[1] in('box','tbox')]
+            for j,it in enumerate(bx):
+                it[0]=M(spec['bxs'][j]) if spec.get('bxs') else M(nb-1)
             items.insert(0,[0,'fig','c2pz',{'cds':[idx[q]+1 for q in qs]}])
         for xf in spec.get('xfig',[]):
             nm,par,a_=xf;items.insert(0,[M(a_),'fig',nm,par])

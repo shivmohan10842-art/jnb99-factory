@@ -139,7 +139,7 @@ F.c2f228=(s,p,k)=>{const pan=(x0,n,lab)=>{let o=`<path d="M${x0} 560H${x0+330}M$
  return S2(s,k,p,[pan(130,2,['C₁','C₂'])+T2(300,1000,'(a) V same across both',AMB,28)+T2(215,650,'',INK,1)+T2(200,760,'',INK,1),pan(560,3,['C₁','C₂','Cₙ'])+T2(730,1000,'(b) n in parallel',AMB,28)]);};
 F.c2f230a=(s,p,k)=>S2(s,k,p,[pth('M130 700Q120 560 300 580Q450 600 410 760Q380 900 230 900Q110 890 130 700Z',BLU,6,'','#7CC4FF22')+pth('M600 640Q650 540 800 580Q930 640 880 800Q830 930 700 900Q560 860 600 640Z',AMB,6,'','#FFB02022')+T2(270,990,'1',BLU,34)+T2(740,990,'2',AMB,34),
  plus(270,740,RED,22)+T2(270,820,"+Q′",RED,36)+plus(740,740,NEG,22)+T2(740,820,"−Q′",NEG,36),
- cc(740,540,14,RED)+arrow(720,540,330,540,AMB,1,8)+T2(530,505,"dQ′ moved from 2 to 1",AMB,32)]);
+ cc(740,540,14,RED)+arrow(720,540,330,540,AMB,1,8)+T2(530,505,"δQ′ moved from 2 to 1",AMB,32)]);
 F.c2f230b=(s,p,k)=>{let fa='';[330,450,570,690].forEach(x=>{fa+=arrow(x,650,x,800,AMB,1,6)});
  return S2(s,k,p,[plt(560,RED)+plt(860,NEG)+fa+T2(150,640,'+Q',RED,34)+T2(150,940,'−Q',NEG,34)+T2(520,730,'E',AMB,38),
  `<path d="M240 620L240 920L760 920L760 620Z" fill="${AMB}" fill-opacity=".14" stroke="${AMB}" stroke-width="3" stroke-dasharray="10 8"/>`+T2(500,1040,'volume = A × d  (field fills it)',AMB,32)]);};
