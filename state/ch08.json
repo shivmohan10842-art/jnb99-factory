@@ -1,0 +1,29 @@
+{
+ "title": "Class 12 Physics Ch8 Electromagnetic Waves",
+ "videos": {
+  "V1": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C8V1.py (English) and C8V1H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader needs figs8.js (see c8/README.md); merge with render thread engine.py first"
+  },
+  "V2": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C8V2.py (English) and C8V2H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader needs figs8.js (see c8/README.md); merge with render thread engine.py first"
+  },
+  "V3": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C8V3.py (English) and C8V3H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader needs figs8.js (see c8/README.md); merge with render thread engine.py first"
+  },
+  "V4": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C8V4.py (English) and C8V4H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader needs figs8.js (see c8/README.md); merge with render thread engine.py first"
+  },
+  "V5": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C8V5.py (English) and C8V5H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader needs figs8.js (see c8/README.md); merge with render thread engine.py first"
+  },
+  "V6": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C8V6.py (English) and C8V6H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader needs figs8.js (see c8/README.md); merge with render thread engine.py first"
+  }
+ }
+}
