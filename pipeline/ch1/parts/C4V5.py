@@ -41,7 +41,7 @@ SCENES=[
    [[1, 'fig', 'c2tbl', {'rows': [['Law', 'Relates', 'Source inside'], ["Gauss's law", 'E on a closed surface', 'charge'], ["Ampere's circuital law", 'B on a closed loop', 'current']], 'cw': [0.467, 0.32, 0.213], 'rh': 110, 'y0': 638}], [1, 'bul', 'Ampere : Biot-Savart = Gauss : Coulomb'], [2, 'bul', 'Only for steady currents'], [3, 'bul', 'Easy to use only when there is symmetry']],tags=T('NEET ★★★','JEE ★★★','Boards: concept'),tagAt=-1),
  N('POINTS TO PONDER','4.6','Points to ponder','Field lines and steady currents',
    ['Four point six. Points to ponder.', 'Electrostatic field lines start at a positive charge and end at a negative charge, or fade away at infinity. Magnetic field lines always form closed loops.', "The discussion in this chapter holds only for steady currents, which do not vary with time. When currents vary with time, Newton's third law holds only if we also count the momentum carried by the electromagnetic field.", "Ampere's circuital law is not independent of the Biot Savart law. It can be derived from the Biot Savart law, just as Gauss's law is related to Coulomb's law."],
-   [[1, 'bul', 'Electric lines: start and end. Magnetic lines: closed loops'], [2, 'bul', 'Steady currents only'], [3, 'bul', "Ampere's law can be derived from Biot-Savart"]]),
+   [[1, 'bul', 'Electric lines: start and end. Magnetic lines: closed loops'], [2, 'bul', 'Steady currents only'], [3, 'bul', "Time-varying currents: Newton's third law needs the momentum of the field counted"], [3, 'bul', "Ampere's law can be derived from Biot-Savart"]]),
  {'say':[],'silent':1.1,'title':'end','type':'end'}]
 for _s in SCENES:
     if _s.get('type')=='norm':_s['silent']=0.8;_s['tail']=1.2
