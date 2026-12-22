@@ -42,3 +42,20 @@ F.c14hw=(s,p,k)=>{const P=365,x0=150,x1=880;
 F.c14fw=(s,p,k)=>{const P=365,x0=150,x1=880;
  return S14(s,k,p,[ln(130,620,900,620,MUT,3)+lb(x0-20,500,'input at A',INK,26,'start')+pl9(sine14(x0,x1,620,70,P,v=>v),BLU,6)+lb(x0+P/4,538,'D1',GRN2,24)+lb(x0+3*P/4,715,'D2',RED,24)+lb(x0+5*P/4,538,'D1',GRN2,24)+lb(x0+7*P/4,715,'D2',RED,24),
  ln(130,900,900,900,MUT,3)+lb(x0,785,'output across the load',INK,26,'start')+pl9(sine14(x0,x1,900,70,P,v=>Math.abs(v)),AMB,6)])};
+// circuits for Ch14 V7 (own sketches)
+const dio14=(x,y)=>`<path d="M${x} ${y-36}L${x} ${y+36}L${x+80} ${y}Z" fill="none" stroke="${AMB}" stroke-width="5"/>`+ln(x+80,y-36,x+80,y+36,AMB,6);
+const coil14=(x,y0,n,r)=>{let o='';for(let i=0;i<n;i++)o+=circ4(x,y0+i*2*r,r,INK,4);return o};
+const res14=(x,y,w,h)=>rc10(x,y,w,h,'none',INK,5);
+F.c14hwc=(s,p,k)=>S14(s,k,p,[
+ coil14(170,660,4,22)+ln(170,600,170,638,MUT,4)+ln(170,836,170,900,MUT,4)+cc(170,600,9,INK)+cc(170,900,9,INK)+lb(135,612,'A',INK,30,'end')+lb(135,912,'B',INK,30,'end')+lb(215,775,'secondary',MUT,22,'start')
+ +ln(170,600,330,600,MUT,4)+dio14(330,600)+lb(370,555,'D',AMB,28)+ln(410,600,760,600,MUT,4)+ln(760,600,760,690,MUT,4)+res14(735,690,50,140)+ln(760,830,760,900,MUT,4)+ln(760,900,170,900,MUT,4)+lb(810,770,'R_L',INK,30,'start')]);
+F.c14fwc=(s,p,k)=>S14(s,k,p,[
+ coil14(170,650,6,22)+ln(170,600,170,628,MUT,4)+ln(170,892,170,920,MUT,4)+cc(170,600,9,INK)+cc(170,920,9,INK)+cc(192,760,7,INK)+lb(135,612,'A',INK,30,'end')+lb(135,932,'B',INK,30,'end')+lb(300,742,'centre tap',MUT,22,'start')
+ +ln(170,600,330,600,MUT,4)+dio14(330,600)+lb(370,555,'D₁',AMB,28)+ln(410,600,900,600,MUT,4)
+ +ln(170,920,330,920,MUT,4)+dio14(330,920)+lb(370,875,'D₂',AMB,28)+ln(410,920,900,920,MUT,4)
+ +ln(900,600,900,920,MUT,4)+ln(192,760,640,760,MUT,4)+res14(640,740,160,40)+ln(800,760,900,760,MUT,4)+cc(900,760,8,INK)+lb(720,722,'R_L',INK,30)]);
+F.c14flt=(s,p,k)=>S14(s,k,p,[
+ coil14(170,660,4,22)+ln(170,600,170,638,MUT,4)+ln(170,836,170,900,MUT,4)+cc(170,600,9,INK)+cc(170,900,9,INK)+lb(135,612,'A',INK,30,'end')+lb(135,912,'B',INK,30,'end')
+ +ln(170,600,330,600,MUT,4)+dio14(330,600)+lb(370,555,'D',AMB,28)+ln(410,600,760,600,MUT,4)
+ +ln(560,600,560,725,MUT,4)+ln(520,725,600,725,BLU,6)+ln(520,765,600,765,BLU,6)+ln(560,765,560,900,MUT,4)+cc(560,600,8,INK)+cc(560,900,8,INK)+lb(620,758,'C',BLU,30,'start')
+ +ln(760,600,760,690,MUT,4)+res14(735,690,50,140)+ln(760,830,760,900,MUT,4)+ln(760,900,170,900,MUT,4)+lb(810,770,'R_L',INK,30,'start')]);
