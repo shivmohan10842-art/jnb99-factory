@@ -1,0 +1,37 @@
+{
+ "title": "Class 12 Physics Ch4 Moving Charges and Magnetism",
+ "videos": {
+  "V1": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C4V1.py (English) and C4V1H.py (Hinglish) built, stills checked, not rendered; engine.py needs figs4.js in the figs loader (see c4/README.md); merge with render thread engine.py first"
+  },
+  "V2": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C4V2.py (English) and C4V2H.py (Hinglish) built, stills checked, not rendered; engine.py needs figs4.js in the figs loader (see c4/README.md); merge with render thread engine.py first"
+  },
+  "V3": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C4V3.py (English) and C4V3H.py (Hinglish) built, stills checked, not rendered; engine.py needs figs4.js in the figs loader (see c4/README.md); merge with render thread engine.py first"
+  },
+  "V4": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C4V4.py (English) and C4V4H.py (Hinglish) built, stills checked, not rendered; engine.py needs figs4.js in the figs loader (see c4/README.md); merge with render thread engine.py first"
+  },
+  "V5": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C4V5.py (English) and C4V5H.py (Hinglish) built, stills checked, not rendered; engine.py needs figs4.js in the figs loader (see c4/README.md); merge with render thread engine.py first"
+  },
+  "V6": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C4V6.py (English) and C4V6H.py (Hinglish) built, stills checked, not rendered; engine.py needs figs4.js in the figs loader (see c4/README.md); merge with render thread engine.py first"
+  },
+  "V7": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C4V7.py (English) and C4V7H.py (Hinglish) built, stills checked, not rendered; engine.py needs figs4.js in the figs loader (see c4/README.md); merge with render thread engine.py first"
+  },
+  "V8": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C4V8.py (English) and C4V8H.py (Hinglish) built, stills checked, not rendered; engine.py needs figs4.js in the figs loader (see c4/README.md); merge with render thread engine.py first"
+  }
+ }
+}
