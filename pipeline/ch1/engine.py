@@ -231,6 +231,12 @@ def film(part,mode):
 if __name__=='__main__':
     part,mode=sys.argv[1],sys.argv[2];os.makedirs('out',exist_ok=True)
     P=load(part)
-    if mode=='tts':tts(P,part)
+    def _sig(P):
+        return hashlib.md5(json.dumps([[sc.get('say'),sc.get('silent'),sc.get('tail')] for sc in P.SCENES]+[P.PART.get('voice','af_heart'),P.PART.get('lang','en-us')],sort_keys=True,default=str).encode()).hexdigest()
+    sg=_sig(P);sf_=f'out/{part}_voice.sig'
+    if mode=='tts':tts(P,part);open(sf_,'w').write(sg)
     elif mode=='build':build(P,part)
-    else:film(part,mode)
+    else:
+        if not os.path.exists(f'out/{part}_voice.wav') or not os.path.exists(sf_) or open(sf_).read()!=sg:
+            print('narration changed or voice stale: regenerating TTS');tts(P,part);open(sf_,'w').write(sg)
+        film(part,mode)
