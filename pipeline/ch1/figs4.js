@@ -42,7 +42,7 @@ return S4(s,k,p,[ln(x1,y1,x2,y2,MUT,10)+lb(x1-20,y1+44,'X',MUT,36)+lb(x2+16,y2-1
  INc(Px+110,Py+10,24,BLU)+lb(Px+110,Py+75,'dB (into the page)',BLU,28)])};
 // ---- V4
 const loopBase=(cx,cy,rx,ry)=>ell(cx,cy,rx,ry,AMB,7)+ln(cx,cy,900,cy,MUT,3,'12 8')+lb(920,cy+8,'x',MUT,34,'start')+cc(cx,cy,8,INK)+lb(cx-34,cy+46,'O',INK,32)+ln(cx,cy,cx+rx,cy-ry*0.0,MUT,0);
-F.c4loopaxis=(s,p,k)=>{const cx=330,cy=730,rx=70,ry=200,Px=800,Py=730,ex=cx+rx*Math.cos(1.25),ey=cy-ry*Math.sin(1.25);const vx=Px-ex,vy=Py-ey,L=Math.hypot(vx,vy),bx=vy/L,by=-vx/L;
+F.c4loopaxis=(s,p,k)=>{const cx=330,cy=730,rx=70,ry=200,Px=800,Py=730,ex=cx,ey=cy-ry;const vx=Px-ex,vy=Py-ey,L=Math.hypot(vx,vy),bx=vy/L,by=-vx/L;
 return S4(s,k,p,[loopBase(cx,cy,rx,ry)+lb(cx,cy+ry+50,'loop of radius R',AMB,30)+ln(cx,cy,cx,cy-ry,GRN2,3)+lb(cx-26,cy-ry/2,'R',GRN2,30)+cc(Px,Py,10,INK)+lb(Px,Py+50,'P',INK,36)+lb((cx+Px)/2+60,Py+48,'x',MUT,32),
  cc(ex,ey,10,RED)+lb(ex-10,ey-28,'dl',RED,36),
  ln(ex,ey,Px,Py,GRN2,4,'10 8')+lb((ex+Px)/2+10,(ey+Py)/2-30,'r',GRN2,38),
