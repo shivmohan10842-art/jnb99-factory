@@ -1,0 +1,37 @@
+{
+ "title": "Class 12 Physics Ch11 Dual Nature of Radiation and Matter",
+ "videos": {
+  "V1": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C11V1.py (English) and C11V1H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader lists figs11.js (see c11/README.md)"
+  },
+  "V2": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C11V2.py (English) and C11V2H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader lists figs11.js (see c11/README.md)"
+  },
+  "V3": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C11V3.py (English) and C11V3H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader lists figs11.js (see c11/README.md)"
+  },
+  "V4": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C11V4.py (English) and C11V4H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader lists figs11.js (see c11/README.md)"
+  },
+  "V5": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C11V5.py (English) and C11V5H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader lists figs11.js (see c11/README.md)"
+  },
+  "V6": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C11V6.py (English) and C11V6H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader lists figs11.js (see c11/README.md)"
+  },
+  "V7": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C11V7.py (English) and C11V7H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader lists figs11.js (see c11/README.md)"
+  },
+  "V8": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C11V8.py (English) and C11V8H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader lists figs11.js (see c11/README.md)"
+  }
+ }
+}
