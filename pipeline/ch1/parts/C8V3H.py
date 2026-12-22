@@ -29,7 +29,7 @@ SCENES=[
  N('PAUSE AND TRY','8.3.2','Pause and try','Think…',
    ['सोच लो। Vacuum में एक electromagnetic wave के electric field का amplitude thirty volt per metre है। Magnetic field का amplitude क्या है?', '~5.0', 'B zero equals E zero over c, जो thirty over three times ten to the eight है। तो B zero है ten to the minus seven tesla।'],
    [[0, 'fig', 'c2pz', {'cds': [1]}], [2, 'box', 'B_0=\\dfrac{E_0}{c}=\\dfrac{30}{3\\times10^{8}}=10^{-7}\\ \\text{T}']]),
- {'type': 'fun', 'say': ['मुझे भूल तो नहीं जाओगे?', 'मैं हूँ B naught equals E naught over c। मुझे भूलना मत!', '~0.9'], 'big': 'मुझे भूल तो नहीं जाओगे?', 'hl': 'B0 = E0/c', 'sub': 'मैं हूँ fields का अनुपात ❤', 'silent': 0.3, 'tail': 0.8, 'title': 'fun39', 'lab': 'F'},
+ {'type': 'fun', 'say': ['मुझे भूल तो नहीं जाओगे?', 'मैं हूँ B zero equals E zero over c। मुझे भूलना मत!', '~0.9'], 'big': 'मुझे भूल तो नहीं जाओगे?', 'hl': 'B0 = E0/c', 'sub': 'मैं हूँ fields का अनुपात ❤', 'silent': 0.3, 'tail': 0.8, 'title': 'fun39', 'lab': 'F'},
  {'say':[],'silent':1.1,'title':'end','type':'end'}]
 for _s in SCENES:
     if _s.get('type')=='norm':_s['silent']=0.8;_s['tail']=1.2

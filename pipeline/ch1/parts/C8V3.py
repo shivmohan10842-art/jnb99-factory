@@ -29,7 +29,7 @@ SCENES=[
  N('PAUSE AND TRY','8.3.2','Pause and try','Think…',
    ['Think. The amplitude of the electric field in an electromagnetic wave in vacuum is thirty volt per metre. What is the amplitude of the magnetic field?', '~5.0', 'B zero equals E zero over c, which is thirty over three times ten to the eight. So B zero is ten to the minus seven tesla.'],
    [[0, 'fig', 'c2pz', {'cds': [1]}], [2, 'box', 'B_0=\\dfrac{E_0}{c}=\\dfrac{30}{3\\times10^{8}}=10^{-7}\\ \\text{T}']]),
- {'type': 'fun', 'say': ['Remember me?', 'I am B naught equals E naught over c. Please do not forget me!', '~0.9'], 'big': 'Remember me?', 'hl': 'B0 = E0/c', 'sub': 'I am the ratio of the fields ❤', 'silent': 0.3, 'tail': 0.8, 'title': 'fun39', 'lab': 'F'},
+ {'type': 'fun', 'say': ['Remember me?', 'I am B zero equals E zero over c. Please do not forget me!', '~0.9'], 'big': 'Remember me?', 'hl': 'B0 = E0/c', 'sub': 'I am the ratio of the fields ❤', 'silent': 0.3, 'tail': 0.8, 'title': 'fun39', 'lab': 'F'},
  {'say':[],'silent':1.1,'title':'end','type':'end'}]
 for _s in SCENES:
     if _s.get('type')=='norm':_s['silent']=0.8;_s['tail']=1.2
