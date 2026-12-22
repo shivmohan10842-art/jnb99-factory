@@ -1,0 +1,37 @@
+{
+ "title": "Class 12 Physics Ch14 Semiconductor Electronics",
+ "videos": {
+  "V1": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C14V1.py (English) and C14V1H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader lists figs14.js (see c14/README.md)"
+  },
+  "V2": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C14V2.py (English) and C14V2H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader lists figs14.js (see c14/README.md)"
+  },
+  "V3": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C14V3.py (English) and C14V3H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader lists figs14.js (see c14/README.md)"
+  },
+  "V4": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C14V4.py (English) and C14V4H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader lists figs14.js (see c14/README.md)"
+  },
+  "V5": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C14V5.py (English) and C14V5H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader lists figs14.js (see c14/README.md)"
+  },
+  "V6": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C14V6.py (English) and C14V6H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader lists figs14.js (see c14/README.md)"
+  },
+  "V7": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C14V7.py (English) and C14V7H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader lists figs14.js (see c14/README.md)"
+  },
+  "V8": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C14V8.py (English) and C14V8H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader lists figs14.js (see c14/README.md)"
+  }
+ }
+}

@@ -203,7 +203,7 @@ def build(P,part):
         d={k:v for k,v in sc.items() if k not in('say','items')};d.update(starts=tm['starts'],dur=tm['dur'],items=layout(sc) if sc.get('type','norm')=='norm' else [])
         SC.append(d)
     lib=open('../v2/lib.js').read().split('\n')[:16]
-    js='\n'.join(lib)+'\n'+open('figs.js').read()+''.join(open(f_).read() for f_ in ('figs2.js','figs3.js','figs4.js','figs5.js','figs6.js','figs7.js','figs8.js','figs9.js','figs10.js','figs11.js','figs12.js','figs13.js') if os.path.exists(f_))+f"\nconst PART={json.dumps(P.PART)};const SC={json.dumps(SC)};\n"+JS.replace('__H2__','true' if os.environ.get('HDR2','1') else 'false')
+    js='\n'.join(lib)+'\n'+open('figs.js').read()+''.join(open(f_).read() for f_ in ('figs2.js','figs3.js','figs4.js','figs5.js','figs6.js','figs7.js','figs8.js','figs9.js','figs10.js','figs11.js','figs12.js','figs13.js','figs14.js') if os.path.exists(f_))+f"\nconst PART={json.dumps(P.PART)};const SC={json.dumps(SC)};\n"+JS.replace('__H2__','true' if os.environ.get('HDR2','1') else 'false')
     open(f'out/{part}.js','w').write(js)
     open(f'out/{part}.html','w').write('<!doctype html><meta charset="utf-8"><style>body{margin:0;background:#0F1B2D}svg{display:block;font-family:Inter,sans-serif}.h{font-family:Poppins,sans-serif;font-weight:700}mjx-container{display:none}</style><svg id="s" width="1920" height="1080" viewBox="0 0 1920 1080"></svg><script>MathJax={svg:{fontCache:"none"},startup:{typeset:false}}</script><script src="../../node_modules/mathjax/es5/tex-svg.js"></script><script src="'+part+'.js"></script>')
     if P.PART.get('vert'):
@@ -237,6 +237,6 @@ if __name__=='__main__':
     if mode=='tts':tts(P,part);open(sf_,'w').write(sg)
     elif mode=='build':build(P,part)
     else:
-        if not os.path.exists(f'out/{part}_voice.wav') or not os.path.exists(sf_) or open(sf_).read()!=sg:
+        if mode!='stills' and (not os.path.exists(f'out/{part}_voice.wav') or not os.path.exists(sf_) or open(sf_).read()!=sg):
             print('narration changed or voice stale: regenerating TTS');tts(P,part);open(sf_,'w').write(sg)
         film(part,mode)
