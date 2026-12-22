@@ -1,0 +1,33 @@
+{
+ "title": "Class 12 Physics Ch10 Wave Optics",
+ "videos": {
+  "V1": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C10V1.py (English) and C10V1H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader lists figs10.js (see c10/README.md)"
+  },
+  "V2": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C10V2.py (English) and C10V2H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader lists figs10.js (see c10/README.md)"
+  },
+  "V3": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C10V3.py (English) and C10V3H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader lists figs10.js (see c10/README.md)"
+  },
+  "V4": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C10V4.py (English) and C10V4H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader lists figs10.js (see c10/README.md)"
+  },
+  "V5": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C10V5.py (English) and C10V5H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader lists figs10.js (see c10/README.md)"
+  },
+  "V6": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C10V6.py (English) and C10V6H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader lists figs10.js (see c10/README.md)"
+  },
+  "V7": {
+   "stage": "built_awaiting_render",
+   "note": "parts/C10V7.py (English) and C10V7H.py (Hinglish) built, stills checked, not rendered; engine.py figs loader lists figs10.js (see c10/README.md)"
+  }
+ }
+}
