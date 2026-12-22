@@ -98,7 +98,9 @@ def build(n,hin=False):
             elif kind=='tbl':
                 right=any(y.startswith('fig:') for y in s['n']) and not spec.get('tblfull')
                 tp=tbl(txt,right=right)
-                if spec.get('tbly'):tp['y0']=spec['tbly']
+                if spec.get('tbly'):
+                    tp['y0']=spec['tbly']
+                    if spec.get('rh'):tp['rh']=spec['rh']
                 elif not right and not spec.get('tblleft'):
                     # push the table below the top-right bullets (about 66 px per bullet + 52 per wrapped line) and below a Remember box
                     buls=[re.sub(r'^bul: ','',x) for x in s['n'] if x.startswith('bul:')]
