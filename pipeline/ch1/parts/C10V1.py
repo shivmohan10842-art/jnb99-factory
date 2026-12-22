@@ -37,7 +37,7 @@ SCENES=[
    [[1, 'fig', 'c10plane', {'o': [0, 0, 1, 1], 'n': 4}], [1, 'def', 'lines normal to the wavefronts; the time of travel between two wavefronts is the same along every ray.', 'RAYS'], [1, 'bul', 'Plane wave stays a plane wave'], [1, 'bul', 'Rays are perpendicular to the wavefronts']],tags=T('NEET ★★★','JEE ★★★','Boards: concept important'),tagAt=-1),
  N('PAUSE AND TRY','10.2','Pause and try','Think…',
    ['Think. A wavefront in air has just left a surface. How far do its secondary wavelets spread in one nanosecond? Take the speed of light in air as three times ten to the power eight metre per second.', '~5.0', 'The radius of a secondary wavelet is v times t, which is three times ten to the power eight, times ten to the power minus nine, that is zero point three metre, or thirty centimetre.'],
-   [[0, 'fig', 'c2pz', {'cds': [1]}], [2, 'box', 'r=vt=(3\\times10^{8}\\ \\text{m/s})(10^{-9}\\ \\text{s})=0.3\\ \\text{m}']]),
+   [[0, 'fig', 'c2pz', {'cds': [1]}], [2, 'box', 'r=vt=(3\\times10^{8}\\ \\text{m/s})(10^{-9}\\ \\text{s})=0.3\\ \\text{m}=30\\ \\text{cm}']]),
  {'type': 'fun', 'say': ['Remember me?', 'I am v times t. Please do not forget me!', '~0.9'], 'big': 'Remember me?', 'hl': 'r = v t', 'sub': 'I am the radius of a secondary wavelet ❤', 'silent': 0.3, 'tail': 0.8, 'title': 'fun112', 'lab': 'F'},
  {'say':[],'silent':1.1,'title':'end','type':'end'}]
 for _s in SCENES:

@@ -37,7 +37,7 @@ SCENES=[
    [[1, 'fig', 'c10plane', {'o': [0, 0, 1, 1], 'n': 4}], [1, 'def', 'lines normal to the wavefronts; the time of travel between two wavefronts is the same along every ray.', 'RAYS'], [1, 'bul', 'Plane wave stays a plane wave'], [1, 'bul', 'Rays are perpendicular to the wavefronts']],tags=T('NEET ★★★','JEE ★★★','Boards: concept important'),tagAt=-1),
  N('PAUSE AND TRY','10.2','Pause and try','Think…',
    ['सोच लो। हवा में एक wavefront अभी एक surface से निकला है। एक nanosecond में उसके secondary wavelets कितनी दूर तक फैलेंगे? हवा में light की speed three times ten to the power eight metre per second लो।', '~5.0', 'Secondary wavelet की radius है v times t, यानी three times ten to the power eight, times ten to the power minus nine, यानी zero point three metre, या thirty centimetre।'],
-   [[0, 'fig', 'c2pz', {'cds': [1]}], [2, 'box', 'r=vt=(3\\times10^{8}\\ \\text{m/s})(10^{-9}\\ \\text{s})=0.3\\ \\text{m}']]),
+   [[0, 'fig', 'c2pz', {'cds': [1]}], [2, 'box', 'r=vt=(3\\times10^{8}\\ \\text{m/s})(10^{-9}\\ \\text{s})=0.3\\ \\text{m}=30\\ \\text{cm}']]),
  {'type': 'fun', 'say': ['मुझे भूल तो नहीं जाओगे?', 'मैं हूँ v times t। मुझे भूलना मत!', '~0.9'], 'big': 'मुझे भूल तो नहीं जाओगे?', 'hl': 'r = v t', 'sub': 'मैं हूँ secondary wavelet की radius ❤', 'silent': 0.3, 'tail': 0.8, 'title': 'fun112', 'lab': 'F'},
  {'say':[],'silent':1.1,'title':'end','type':'end'}]
 for _s in SCENES:
