@@ -3,6 +3,9 @@ import sys,json,re,hashlib,pathlib,subprocess,os
 import importlib.util
 def load(part):
     sp=importlib.util.spec_from_file_location('p',f'parts/{part}.py');m=importlib.util.module_from_spec(sp);sp.loader.exec_module(m);return m
+def spell(s):
+    # TTS must spell these acronyms letter by letter (user rule 2026-12-23): NCERT, SI
+    s=re.sub(r'\bNCERT\b','N C E R T',s);s=re.sub(r'\bSI\b','S I',s);return s
 def tts(P,part):
     import numpy as np,soundfile as sf
     from kokoro_onnx import Kokoro
@@ -13,7 +16,7 @@ def tts(P,part):
         for s in sc['say']:
             if s.startswith('~'):
                 starts.append(round(t-t0,2));gp=float(s[1:]);aud.append(np.zeros(int(gp*sr)));t+=gp;continue
-            VO=getattr(P.PART,'voice',None) if False else P.PART.get('voice','af_heart');LG=P.PART.get('lang','en-us');f='cache/'+hashlib.md5((s+'|'+VO+'|.97').encode()).hexdigest()+'.npy'
+            VO=getattr(P.PART,'voice',None) if False else P.PART.get('voice','af_heart');LG=P.PART.get('lang','en-us');s=spell(s);f='cache/'+hashlib.md5((s+'|'+VO+'|.97').encode()).hexdigest()+'.npy'
             if os.path.exists(f):a=np.load(f)
             else:a,_=k.create(s,voice=VO,speed=0.97,lang=LG);np.save(f,a)
             starts.append(round(t-t0,2));aud+=[a,np.zeros(int(.4*sr))];t+=(len(a)+.4*sr)/sr
@@ -197,15 +200,43 @@ if(SC[i].type=='sting'||SC[i].type=='intro'||SC[i].type=='outro'||SC[i].type=='s
 return `<rect width="${W}" height="${H}" fill="${H2?'#0A1220':'#0F1B2D'}"/>`+(H2?tx(1840,103,'jnb<tspan fill="'+AMB+'">99.9</tspan>',{a:'end',s:52,h:1}):tx(80,120,'jnb<tspan fill="'+AMB+'">99.9</tspan>',{a:'start',s:52,h:1}))+(H2?tx(1840,150,'<tspan fill="'+AMB+'" font-weight="700">'+(PART.lab||'Part ')+PN+'</tspan>  ·  Class 12 Physics · Ch '+PART.ch+' · '+PART.name,{a:'end',s:28,f:MUT}):`<rect x="1600" y="62" width="240" height="54" rx="27" fill="${CARD}"/>`+tx(1720,101,(PART.lab||'Part ')+PN,{s:30,f:AMB,w:700})+tx(1840,160,'Class 12 Physics · Ch '+PART.ch+' · '+PART.name,{a:'end',s:28,f:MUT}))+`<g opacity="${out.toFixed(3)}">${S[i][1]()}</g>`+`<rect x="0" y="0" width="${W*T/window.DUR|0}" height="8" fill="${AMB}"/>`+wm};
 window.draw=T=>{const h=window.render(T);if(h!==window.last){document.getElementById('s').innerHTML=h;window.last=h;return true}return false};
 '''
+CHALK=bool(os.environ.get('CHALK'))
+def mj_measure(texes):
+    """MathJax viewBox size (w,h) per equation, so the chalkboard layout can size rows exactly."""
+    from playwright.sync_api import sync_playwright
+    open('out/mj.html','w').write('<!doctype html><script>MathJax={svg:{fontCache:"none"},startup:{typeset:false}}</script><script src="../../node_modules/mathjax/es5/tex-svg.js"></script>')
+    with sync_playwright() as p:
+        b=p.chromium.launch(executable_path=os.environ.get('CHROME','/usr/bin/google-chrome'));g=b.new_page()
+        g.goto(pathlib.Path('out/mj.html').resolve().as_uri());g.wait_for_function('!!(window.MathJax && MathJax.tex2svg)')
+        r=g.evaluate("t=>t.map(x=>{const e=MathJax.tex2svg(x,{display:true}).querySelector('svg');const v=e.getAttribute('viewBox').split(' ').map(Number);return [v[2],v[3]]})",texes);b.close()
+    return {t:tuple(v) for t,v in zip(texes,r)}
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 def build(P,part):
     T=json.load(open(f'out/{part}_times.json'));SC=[]
+    if CHALK:
+        import chalk_layout as CL
+        CL.MJ.update(mj_measure(sorted({it[2] for sc in P.SCENES if sc.get('type','norm')=='norm' for it in sc['items'] if it[1] in('eq','box','rem')})))
     for sc,tm in zip(P.SCENES,T):
-        d={k:v for k,v in sc.items() if k not in('say','items')};d.update(starts=tm['starts'],dur=tm['dur'],items=layout(sc) if sc.get('type','norm')=='norm' else [])
+        d={k:v for k,v in sc.items() if k not in('say','items')};d.update(starts=tm['starts'],dur=tm['dur'],items=layout(sc) if (sc.get('type','norm')=='norm' and not CHALK) else [])
+        if CHALK and sc.get('type','norm')=='norm':
+            import chalk_layout as CL
+            its,wn=CL.layout_chalk(sc);d['items']=its
+            if wn:print('WARN layout',sc['title'],sc['subt'],wn)
+            lab=('CH %s · %s'%(P.PART['ch'],P.PART['name'].upper())) if sc['lab'] in('R','W') else 'CH %s · %s'%(P.PART['ch'],sc['lab'])
+            d.update(tw=CL.tw(sc['title'],80),sw=CL.tw(sc['subt'],52),lw=CL.tw(lab,44),tagw=[CL.tw(tg[1],44) for tg in sc.get('tags',[])])
         SC.append(d)
     lib=open('../v2/lib.js').read().split('\n')[:16]
     js='\n'.join(lib)+'\n'+open('figs.js').read()+''.join(open(f_).read() for f_ in ('figs2.js','figs3.js') if os.path.exists(f_))+f"\nconst PART={json.dumps(P.PART)};const SC={json.dumps(SC)};\n"+JS.replace('__H2__','true' if os.environ.get('HDR2','1') else 'false')
+    if CHALK:js+='\n'+open('chalk.js').read()
+    if CHALK:
+        cues=[];t0=0.0
+        for d in SC:
+            hs=[t0+d['starts'][min(it['at'],len(d['starts'])-1)]+it['heart']['o'] for it in d['items'] if it.get('heart')]
+            if hs:cues.append([round(t0,3),round(min(hs),3),round(t0+d['dur']-.3,3)])   # [phase origin = scene start, first heart, end]
+            t0+=d['dur']
+        json.dump(cues,open(f'out/{part}_cues.json','w'))
     open(f'out/{part}.js','w').write(js)
-    open(f'out/{part}.html','w').write('<!doctype html><meta charset="utf-8"><style>body{margin:0;background:#0F1B2D}svg{display:block;font-family:Inter,sans-serif}.h{font-family:Poppins,sans-serif;font-weight:700}mjx-container{display:none}</style><svg id="s" width="1920" height="1080" viewBox="0 0 1920 1080"></svg><script>MathJax={svg:{fontCache:"none"},startup:{typeset:false}}</script><script src="../../node_modules/mathjax/es5/tex-svg.js"></script><script src="'+part+'.js"></script>')
+    open(f'out/{part}.html','w').write('<!doctype html><meta charset="utf-8">'+('<style>@font-face{font-family:Handlee;src:url(../../fonts/handlee-latin-400-normal.woff2)}body{margin:0;background:#000}svg{display:block;font-family:Handlee,sans-serif}.h{font-family:Inter,sans-serif;font-weight:700}mjx-container{display:none}</style>' if CHALK else '<style>body{margin:0;background:#0F1B2D}svg{display:block;font-family:Inter,sans-serif}.h{font-family:Poppins,sans-serif;font-weight:700}mjx-container{display:none}</style>')+'<svg id="s" width="1920" height="1080" viewBox="0 0 1920 1080"></svg><script>MathJax={svg:{fontCache:"none"},startup:{typeset:false}}</script><script src="../../node_modules/mathjax/es5/tex-svg.js"></script><script src="'+part+'.js"></script>')
     if P.PART.get('vert'):
         h=open(f'out/{part}.html').read().replace('width="1920" height="1080" viewBox="0 0 1920 1080"','width="1080" height="1920" viewBox="0 0 1080 1920"');open(f'out/{part}.html','w').write(h)
     r=subprocess.run(['node','--check',f'out/{part}.js']);assert r.returncode==0
@@ -214,7 +245,7 @@ def film(part,mode):
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         b=p.chromium.launch(executable_path=os.environ.get('CHROME','/usr/bin/google-chrome'));VV='viewBox="0 0 1080 1920"' in open(f'out/{part}.html').read();g=b.new_page(viewport={'width':1080,'height':1920} if VV else {'width':1920,'height':1080});errs=[];g.on('pageerror',lambda e:errs.append(str(e)))
-        g.goto(pathlib.Path(f'out/{part}.html').resolve().as_uri());g.wait_for_function('!!(window.draw && MathJax.tex2svg)');g.evaluate('document.fonts.ready')
+        g.goto(pathlib.Path(f'out/{part}.html').resolve().as_uri());g.wait_for_function('!!(window.draw && MathJax.tex2svg)');g.evaluate("document.fonts.load('44px Handlee')");g.evaluate('document.fonts.ready')
         D=g.evaluate('DUR');SB=g.evaluate('SB');print('dur',D)
         if mode=='stills':
             for i,(a,e) in enumerate(SB):
@@ -231,6 +262,12 @@ def film(part,mode):
 if __name__=='__main__':
     part,mode=sys.argv[1],sys.argv[2];os.makedirs('out',exist_ok=True)
     P=load(part)
-    if mode=='tts':tts(P,part)
+    def _sig(P):
+        return hashlib.md5(json.dumps([[sc.get('say'),sc.get('silent'),sc.get('tail')] for sc in P.SCENES]+[P.PART.get('voice','af_heart'),P.PART.get('lang','en-us'),'spell1'],sort_keys=True,default=str).encode()).hexdigest()
+    sg=_sig(P);sf_=f'out/{part}_voice.sig'
+    if mode=='tts':tts(P,part);open(sf_,'w').write(sg)
     elif mode=='build':build(P,part)
-    else:film(part,mode)
+    else:
+        if mode!='stills' and (not os.path.exists(f'out/{part}_voice.wav') or not os.path.exists(sf_) or open(sf_).read()!=sg):
+            print('narration changed or voice stale: regenerating TTS');tts(P,part);open(sf_,'w').write(sg)
+        film(part,mode)

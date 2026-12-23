@@ -73,7 +73,8 @@ if part.startswith(('P','Q')):
 d=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f'out/{part}_silent.mp4']))
 w=wave.open(f'out/{part}_music.wav','wb');w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);mus=track(d)
 if part.startswith(('P','Q')): mus=mus+sfx(part,d)*0.55/0.3
-if part.startswith('N'):
+import re as _re
+if _re.match(r'^(N|C\d+V)',part):
     import json as _j
     _g={};exec(open(f'parts/{part}.py').read(),_g);_T=_j.load(open(f'out/{part}_times.json'));_y=np.zeros(len(mus)+SR*3);_c=0.0
     def _th(t0,f,amp):
@@ -88,8 +89,14 @@ if part.startswith('N'):
             while _k*0.95<_tm['dur']-0.2:
                 _th(_c+_k*0.95,58,0.9);_th(_c+_k*0.95+0.27,46,0.6);_k+=1
         for _it in _sc.get('items',[]):
-            if _it[1]=='rem' and _it[0]<len(_tm['starts']):_ch(_c+_tm['starts'][_it[0]]+0.05,88,.22)
+            if _it[1] in('rem','trem') and _it[0]<len(_tm['starts']):_ch(_c+_tm['starts'][_it[0]]+0.05,88,.22)
         _c+=_tm['dur']
+    import os as _os
+    if _os.path.exists(f'out/{part}_cues.json'):
+        for _o,_s0,_s1 in _j.load(open(f'out/{part}_cues.json')):   # soft lub-dub next to Remember formulas; same phase as the pink heart (scene-local clock)
+            _k=int(max(0,np.ceil((_s0-_o-0.10)/0.95)))
+            while _o+_k*0.95+0.34<_s1:
+                _th(_o+_k*0.95+0.10,58,0.20);_th(_o+_k*0.95+0.34,46,0.14);_k+=1
     mus=mus+np.tanh(_y[:len(mus)]*1.3)*0.85*(0.5/0.3)
 if part in('SER','INTRO','STING','STINGV','END','ENDV','SER'): mus=mus*(1.15 if part=='SER' else .7)+sfx(part,d)*0.55*1
 w.writeframes((np.clip(mus,-1,1)*32767).astype(np.int16).tobytes());w.close()
