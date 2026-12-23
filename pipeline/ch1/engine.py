@@ -241,6 +241,24 @@ def build(P,part):
         h=open(f'out/{part}.html').read().replace('width="1920" height="1080" viewBox="0 0 1920 1080"','width="1080" height="1920" viewBox="0 0 1080 1920"');open(f'out/{part}.html','w').write(h)
     r=subprocess.run(['node','--check',f'out/{part}.js']);assert r.returncode==0
     print('built',round(sum(x['dur'] for x in SC)/60,2),'min')
+def film_chunk(part,k,N):
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        b=p.chromium.launch(executable_path=os.environ.get('CHROME','/usr/bin/google-chrome'));g=b.new_page(viewport={'width':1920,'height':1080});errs=[];g.on('pageerror',lambda e:errs.append(str(e)))
+        g.goto(pathlib.Path(f'out/{part}.html').resolve().as_uri());g.wait_for_function('!!(window.draw && MathJax.tex2svg)');g.evaluate("document.fonts.load('44px Handlee')");g.evaluate('document.fonts.ready')
+        D=g.evaluate('DUR');n=int(D*30);a=n*k//N;z=n*(k+1)//N
+        ff=subprocess.Popen(['ffmpeg','-loglevel','error','-y','-f','image2pipe','-framerate','30','-i','-','-c:v','libx264','-crf','20','-preset','veryfast','-pix_fmt','yuv420p',f'out/{part}_chunk{k}.mp4'],stdin=subprocess.PIPE)
+        img=None
+        for i in range(a,z):
+            if g.evaluate(f'draw({i/30})') or img is None:img=g.screenshot(type='jpeg',quality=92)
+            ff.stdin.write(img)
+            if (i-a)%900==0:print('chunk',k,'frame',i-a,'of',z-a,flush=True)
+        ff.stdin.close();assert ff.wait()==0 and not errs
+def film_par(part,N):
+    ps=[subprocess.Popen([sys.executable,'-I',sys.argv[0],part,'chunk',str(k),str(N)]) for k in range(N)]
+    assert all(p.wait()==0 for p in ps)
+    open(f'out/{part}_chunks.txt','w').write(''.join(f"file '{part}_chunk{k}.mp4'\n" for k in range(N)))
+    subprocess.run(['ffmpeg','-loglevel','error','-y','-f','concat','-safe','0','-i',f'out/{part}_chunks.txt','-c','copy',f'out/{part}_silent.mp4'],check=True)
 def film(part,mode):
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
@@ -270,4 +288,6 @@ if __name__=='__main__':
     else:
         if mode!='stills' and (not os.path.exists(f'out/{part}_voice.wav') or not os.path.exists(sf_) or open(sf_).read()!=sg):
             print('narration changed or voice stale: regenerating TTS');tts(P,part);open(sf_,'w').write(sg)
-        film(part,mode)
+        if mode=='chunk':film_chunk(part,int(sys.argv[3]),int(sys.argv[4]))
+        elif mode=='fullp':film_par(part,int(os.environ.get('NPROC','3')))
+        else:film(part,mode)

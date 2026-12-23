@@ -86,11 +86,11 @@ const funChalk=sc=>()=>{const P_=.95;const x=((t%P_)+P_)%P_;const bb=(cc_,w)=>Ma
  +g(.5,tx(960,700,sc.big,{s:96,f:WHT}))+g(1.0,tx(960,800,sc.hl||'',{s:72,f:YEL}))+g(1.4,tx(960,890,(sc.sub||'').split('❤').join('<tspan fill="'+PNK+'">❤</tspan>'),{s:46,f:DIM}))};
 const seriesChalk=sc=>()=>{const u=t;RC=0;let L='',X='';
  const chips=sc.chips||[];const cv=document.createElement('canvas').getContext('2d');cv.font='46px Handlee';const cw=chips.map(c_=>cv.measureText(c_).width+56);const tot=cw.reduce((a,b)=>a+b,0)+(chips.length-1)*26;let x=960-tot/2;
- X+=wipe(.2,1.0,300,210,1320,200,tx(960,350,sc.stitle||'NCERT 99.9',{s:170,f:WHT}));
- const p=c((u-1.0)/.6);if(p>0)L+=`<path d="M420 390C800 402 1200 382 1500 394" pathLength="1" stroke="${YEL}" stroke-width="7" fill="none" stroke-linecap="round" stroke-dasharray="1 1" stroke-dashoffset="${(1-E3(p)).toFixed(4)}"/>`;
- X+=wipe(1.2,.9,200,450,1520,80,tx(960,515,sc.tag||'',{s:64,f:SKY}));
- X+=wipe(1.7,1.0,100,590,1720,70,tx(960,640,sc.chap||'',{s:46,f:DIM}));
- chips.forEach((c_,i)=>{const ts=2.0+i*.2,w=cw[i];const pp=c((u-ts)/.5);if(pp>0)L+=`<path d="${rr(x,790,w,92,26)}" pathLength="1" stroke="${YEL}" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="1 1" stroke-dashoffset="${(1-E3(pp)).toFixed(4)}"/>`;X+=g(ts+.2,tx(x+w/2,853,c_,{s:46,f:WHT}));x+=w+26});
+ X+=wipe(.15,.8,300,210,1320,200,tx(960,350,sc.stitle||'NCERT 99.9',{s:170,f:WHT}));
+ const p=c((u-.8)/.5);if(p>0)L+=`<path d="M420 390C800 402 1200 382 1500 394" pathLength="1" stroke="${YEL}" stroke-width="7" fill="none" stroke-linecap="round" stroke-dasharray="1 1" stroke-dashoffset="${(1-E3(p)).toFixed(4)}"/>`;
+ X+=wipe(.9,.7,200,450,1520,80,tx(960,515,sc.tag||'',{s:64,f:SKY}));
+ X+=wipe(1.3,.8,100,590,1720,70,tx(960,640,sc.chap||'',{s:46,f:DIM}));
+ chips.forEach((c_,i)=>{const ts=1.5+i*.15,w=cw[i];const pp=c((u-ts)/.4);if(pp>0)L+=`<path d="${rr(x,790,w,92,26)}" pathLength="1" stroke="${YEL}" stroke-width="5" fill="none" stroke-linecap="round" stroke-dasharray="1 1" stroke-dashoffset="${(1-E3(pp)).toFixed(4)}"/>`;X+=g(ts+.2,tx(x+w/2,853,c_,{s:46,f:WHT}));x+=w+26});
  return `<defs><filter id="rough" filterUnits="userSpaceOnUse" x="0" y="0" width="1920" height="1080"><feTurbulence type="turbulence" baseFrequency=".04" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="5"/></filter></defs><g filter="url(#rough)">${L}</g>${X}`};
 const wmk='<text x="960" y="640" text-anchor="middle" font-family="Inter" font-weight="800" font-size="340" fill="#fff" opacity="0.035" letter-spacing="-8" transform="rotate(-18 960 540)">jnb99.9</text>';
 const logoTop=()=>tx(1840,103,'jnb<tspan fill="'+LOGOA+'">99.9</tspan>',{a:'end',s:52,h:1,f:WHT})+tx(1840,158,(PART.lab||'Part ')+PN+' · Ch '+PART.ch,{a:'end',s:44,f:DIM});

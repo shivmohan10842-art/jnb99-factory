@@ -24,6 +24,8 @@ def _dur(chars):
     return max(.6,min(2.6,chars/22.0))
 def nb(s):
     return s.replace('= \u2212 ','=\u00a0\u2212\u00a0').replace(' \u2212 ','\u00a0\u2212\u00a0')
+def _widow(L,sz,w):
+    return len(L)>1 and tw(L[-1],sz)<0.22*w
 def emit(it,x,w,y,sc,SZ=46):
     LH=int(SZ*1.35);TXT=SZ
     at_,kind=it[0],it[1];st=bool(sc.get('stack'));P=[];h=0;heart=None;wd=w
@@ -51,6 +53,7 @@ def emit(it,x,w,y,sc,SZ=46):
             heart={'x':x+10+tw('Remember this',46)+48,'y':ly-4};h=bh+80
     elif kind=='bul':
         L=wrapw(nb(it[2]),TXT,w-44)
+        if _widow(L,TXT,w-44):sc['_widow']=True
         for i,l in enumerate(L):
             if i==0:P.append({'t':'dot','x':x+10,'y':y+LH*i+int(SZ*.65),'wt':.1})
             P.append({'t':'text','tx':l,'x':x+44,'y':y+LH*i+int(SZ*1.0),'s':TXT,'c':'w','a':'start','w':tw(l,TXT),'h':LH,'wt':len(l)})
@@ -59,6 +62,7 @@ def emit(it,x,w,y,sc,SZ=46):
         lab=it[3] if len(it)>3 else 'DEFINITION';y=y+16
         P.append({'t':'text','tx':lab,'x':x,'y':y+46,'s':44,'c':'b','a':'start','w':tw(lab,44),'h':58,'wt':len(lab)})
         L=wrapw(nb(it[2]),TXT,w)
+        if _widow(L,TXT,w):sc['_widow']=True
         for i,l in enumerate(L):P.append({'t':'text','tx':l,'x':x,'y':y+58+LH*i+int(SZ*1.0),'s':TXT,'c':'w','a':'start','w':tw(l,TXT),'h':LH,'wt':len(l)})
         h=16+58+len(L)*LH+26
     elif kind=='rec':
@@ -106,8 +110,9 @@ def layout_chalk(sc):
         return res,ok,cur
     sc['_two']=False
     for SZ in (68,60,54,50,46):
+        sc['_widow']=False
         res,ok,cur=flow([(120,1500)],SZ)
-        if ok and (SZ==46 or cur-Y0<=600):return res,warn
+        if ok and (SZ==46 or (cur-Y0<=600 and not sc['_widow'])):return res,warn
     sc['_two']=True
     for SZ in (50,46):
         res,ok,cur=flow([(80,880),(1010,830)],SZ)
