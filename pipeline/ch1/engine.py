@@ -220,7 +220,7 @@ def build(P,part):
         d={k:v for k,v in sc.items() if k not in('say','items')};d.update(starts=tm['starts'],dur=tm['dur'],items=layout(sc) if (sc.get('type','norm')=='norm' and not CHALK) else [])
         if CHALK and sc.get('type','norm')=='norm':
             import chalk_layout as CL
-            its,wn=CL.layout_chalk(sc);d['items']=its
+            its,wn=CL.layout_chalk(sc);d['items']=its;d['rightfig']=bool(sc.get('_rightfig'))
             if wn:print('WARN layout',sc['title'],sc['subt'],wn)
             lab=('CH %s · %s'%(P.PART['ch'],P.PART['name'].upper())) if sc['lab'] in('R','W') else 'CH %s · %s'%(P.PART['ch'],sc['lab'])
             d.update(tw=CL.tw(sc['title'],80),sw=CL.tw(sc['subt'],52),lw=CL.tw(lab,44),tagw=[CL.tw(tg[1],44) for tg in sc.get('tags',[])])
