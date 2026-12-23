@@ -40,6 +40,7 @@ F.c2f21=(s,p,k)=>{const ta=at(s,k),tb=ta+4,tc=at(s,k+2),pr=c((t-tb)/5),qx=830-36
  const st1=cc(qx,740,28,RED)+tx(qx,754,'q',{s:44,f:'#0F1B2D',w:800})+(pr>0?arrow(830,690,830-360*pr,690,AMB,1,7):'')+(pr>.9?T2(655,636,'q moved R → P',AMB,44):'');
  const st2=arrow(470,870,690,870,AMB,1,9)+T2(600,925,'F_E (repulsion)',AMB,44)+arrow(470,870,250,870,BLU,1,9)+T2(290,985,'F_ext = −F_E',BLU,44);
  return g(ta,st0)+g(tb,st1)+g(tc,st2)};
+F.c2f21R=(s,p,k)=>`<g transform="translate(950 -100)">${F.c2f21(s,p,k)}</g>`;
 F.c2f23=(s,p,k)=>S2(s,k,p,[
  ch(190,740,1,50)+T2(190,650,'Q',RED,44)+ln(244,740,900,740,MUT,3,'10 8')+tx(820,812,'to ∞',{s:44,f:MUT}),
  P2(470,740,'P',0,70,INK)+arrow(194,910,470,910,BLU,1,6)+T2(332,882,'r',BLU,44),
@@ -57,8 +58,8 @@ F.c2anim_cons=(s,p,k)=>{const s1=at(s,1),s2=at(s,2),s3=at(s,3),Y=y=>y+170,cm=E3(
  o+=g(s1+.5,tx(1070,Y(610),'Gravity',{a:'start',s:44,f:SKY})+`<path d="M1100 ${Y(880)}H1500" stroke="${WHT}" stroke-width="5" fill="none"/><path d="M1300 ${Y(838)}V${Y(618)}" stroke="${DIM}" stroke-width="3" stroke-dasharray="8 10" fill="none"/>`+cc(1300,cy,42,RED));
  if(t>=s1+8&&t<s2)o+=tx(1450,Y(790),'stored PE',{s:44,f:YEL});
  return o};
-F.c2anim_inf=(s,p,k)=>{const s3=at(s,3),s4=at(s,4),Y=y=>y+170,pr=c((t-s4)/6),e=pr*pr*(3-2*pr),qx=1790-390*e;
- let o=g(s3,ch(1120,Y(560),1,50)+T2(1120,Y(470),'Q',RED,44)+ln(1176,Y(560),1800,Y(560),MUT,3,'10 8')+P2(1400,Y(560),'P',0,70,INK)+tx(1790,Y(640),'∞',{s:60,f:INK}));
+F.c2anim_inf=(s,p,k)=>{const s0=at(s,0),s4=at(s,4),Y=y=>y+170,pr=c((t-s4)/6),e=pr*pr*(3-2*pr),qx=1790-390*e;
+ let o=g(s0,ch(1120,Y(560),1,50)+T2(1120,Y(470),'Q',RED,44)+ln(1176,Y(560),1800,Y(560),MUT,3,'10 8')+P2(1400,Y(560),'P',0,70,INK)+tx(1790,Y(640),'∞',{s:60,f:INK}));
  if(t>=s4){o+=cc(qx,Y(560),26,RED)+tx(qx,Y(574),'q',{s:44,f:'#0F1B2D',w:800})+arrow(qx+60,Y(480),qx-20,Y(480),AMB,1,7)+T2(qx+20,Y(445),'F_ext',AMB,44)}
  return o};
 let RC=0;

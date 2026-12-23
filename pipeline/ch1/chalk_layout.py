@@ -95,8 +95,10 @@ def layout_chalk(sc):
     if hasfig and any(i[1]=='fig' and len(i)>3 and i[3].get('R') for i in items):
         sc['_rightfig']=True
         for SZ in (50,46):
-            res=[];cur=Y0
+            res=[];cur=Y0;ry=sc.get('rem_y')
             for it in rest:
+                if ry and it[1]=='rem':
+                    d,h=emit(it,1030,800,ry,sc,SZ);res.append(d);continue
                 d,h=emit(it,80,880,cur,sc,SZ);res.append(d);cur+=h
             if cur<=YB+1:return figs+res,warn
         warn.append(('overflow left',cur));return figs+res,warn
