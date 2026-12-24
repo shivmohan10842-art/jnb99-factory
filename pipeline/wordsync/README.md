@@ -1,0 +1,1 @@
+Word-synced chalk pilot: gen.py (XTTS clone, per-sentence) -> align.py (wav2vec2 forced alignment, word times) -> cues -> page.html/render.js (frames) -> ffmpeg -> sync.py (second aligner + pixel onset check).

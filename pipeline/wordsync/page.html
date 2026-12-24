@@ -1,0 +1,89 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="katex.min.css">
+<style>
+@font-face{font-family:Handlee;src:url(handlee-latin-400-normal.woff2)}
+@font-face{font-family:InterX;src:url(inter-latin-800-normal.woff2);font-weight:800}
+html,body{margin:0;background:#000;width:1920px;height:1080px;overflow:hidden}
+#stage{position:relative;width:1920px;height:1080px;background:#000;font-family:Handlee,sans-serif;color:#f4f1e8}
+.abs{position:absolute;white-space:nowrap}
+#wm{left:0;top:0;width:1920px;text-align:center;top:470px;font:800 190px InterX;color:rgba(255,255,255,.035);transform:rotate(-18deg)}
+#logo{right:60px;top:34px;font:800 52px InterX;color:#fff}#logo b{color:#f5b50a}
+#hdr{left:60px;top:36px;font-size:46px;color:#9ad7ff}
+#title{left:60px;top:105px;font-size:80px;color:#ffd93b}
+.lab{font-size:56px}.blue{color:#9ad7ff}.yel{color:#ffd93b}.grn{color:#7fe08a}.wh{color:#f4f1e8}
+.eq{font-size:62px;color:#f4f1e8}.eq .katex{font-size:1em}
+.say{font-size:50px}
+svg{position:absolute;left:0;top:0}
+</style></head><body><div id="stage">
+<div class="abs" id="wm">jnb99.9</div>
+<div class="abs" id="logo">jnb<b>99.9</b></div>
+<div class="abs" id="hdr">Part 1 · Ch 2</div>
+<div class="abs" id="title">Potential energy difference</div>
+<svg id="svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<defs><filter id="ch" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="4"/></filter></defs>
+<g id="g" filter="url(#ch)" stroke-linecap="round" stroke-linejoin="round" fill="none"></g></svg>
+<div id="html"></div>
+</div>
+<script src="katex.min.js"></script>
+<script src="cues.js"></script>
+<script>
+const NS="http://www.w3.org/2000/svg",g=document.getElementById('g'),H=document.getElementById('html');
+const CUE=window.CUE; // name -> start time (s), computed from alignment
+const clamp=x=>Math.max(0,Math.min(1,x)),ease=x=>x*x*(3-2*x);
+const items=[];
+function path(d,col,w,start,dur,len){const p=document.createElementNS(NS,'path');p.setAttribute('d',d);p.setAttribute('stroke',col);p.setAttribute('stroke-width',w);p.setAttribute('pathLength',1);p.style.strokeDasharray='1 1';p.style.strokeDashoffset=1;p.style.opacity=0;g.appendChild(p);
+ items.push(t=>{const k=ease(clamp((t-start)/dur));p.style.strokeDashoffset=1-k;p.style.opacity=t>=start?1:0});return p}
+function dashed(d,col,w,start,dur){const p=document.createElementNS(NS,'path');p.setAttribute('d',d);p.setAttribute('stroke',col);p.setAttribute('stroke-width',w);p.setAttribute('pathLength',100);g.appendChild(p);
+ // draw by sequence of dash segments: use mask-like trick with dasharray 2 2 and clip via stroke-dashoffset on a wrapper? simpler: reveal with clip rect
+ const id='c'+Math.random().toString(36).slice(2);const cp=document.createElementNS(NS,'clipPath');cp.id=id;const r=document.createElementNS(NS,'rect');r.setAttribute('y',0);r.setAttribute('height',1080);r.setAttribute('x',0);r.setAttribute('width',0);cp.appendChild(r);document.querySelector('defs').appendChild(cp);p.style.strokeDasharray='2.2 1.8';p.setAttribute('clip-path','url(#'+id+')');p.style.opacity=0;
+ return {p,r,upd:(t,x0,x1)=>{const k=clamp((t-start)/dur);p.style.opacity=t>=start?1:0;r.setAttribute('x',x1-(x1-x0)*k);r.setAttribute('width',(x1-x0)*k)}}}
+function text(html,x,y,cls,start,dur,mathy){const d=document.createElement('div');d.className='abs '+cls;d.style.left=x+'px';d.style.top=y+'px';
+ if(mathy){katex.render(html,d,{throwOnError:true})}else d.textContent=html;H.appendChild(d);
+ d.style.opacity=0;items.push(t=>{const k=clamp((t-start)/dur);d.style.opacity=t>=start?1:0;d.style.clipPath=`inset(-20px ${100-100*ease(k)}% -20px -10px)`});return d}
+function dot(x,y,r,col,start){const c=document.createElementNS(NS,'circle');c.setAttribute('r',r);c.setAttribute('cx',x);c.setAttribute('cy',y);c.setAttribute('fill',col);c.setAttribute('stroke',col);g.appendChild(c);
+ items.push(t=>{const k=clamp((t-start)/.35);c.style.opacity=t>=start?1:0;const s=k<1?(.4+.6*ease(k)+(k>.6?.25*Math.sin((k-.6)/.4*Math.PI):0)):1;c.setAttribute('r',r*s)});return c}
+const QX=300,Y=480,PX=900,RX=1600;
+// positions of moving charge
+let qpos=()=>RX;
+const qdot=dot(0,Y,28,'#ff8f5a',CUE.q);
+const qm=(t)=>{const u=clamp((t-CUE.move0)/(CUE.move1-CUE.move0));const k=u<.15?u/.15*.04:.04+.96*ease((u-.15)/.85);return RX+(PX-RX)*k};
+// Q
+dot(QX,Y,44,'#ffd93b',CUE.Q); text('Q',QX-18,Y+55,'lab yel',CUE.Q,.4,false);
+// axis line faint
+path(`M${QX+60} ${Y} L1820 ${Y}`,'#6b6b60',3,CUE.Q+.2,1.0);
+// labels
+text('q',RX-12,Y+40,'lab wh',CUE.q,.35,false);H.lastChild.innerHTML='';katex.render('q',H.lastChild,{}); // follows q later (updated below)
+const qlabel=H.lastChild;
+text('R',RX-14,Y+125,'lab blue',CUE.R,.35,false);
+text('P',PX-14,Y+125,'lab blue',CUE.P,.35,false);
+const pt=dashed(`M${RX-40} ${Y-60} L${PX+40} ${Y-60}`,'#9ad7ff',4,CUE.path,CUE.pathDur);
+// arrows (follow q)
+const arrE=document.createElementNS(NS,'g'),arrX=document.createElementNS(NS,'g');g.appendChild(arrE);g.appendChild(arrX);
+function arrow(parent,dir,col,start,dur){const L=260,y=Y-110*0-0;const a=document.createElementNS(NS,'path'),h=document.createElementNS(NS,'path');
+ [a,h].forEach(e=>{e.setAttribute('stroke',col);e.setAttribute('stroke-width',8);parent.appendChild(e)});
+ a.setAttribute('d',`M0 0 L${dir*L} 0`);h.setAttribute('d',`M${dir*(L-34)} -26 L${dir*L} 0 L${dir*(L-34)} 26`);
+ a.setAttribute('pathLength',1);a.style.strokeDasharray='1 1';h.style.opacity=0;a.style.opacity=0;
+ return t=>{const k=ease(clamp((t-start)/dur));a.style.opacity=t>=start?1:0;a.style.strokeDashoffset=1-k;h.style.opacity=k>.85?1:0}}
+const uE=arrow(arrE,1,'#9ad7ff',CUE.FE,.8),uX=arrow(arrX,-1,'#ffd93b',CUE.Fx,.8);
+const lE=text('F\u2091','0','0','lab blue',CUE.FElab,.4,false),lX=text('F ext','0','0','lab yel',CUE.Fxlab,.4,false);
+lE.innerHTML='';katex.render('\\vec F_E',lE,{});lX.innerHTML='';katex.render('\\vec F_{ext}',lX,{});
+items.push(t=>{const x=qm(t);qdot.setAttribute('cx',x);qlabel.style.left=(x-12)+'px';qlabel.style.top=(Y+40)+'px';
+ arrE.setAttribute('transform',`translate(${x+34},${Y-140})`);arrX.setAttribute('transform',`translate(${x-34},${Y-140})`);
+ // F_E above-right, F_ext below the q line? keep both above but offset vertically
+ lE.style.left=(x+100)+'px';lE.style.top=(Y-245)+'px';lX.style.left=(x-270)+'px';lX.style.top=(Y-245)+'px';
+ uE(t);uX(t);
+});
+// equations
+text('\\vec F_{ext} = -\\vec F_E',110,655,'eq yel',CUE.eqA,.9,true);
+text('F_{net}=0',1020,655,'eq wh',CUE.eqB1,.6,true);
+text('\\Rightarrow\\; a = 0',1330,655,'eq wh',CUE.eqB2,.7,true);
+text('\\text{Work by }\\vec F_{ext}\\text{ , R}\\to\\text{P :}',110,745,'eq wh',CUE.w1,.9,true);
+text('W_{RP}',760,737,'eq yel',CUE.w2,.6,true);
+text('U_P - U_R = W_{RP}',160,835,'eq yel',CUE.main,1.1,true);
+// box
+const box=path('M120 815 H760 Q790 815 790 845 V915 Q790 945 760 945 H150 Q120 945 120 915 V845 Q120 815 150 815 Z','#ffd93b',6,CUE.box,1.0);
+text('Remember this',820,840,'say grn',CUE.box+.2,.9,false);
+text('\u2190 work by external force',820,895,'say grn',CUE.boxnote,1.2,false);
+window.setTime=t=>{items.forEach(f=>f(t));pt.upd(t,PX-45,RX+45)};
+document.fonts.ready.then(()=>{window.READY=true});
+</script></body></html>
