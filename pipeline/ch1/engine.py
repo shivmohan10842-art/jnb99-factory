@@ -226,7 +226,7 @@ def build(P,part):
             d.update(tw=CL.tw(sc['title'],80),sw=CL.tw(sc['subt'],52),lw=CL.tw(lab,44),tagw=[CL.tw(tg[1],44) for tg in sc.get('tags',[])])
         SC.append(d)
     lib=open('../v2/lib.js').read().split('\n')[:16]
-    js='\n'.join(lib)+'\n'+open('figs.js').read()+''.join(open(f_).read() for f_ in ('figs2.js','figs3.js') if os.path.exists(f_))+f"\nconst PART={json.dumps(P.PART)};const SC={json.dumps(SC)};\n"+JS.replace('__H2__','true' if os.environ.get('HDR2','1') else 'false')
+    js='\n'.join(lib)+'\n'+open('figs.js').read()+''.join(open(f_).read() for f_ in ('figs2.js','figs3.js','figs_bio.js') if os.path.exists(f_))+f"\nconst PART={json.dumps(P.PART)};const SC={json.dumps(SC)};\n"+JS.replace('__H2__','true' if os.environ.get('HDR2','1') else 'false')
     if CHALK:js+='\n'+open('chalk.js').read()
     if CHALK:
         cues=[];t0=0.0
