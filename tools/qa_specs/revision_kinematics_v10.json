@@ -1,0 +1,26 @@
+{
+ "id": "revision_kinematics_v10",
+ "series": "revision",
+ "subject": "JEE physics (kinematics)",
+ "video": "/mnt/project-files/revision/pilot/JEE_Kinematics_revision_PILOT_v10_gemini_checked.mp4",
+ "is_golden": true,
+ "source_text": "/mnt/project-files/revision/jee_kinematics_source.txt",
+ "intro_ref": "/mnt/project-files/revision/intros/intro_revision.mp4",
+ "dom": {
+  "page": "/mnt/project-files/revision/pilot/src/page.html",
+  "mode": "cards",
+  "count_js": "CARDS.length",
+  "seek": "load({i});setT(999)",
+  "ignore": [
+   ".wm"
+  ],
+  "wait": 800
+ },
+ "accepted": [
+  {
+   "gate": "G2",
+   "match": "1 \u00b1 \u221a2",
+   "reason": "hand-check: t = (u/g)(1 \u00b1 1/sqrt2) is correct (u=20, g=10 gives 0.59 s and 3.41 s); Gemini saw a flattened fraction from DOM text"
+  }
+ ]
+}

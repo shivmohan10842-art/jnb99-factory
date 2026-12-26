@@ -1,0 +1,52 @@
+{
+ "id": "ncert_ch9v1_pilot2",
+ "series": "ncert",
+ "subject": "Class 12 physics (ray optics)",
+ "video": "/mnt/project-files/ncert/pilot2_ch9v1/jnb99_ch9_v1_ray_optics_english_PILOT2.mp4",
+ "is_golden": true,
+ "narration": "/mnt/project-files/ncert/pilot2_ch9v1/source/align.json",
+ "source_text": "/mnt/project-files/ncert/sources/leph201.pdf",
+ "tts_map": [
+  [
+   "\\bNCERT\\b",
+   "N C E R T"
+  ],
+  [
+   "\\bSI\\b",
+   "S I"
+  ],
+  [
+   "\\bJEE\\b",
+   "J E E"
+  ],
+  [
+   "\\bJNB\\b",
+   "J N B"
+  ]
+ ],
+ "intro_check": "bigLogo",
+ "dom": {
+  "page": "/tmp/p2/web/lesson.html",
+  "ready": "window.READY",
+  "mode": "scenes",
+  "scenes_js": "INFO.scenes.map(s=>({id:s.id,s:s.s,e:s.e}))",
+  "seek": "setTime({t})",
+  "ignore": [
+   "#wm",
+   "#bigLogo",
+   "#orb"
+  ],
+  "fracs": [
+   0.3,
+   0.6,
+   0.85
+  ]
+ },
+ "accepted": [
+  {
+   "gate": "G8",
+   "match": "focal point (F) and its numerical value",
+   "reason": "hand-look 2026-12-26: sentence talks about the formula f = R/2 = -15 cm, which is on screen from 324 s; no point F is mentioned. (Real MED note: green line 'Concave mirror: f is negative' finishes drawing at ~331 s, about 2 s after it is spoken.)"
+  }
+ ]
+}

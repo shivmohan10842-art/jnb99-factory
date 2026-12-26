@@ -1,0 +1,27 @@
+{
+ "id": "blink_kinematics_v4_with_intro",
+ "series": "blink",
+ "subject": "JEE physics (kinematics)",
+ "video": "/mnt/project-files/revision/blink/Blink99.9_Kinematics_chalkboard_PILOT_v4_with_intro.mp4",
+ "is_golden": false,
+ "source_text": "/mnt/project-files/revision/jee_kinematics_source.txt",
+ "intro_ref": "/mnt/project-files/revision/intros/intro_blink.mp4",
+ "limits": {
+  "diff_thr": 70,
+  "band_luma": 100
+ },
+ "dom": {
+  "page": "/mnt/project-files/revision/blink/Blink99.9_Kinematics_reel.html",
+  "query": "?t=0",
+  "mode": "times",
+  "times_js": "D.secs.flatMap(s=>s.cards.map(c=>c.s+2.8))",
+  "seek": "setT({t})",
+  "ignore": [
+   "#wm",
+   "#dots",
+   "#start"
+  ],
+  "wait": 900
+ },
+ "golden_video": "/mnt/project-files/revision/blink/Blink99.9_Kinematics_chalkboard_PILOT_v3_9x16.mp4"
+}

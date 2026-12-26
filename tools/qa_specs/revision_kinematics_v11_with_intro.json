@@ -1,0 +1,20 @@
+{
+ "id": "revision_kinematics_v11_with_intro",
+ "series": "revision",
+ "subject": "JEE physics (kinematics)",
+ "video": "/mnt/project-files/revision/pilot/JEE_Kinematics_revision_PILOT_v11_with_intro.mp4",
+ "is_golden": false,
+ "source_text": "/mnt/project-files/revision/jee_kinematics_source.txt",
+ "intro_ref": "/mnt/project-files/revision/intros/intro_revision.mp4",
+ "dom": {
+  "page": "/mnt/project-files/revision/pilot/src/page.html",
+  "mode": "cards",
+  "count_js": "CARDS.length",
+  "seek": "load({i});setT(999)",
+  "ignore": [
+   ".wm"
+  ],
+  "wait": 800
+ },
+ "golden_video": "/mnt/project-files/revision/pilot/JEE_Kinematics_revision_PILOT_v10_gemini_checked.mp4"
+}
